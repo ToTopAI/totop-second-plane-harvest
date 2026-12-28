@@ -1,0 +1,27 @@
+《第二架 Ⅱ · 丰收》  |  The Other Plane II · Harvest
+https://github.com/ToTopAI/totop-second-plane-harvest
+
+看原片
+  打开 Harvest-V02-Master.mp4，26 秒，720 × 1280，24 fps，有声。
+  对比动作时请打开 Harvest-V02-Motion-Compare.mp4。左侧 V01，右侧 V02。
+  只看主蛛模型可直接用 Blender 5.2 打开 Harvest-Spider-v12.1.blend。
+
+恢复全部工程
+  下载 v2.0.0 的所有 Harvest-* 文件、restore.py 和 archive.json 到同一文件夹。
+  在该文件夹中使用 Python 3.10 或更新版本运行以下命令。
+  python restore.py --archives . --out ../Harvest
+
+  输出文件夹需要是新路径。校验与拼接自动完成，无需逐个解压。
+  原始文件 6,255 个，占 7,282,066,878 字节。解包和下载合计建议预留 16 GB。
+
+按需恢复
+  python restore.py --preset player --list
+  python restore.py --preset edit --list
+
+  下载列出的文件后，保留相同的 --preset，把 --list 换成 --out 和一个新目录名。
+  player 还原逐帧看片页。edit 加上无损画面、声音和编码设置。
+  完整版恢复后打开 动画片/巨物目击/第二架_收网/丰收_样片_v02/逐帧看片.html。
+
+核对
+  python restore.py --archives . --check-only
+  脚本只读取本地文件，不访问网络。SHA256SUMS.txt 另附下载文件校验值。
