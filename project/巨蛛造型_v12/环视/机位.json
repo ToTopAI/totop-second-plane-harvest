@@ -1,0 +1,16 @@
+{
+  "source": "05_捕网蛛_v12.blend",
+  "views": 48,
+  "pose": 266,
+  "tilt": 9,
+  "lens": 46.8,
+  "first_yaw": -11,
+  "step": 7.5,
+  "size": [
+    1150,
+    874
+  ],
+  "total_probe_vertices": 428719,
+  "min_edge_margin": 0.07305599749088293,
+  "device": "GPU"
+}

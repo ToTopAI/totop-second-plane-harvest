@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>第二架Ⅱ · 丰收　/　天压下来</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0a0e12;color:#f2f1eb}body{margin:0;font:15px/1.75 "Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+main{width:min(93%,1450px);margin:auto}a,button,summary{color:inherit;text-decoration:none;cursor:pointer}a:hover,button:hover,summary:hover{color:#e6c39b}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f0bb80;outline-offset:3px}img{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#101a22}a[data-n]{display:block;cursor:zoom-in}
+header,.below,.meta,footer,nav,.intro,.actions{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding:18px 0 13px;font-size:13px;color:#bdc8d0;border-bottom:1px solid #32404c;letter-spacing:.08em}header strong{font-size:15px;color:#f3f1e9;letter-spacing:.16em}header strong:before{content:"";width:7px;height:7px;display:inline-block;margin:0 12px 2px 0;border-radius:50%;background:#ec5d54;box-shadow:0 0 9px #e65c4590}
+nav a{white-space:nowrap}h1,h2,h3,p{margin:0;font-weight:normal}h1,h2{font-family:"Songti SC","STSong","SimSun",serif;font-weight:bold}h1{font-size:clamp(28px,3.1vw,47px);letter-spacing:.17em;line-height:1.1}h2{font-size:26px;letter-spacing:.12em}h3{font-size:19px;margin:4px 0 8px;letter-spacing:.06em}
+.intro{margin:24px 0 21px;align-items:flex-end}.intro p{font-size:14px;color:#bcc7ce}.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.8vw,26px);width:min(100%,max(880px,123vh));margin:auto}.below{margin:10px 0 0;letter-spacing:.05em;font-size:16px}.below small,.meta,time,.hint{font:13px/1.6 Consolas,monospace;color:#a4b4c2}.below small{color:#deb788}
+.cut{display:flex;justify-content:space-between;align-items:baseline;gap:15px;border-top:1px solid #32404c;margin:40px 0 20px;padding-top:24px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:38px 22px}.grid article{min-width:0}.meta{margin-top:13px;gap:4px}.meta b{font-size:15px;color:#edc598}.grid p{color:#c2ced7;font-size:14px}.grid details{margin-top:12px;color:#c4a98c;font-size:13px}.grid details p{margin-top:9px;line-height:1.8}.grid .advice{color:#a1b1bc}.hint{font-family:inherit}
+footer{margin:42px 0 0;padding:17px 0 28px;border-top:1px solid #32404c;font-size:13px;color:#acb9c2}
+dialog{color:#f4f3ef;background:#080c10;border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;overflow:auto}dialog::backdrop{background:#080c10}body:has(dialog[open]){overflow:hidden}
+.reader{display:grid;min-height:100dvh;grid-template-columns:auto minmax(270px,350px);align-items:center;justify-content:center;gap:clamp(20px,5vw,85px);padding:16px 4vw}
+#hero{width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 32px);object-fit:contain;margin:auto}button{background:none;border:1px solid #455362;border-radius:3px;padding:8px 15px;font:inherit}button[disabled]{opacity:.28;cursor:default}.actions{justify-content:flex-start;flex-wrap:wrap;gap:10px;margin-top:26px;font-size:14px}.actions a{margin-left:auto;color:#b7c5d0}
+#exit{position:fixed;right:18px;top:18px;background:#0c1119df;border-color:#607182;padding:4px 12px;font-size:13px}
+aside h2{margin:13px 0 15px}aside p{color:#c5d0d7;margin:10px 0}#dir{border-top:1px solid #435462;margin-top:18px;padding-top:14px;color:#a4b3c1;font-size:14px}.k{color:#d6b690;letter-spacing:.06em}
+@media(max-width:990px){.grid{grid-template-columns:repeat(2,1fr)}.intro p{font-size:13px}.heroes{gap:10px}.below{font-size:14px}}
+@media(max-width:720px){main{width:92%}header{font-size:12px;letter-spacing:0;padding:12px 0}header strong{font-size:13px}nav{gap:12px}nav .pr{display:none}.intro{display:block;margin:20px 0 15px}.intro p{margin-top:10px;max-width:100%}.heroes{grid-template-columns:1fr;gap:21px;max-width:440px}.below{margin-top:6px}.grid{gap:28px 13px}.grid p{font-size:13px}.cut{display:block;margin-top:25px;padding-top:15px}.cut h2{font-size:23px}.hint{font-size:12px}.meta,time{font-size:11px}.meta{margin-top:9px}h3{font-size:16px;margin-top:1px}footer{font-size:11px;align-items:flex-start}.reader{display:block;padding:0 0 20px}aside{padding:13px 5vw 24px}#hero{max-height:76dvh}#exit{top:8px;right:8px}aside h2{margin:8px 0;font-size:22px}aside p{font-size:14px}.actions{margin-top:15px}button{padding:7px 12px}}
+@media(max-width:345px){.grid{grid-template-columns:1fr}.meta time{font-size:12px}header strong{letter-spacing:0}nav{gap:7px}}
+@media print{html,body{background:white;color:black}main{width:100%}header,.intro,.heroes,.cut,footer,details{display:none}.grid{display:block}.grid article{break-after:page;display:block}.grid img{width:auto;height:77vh;margin:auto}.grid p,.meta b,time{color:#111}.grid article:last-child{break-after:auto}}
+.choice{display:grid;max-width:min(100%,94vh);grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.5vw,28px);margin:auto}.comparetext{max-width:790px;font-size:15px;line-height:1.75;color:#c6d0d9;text-align:center;margin:20px auto 0}.comparetext a{color:#e7c397}.below{gap:4px}.intro p{color:#cfdae4}.meta b, .below small{color:#adc5dc}.grid article:last-child .meta b{color:#dfb889}.grid details{color:#b1cbdf}
+@media(max-width:500px){.choice .below small{display:none}.choice .below{font-size:13px}.comparetext{font-size:13px;text-align:left}header strong{font-size:12px;letter-spacing:.05em}header strong:before{margin-right:6px}}
+@media print{.choice,.comparetext{display:none}}</style>
+</head>
+<body>
+<main>
+<header><strong>第二架Ⅱ · 丰收</strong><nav><a href="#all">七幕分镜</a><a href="#end">结尾对照</a><a href="第二架_丰收_第八稿_天压下来.md">剧本</a><a class="pr" href="ImageGen_提示词.md">提示词</a></nav></header>
+<div class="intro"><h1>天压下来</h1><p>拽着那架飞机的丝，绷在了我们的机翼上。</p></div>
+<section class="heroes" aria-label="三张关键画面"><a data-n="1" class="spot" href="画面/02_同一根丝.png"><img src="画面/02_同一根丝.png" alt="同一根丝" width="936" height="1664"><div class="below"><span>同一根丝</span><small>02</small></div></a><a data-n="3" class="spot" href="画面/04_漫天蛛潮.png"><img src="画面/04_漫天蛛潮.png" alt="漫天蛛潮" width="936" height="1664"><div class="below"><span>漫天蛛潮</span><small>04</small></div></a><a data-n="6" class="spot" href="画面/07_天压下来.png"><img src="画面/07_天压下来.png" alt="天压下来" width="936" height="1664"><div class="below"><span>天压下来</span><small>07</small></div></a></section>
+<div class="cut" id="all"><h2>七幕分镜</h2><span class="hint">第八稿　/　24 秒　/　9∶16　/　点图放大，可按方向键或左右滑动换图</span></div>
+<section class="grid"><article id="s01"><a href="画面/01_引擎压窗.png" data-n="0"><img width="936" height="1664" src="画面/01_引擎压窗.png" alt="引擎压窗"></a><div class="meta"><b>01</b><time>0.00–2.25 s</time></div><h3>引擎压窗</h3><p>一只进气口从窗顶压下来。两架飞机的机翼之间，挤着几十架倒悬的客机。</p><details><summary>镜头调度</summary><p>开场就在动。叶片还在慢慢转。擦过窗顶的发动机挡住半边天，手机跟着往下一沉。它摆过去以后，最醒目的那条红尾还在往下坠，机头几乎碰到我们的翼尖。</p><p class="advice">先拍到带丝的发动机，再看到机群。借视差做出险些擦撞的感觉，舷窗和两架飞机之间都要留出真实距离。</p></details></article>
+<article id="s02"><a href="画面/02_同一根丝.png" data-n="1"><img width="936" height="1664" src="画面/02_同一根丝.png" alt="同一根丝"></a><div class="meta"><b>02</b><time>2.25–5.75 s</time></div><h3>同一根丝</h3><p>红尾机被拽了回去。它身上那股丝的另一头，贴上了我们的机翼。</p><details><summary>镜头调度</summary><p>几缕丝先在翼缘蹭出一道弧，滑了一段，绷住。银色翼面一下子暗了。手机顺着拉紧的丝抬起，云里垂下来一颗黑色的毒牙。红尾机就在牙尖下面。再高一点，才看见几只眼睛。</p><p class="advice">留住下方的机翼。牙尖和红尾机隔着一层飞快掠过的云。让巨蛛缓缓收拢触肢，飞机先有反应，蜘蛛的头几乎不动。</p></details></article>
+<article id="s03"><a href="画面/03_头顶.png" data-n="2"><img width="936" height="1664" src="画面/03_头顶.png" alt="头顶"></a><div class="meta"><b>03</b><time>5.75–8.50 s</time></div><h3>头顶</h3><p>机身向一侧歪去。手机往后一缩，刚好看见另一只巨蛛正在跨过我们。</p><details><summary>镜头调度</summary><p>近处的长毛从窗顶擦过，遮住那张脸。银色翼尖还在右下角，后面的云层却斜了。一对弯曲的前足一前一后落进两侧云里，正中那只巨蛛的腹部慢慢压低。</p><p class="advice">近腿遮挡四到六帧，借机退到广角。机翼随客舱保持相对稳定，云层随飞机侧倾而旋转。近腿靠视差扫过，身体移动要慢。</p></details></article>
+<article id="s04"><a href="画面/04_漫天蛛潮.png" data-n="3"><img width="936" height="1664" src="画面/04_漫天蛛潮.png" alt="漫天蛛潮"></a><div class="meta"><b>04</b><time>8.50–13.00 s</time></div><h3>漫天蛛潮</h3><p>两条腿之间，终于看见了整片天空。上面倒挂着的在往下爬，下面的正沿着网爬上来。</p><details><summary>镜头调度</summary><p>右上角还留着一道白光。近处的蛛足跨住斜网，下面一排黑影露出背，再往后，连最远的那层白云里都能分辨出一节节折起的腿。两张网靠到一起，最靠近机翼的几架客机被同时提了起来。</p><p class="advice">这一幕给足四秒半。机位稳住，等视线落到那条亮缝，再让最后一条腿从里面伸出来。远处的蜘蛛有停有走，只有近处两只在收同一股丝。</p></details></article>
+<article id="s05"><a href="画面/05_垂直的舷窗.png" data-n="4"><img width="936" height="1664" src="画面/05_垂直的舷窗.png" alt="垂直的舷窗"></a><div class="meta"><b>05</b><time>13.00–15.75 s</time></div><h3>垂直的舷窗</h3><p>一颗白茧从机翼下方升起。丝里有一排和我们一模一样的舷窗，整排都竖着。</p><details><summary>镜头调度</summary><p>手机沿着那排窗追到机鼻。底下是一层又一层垂进深云的白茧。有一盏红灯隔着厚丝亮了一下。近处几缕丝扫过我们自己的外窗，焦点被拉到玻璃上。</p><p class="advice">网边被提起，旁边机身和我们的相对速度短暂放缓。让窗外薄丝在红灯前掠过，借它遮住镜头的瞬间切到机外。</p></details></article>
+<article id="s06"><a href="画面/06_机身被提起.png" data-n="5"><img width="936" height="1664" src="画面/06_机身被提起.png" alt="机身被提起"></a><div class="meta"><b>06</b><time>15.75–19.25 s</time></div><h3>机身被提起</h3><p>镜头从另一侧的舷窗退开，露出我们的蓝色尾翼。机头还在往下沉，机身却被整张网吊了起来。</p><details><summary>镜头调度</summary><p>先认出翼缘那束白丝。网兜已经绕过机腹，另一边也开始吃力。镜头沿机身斜向后退，露出完整的飞机。再往上看，牵住飞机的几股主丝都绕在一条漆黑的巨腿上。</p><p class="advice">这是唯一一次切换到机外。从变焦转为摄影机真实后退。机鼻始终朝左下。先让机翼受力，等腹部的网兜绷直，再让整架机向上回摆。</p></details></article>
+<article id="s07"><a href="画面/07_天压下来.png" data-n="6"><img width="936" height="1664" src="画面/07_天压下来.png" alt="天压下来"></a><div class="meta"><b>07</b><time>19.25–24.00 s</time></div><h3>天压下来</h3><p>摄影机越退，刚才那些巨蛛就越小。黑云里移过一道弧光，那是一只更大蜘蛛的眼睛。</p><details><summary>镜头调度</summary><p>蓝尾机缩进网底。刚才逼到窗前的巨蛛，如今只占那条亮缝的一角。右边的腿略略一收，飞机和旁边几十颗白茧一起上升。最后一点白光从机背滑走。我们这架飞机的红灯在一片白茧间闪了一次。切黑。</p><p class="advice">约第 21 秒停住机位。眼睛藏在左上角，先看到银灰色的云掠过球面，再看出眼的弧度。最后一次收腿，近处的茧先摆，远处慢半拍。</p></details></article>
+<article id="s07B"><a href="画面/07B_备选_云后全脸.png" data-n="7"><img width="936" height="1664" src="画面/07B_备选_云后全脸.png" alt="备选 · 云后全脸"></a><div class="meta"><b>07B</b><time>19.25–24.00 s</time></div><h3>备选 · 云后全脸</h3><p>如果希望观众第一眼就看懂大小差距，可以用这张替换第七幕。</p><details><summary>镜头调度</summary><p>远处的云带横移，露出两颗眼睛和一对垂下的毒牙。近处那群能盖住客机的蜘蛛，全部落在它的脸下。</p><p class="advice">与第七幕二选一。全脸的尺寸更直观。暗版里那条正提网的腿，把机翼上的丝和最后一个动作接得更紧。</p></details></article></section>
+<div class="cut" id="end"><h2>两种结尾</h2><span class="hint">19.25–24.00 秒　/　同一时刻，二选一</span></div>
+<section class="choice" aria-label="结尾对照"><a data-n="6" class="spot" href="画面/07_天压下来.png"><img src="画面/07_天压下来.png" alt="天压下来" width="936" height="1664"><div class="below"><span>主选　巨腿提网</span><small>07</small></div></a><a data-n="7" class="spot" href="画面/07B_备选_云后全脸.png"><img src="画面/07B_备选_云后全脸.png" alt="备选 · 云后全脸" width="936" height="1664"><div class="below"><span>备选　云后全脸</span><small>07B</small></div></a></section>
+<p class="comparetext">左图的主丝从机翼一路拉到巨腿上。右图让两种体型的巨蛛同框，第一眼就能看清大小差距。<br><a href="天压下来_结尾对照.png">查看双图</a>　·　<a href="天压下来_三镜对照.png">查看三镜对照</a></p>
+<footer><div>内置 ImageGen 静态概念图　·　936 × 1664</div><a href="#">回到顶部</a></footer></main>
+<dialog id="modal" aria-labelledby="ct"><div class="reader">
+<div><img id="hero" alt="" width="936" height="1664"></div>
+<aside><div class="k" id="code"></div><h2 id="ct"></h2><p id="act"></p><p id="dir"></p><div class="actions"><button id="prev">上一张</button><button id="next">下一张</button><a id="orig" target="_blank" rel="noopener">查看大图 ↗</a></div></aside></div>
+<button id="exit" aria-label="关闭大图">关闭 ×</button></dialog>
+<script>
+const el=id=>document.getElementById(id), modal=el('modal'),hero=el('hero'),list=Array.from(document.querySelectorAll('.grid article'));
+let n=0, touch;
+function display(k){
+ if(k<0||k>=list.length)return;
+ n=k;const art=list[n],a=art.querySelector('a'),txt=q=>art.querySelector(q).textContent;
+ hero.src=a.href;hero.alt=txt('h3');el('ct').textContent=txt('h3');el('orig').href=a.href;
+ el('code').textContent=txt('b')+'　/　'+txt('time');el('act').textContent=txt(':scope > p')+' '+txt('details p');el('dir').textContent=txt('.advice');
+ el('prev').disabled=!n;el('next').disabled=n===list.length-1;
+ if(!modal.open)modal.showModal();modal.scrollTop=0;
+}
+document.querySelectorAll('a[data-n]').forEach(link=>link.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();display(+link.dataset.n)}));
+el('exit').onclick=()=>modal.close();el('prev').onclick=()=>display(n-1);el('next').onclick=()=>display(n+1);
+document.addEventListener('keydown',e=>{if(!modal.open)return;if(e.key==='ArrowRight')display(n+1);if(e.key==='ArrowLeft')display(n-1)});
+hero.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+hero.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0],x=p.clientX-touch.clientX,y=p.clientY-touch.clientY;if(Math.abs(x)>50&&Math.abs(x)>1.4*Math.abs(y))display(n-Math.sign(x));touch=null},{passive:true});
+</script>
+</body></html>

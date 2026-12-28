@@ -1,0 +1,16 @@
+{
+  "master": "97524a94c249cc183d72cee8072c87805a3999fc85ef3c5e6457351cd3ebf5ad",
+  "excerpt": "acd3e84881f4a1227f40139489fd16100732d5b65fe06dc35733354654471c76",
+  "first_frame": 144,
+  "end_exclusive": 468,
+  "frame_count": 324,
+  "fps": 24,
+  "seconds": 13.5,
+  "psnr_luma_min": 41.22080935545151,
+  "psnr_luma_median": 51.37746926487732,
+  "worst_frame": 239,
+  "sample_rate": 48000,
+  "stereo_checkpoints": 46,
+  "peak_offset_samples": 0,
+  "min_r": 0.9966404776335396
+}

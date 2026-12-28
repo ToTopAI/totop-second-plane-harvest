@@ -1,0 +1,18 @@
+{
+  "shootP": "shot=H camp=P frames=166,188,155,171,191,150:192 w=720 s=42 min=14 noise=.015 cpudenoise trace name=awake",
+  "verifyP": "shot=H camp=P frames=150:192 w=720 s=4 cpu trace nopic name=arc_check",
+  "shootB": "shot=H camp=B frames=192,204,224,244,261,278,286,299,192:300 w=720 s=54 min=17 noise=.0135 cpudenoise trace name=awake",
+  "verifyB": "shot=H camp=B frames=192:300 w=720 s=4 cpu trace nopic name=arc_check",
+  "shootC": "shot=H camp=C frames=300,344,356,403,416,428,440,448,300:372,400:450 w=720 s=46 min=15 noise=.014 cpudenoise trace pace name=awake",
+  "verifyC": "shot=H camp=C frames=300:450 w=720 s=4 cpu elastic trace nopic name=arc_check",
+  "shootD0": "shot=D camp=D frames=450,456,450:460 w=720 s=42 min=13 noise=.015 cpudenoise pace name=awake",
+  "shootD1": "shot=D camp=D frames=460,472,483,460:484 w=720 s=40 min=12 noise=.016 cpudenoise fullweb pace name=awake",
+  "finishP": "shot=H camp=P frames=169:191 w=720 s=42 min=14 noise=.015 cpudenoise trace pace overwrite name=awake",
+  "spars": "shot=H camp=C frames=372:386 w=720 s=46 min=15 noise=.014 cpu trace elastic name=kick",
+  "spars_tail": "shot=H camp=C frames=386:400 w=720 s=46 min=15 noise=.014 cpudenoise trace elastic pace name=kick",
+  "testCurtain": "shot=X camp=C frames=390,350 w=720 s=13 min=6 noise=.018 cpudenoise lightprobe testbars elastic name=cutbars bbox=184,384,630,826",
+  "probeBand": "shot=Y camp=C frames=350,390 w=720 s=4 cpu nopic elastic name=probeBand",
+  "bankLenses": "shot=H camp=C frames=350,390,358,404,375,420 w=720 s=16 min=7 noise=.018 cpudenoise gentle elastic trace name=handled pace",
+  "tailEdge": "shot=H camp=C frames=427,411 w=720 s=22 min=10 noise=.015 cpudenoise gentle selvedge elastic trace name=threadtail bbox=265,103,648,620",
+  "bankFinal": "shot=H camp=C frames=350,358,390,375,404,420,427,300:450 w=720 s=54 min=18 noise=.013 cpudenoise trace elastic gentle selvedge pace name=depth"
+}

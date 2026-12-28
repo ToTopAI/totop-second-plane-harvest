@@ -1,0 +1,1094 @@
+{
+  "source": "05_捕网蛛_v12.blend",
+  "frames": [
+    192,
+    299
+  ],
+  "legs": {
+    "L1": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 45320,
+      "animated": [
+        "L1.5   /   Tibia",
+        "L1.6   /   Metatarsus",
+        "L1.7   /   Tarsus"
+      ],
+      "tip_travel_max": 0.18967251998768334,
+      "max_frame": 278,
+      "probes": [
+        {
+          "joint": "L1.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.11953417666910124,
+              "other_toes": 0.0,
+              "attachment_error": 6.109476089477539e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.11953375691390483,
+              "other_toes": 0.0,
+              "attachment_error": 2.561137080192566e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.19309383519725337,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.19309383278567308,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.11977778580872048,
+              "other_toes": 0.0,
+              "attachment_error": 3.762543201446533e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.11977847441736245,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.33311389816251924,
+              "other_toes": 0.0,
+              "attachment_error": 3.5762786865234375e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.33311346271510445,
+              "other_toes": 0.0,
+              "attachment_error": 2.905726432800293e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3517308175847681,
+              "other_toes": 0.0,
+              "attachment_error": 3.427267074584961e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.35173098373074063,
+              "other_toes": 0.0,
+              "attachment_error": 3.8743019104003906e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.1633029109373743,
+              "other_toes": 0.0,
+              "attachment_error": 1.1920928955078125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.16330322059417826,
+              "other_toes": 0.0,
+              "attachment_error": 2.980232238769531e-07
+            }
+          ]
+        },
+        {
+          "joint": "L1.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.07193061401826843,
+              "other_toes": 0.0,
+              "attachment_error": 1.1920928955078125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.07193031845021138,
+              "other_toes": 0.0,
+              "attachment_error": 8.940696716308594e-08
+            }
+          ]
+        }
+      ]
+    },
+    "R1": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 45287,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "R1.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.16969865011385957,
+              "other_toes": 0.0,
+              "attachment_error": 5.662441253662109e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.1696988936479688,
+              "other_toes": 0.0,
+              "attachment_error": 3.1013041734695435e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.1302277995499406,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.1302282652897782,
+              "other_toes": 0.0,
+              "attachment_error": 3.129243850708008e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.4096510636998533,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.409651243302627,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.42034563506871425,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.42034582213204946,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3897564524366275,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3897562439528016,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.20078450007350085,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.20078466589689997,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R1.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.06585853245927047,
+              "other_toes": 0.0,
+              "attachment_error": 9.685754776000977e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.06585805474812731,
+              "other_toes": 0.0,
+              "attachment_error": 3.0919909477233887e-07
+            }
+          ]
+        }
+      ]
+    },
+    "L2": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 27679,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "L2.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.31479026213484496,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3147900239715196,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2979699931221302,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.2979697516726564,
+              "other_toes": 0.0,
+              "attachment_error": 5.364418029785156e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.25722993610982287,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.2572294672437758,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3204824369149352,
+              "other_toes": 0.0,
+              "attachment_error": 5.960464477539063e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3204825729904324,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3042717701374211,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.30427175058206807,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.167683072629506,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.16768283346150759,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L2.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.07334945522632305,
+              "other_toes": 0.0,
+              "attachment_error": 3.8743019104003906e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.07334942571556774,
+              "other_toes": 0.0,
+              "attachment_error": 1.1920928955078125e-07
+            }
+          ]
+        }
+      ]
+    },
+    "R2": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 27687,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "R2.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.4000666400785789,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.4000663002023182,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3990030797450966,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.39900293969764555,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.316687997130438,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3166879941896174,
+              "other_toes": 0.0,
+              "attachment_error": 1.1920928955078125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.35410358012298426,
+              "other_toes": 0.0,
+              "attachment_error": 1.6763806343078613e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3541034413859644,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.31993897978035607,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.31993930289432504,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.16678662154131207,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.16678651474887407,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R2.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.06443050530142261,
+              "other_toes": 0.0,
+              "attachment_error": 8.940696716308594e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.06443057288832617,
+              "other_toes": 0.0,
+              "attachment_error": 8.940696716308594e-08
+            }
+          ]
+        }
+      ]
+    },
+    "L3": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 26547,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "L3.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.4192798455389782,
+              "other_toes": 0.0,
+              "attachment_error": 5.178153514862061e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.41927972711892464,
+              "other_toes": 0.0,
+              "attachment_error": 1.341104507446289e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.36802004921519305,
+              "other_toes": 0.0,
+              "attachment_error": 1.1920928955078125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.36802002238656006,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.30098281568557883,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.30098281181773934,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2950460349448104,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.2950465463027291,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2845158096698139,
+              "other_toes": 0.0,
+              "attachment_error": 6.332993507385254e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.28451579821305484,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.1594648717298951,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.15946502941789753,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L3.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.06534173321692331,
+              "other_toes": 0.0,
+              "attachment_error": 3.7997961044311523e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.0653417359450566,
+              "other_toes": 0.0,
+              "attachment_error": 1.862645149230957e-07
+            }
+          ]
+        }
+      ]
+    },
+    "R3": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 26550,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "R3.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.37285945838013224,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3728597081584982,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R3.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.35167485799357756,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.35167463554059514,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "R3.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2931911576732791,
+              "other_toes": 0.0,
+              "attachment_error": 1.4901161193847656e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.29319139047610926,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R3.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3083316502509731,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3083315513996508,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R3.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2939947700891213,
+              "other_toes": 0.0,
+              "attachment_error": 2.9802322387695312e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.29399507555778204,
+              "other_toes": 0.0,
+              "attachment_error": 5.960464477539063e-08
+            }
+          ]
+        },
+        {
+          "joint": "R3.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.16439084846909963,
+              "other_toes": 0.0,
+              "attachment_error": 7.264316082000732e-08
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.16439131089811523,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R3.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.07063639853375416,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.07063586413772498,
+              "other_toes": 0.0,
+              "attachment_error": 1.564621925354004e-07
+            }
+          ]
+        }
+      ]
+    },
+    "L4": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 30426,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "L4.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.596473144582913,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.5964733553694782,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.5588772311181028,
+              "other_toes": 0.0,
+              "attachment_error": 6.183981895446777e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.5588773760963718,
+              "other_toes": 0.0,
+              "attachment_error": 2.60770320892334e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.4542629403829408,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.454263450365904,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.34392933619209953,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.34392977038495287,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3183584125480848,
+              "other_toes": 0.0,
+              "attachment_error": 2.682209014892578e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.31835831676439647,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.16951020841939887,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.169510837847239,
+              "other_toes": 0.0,
+              "attachment_error": 2.60770320892334e-07
+            }
+          ]
+        },
+        {
+          "joint": "L4.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.06434216190810155,
+              "other_toes": 0.0,
+              "attachment_error": 2.8312206268310547e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.06434115213206337,
+              "other_toes": 0.0,
+              "attachment_error": 2.384185791015625e-07
+            }
+          ]
+        }
+      ]
+    },
+    "R4": {
+      "joints": 7,
+      "coat_groups": 61,
+      "curves": 30456,
+      "animated": [],
+      "tip_travel_max": 0.0,
+      "max_frame": 192,
+      "probes": [
+        {
+          "joint": "R4.1   /   Coxa",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.5403388158943468,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.54033906064407,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.2   /   Trochanter",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.4669912588931128,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.4669913573618666,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.3   /   Femur",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.3814092926982719,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.3814096195931815,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.4   /   Patella",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.29030438049939944,
+              "other_toes": 0.0,
+              "attachment_error": 4.991888999938965e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.29030481679930903,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.5   /   Tibia",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.2991205877075,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.2991208143144212,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.6   /   Metatarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.18061231052355545,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.180611679499021,
+              "other_toes": 0.0,
+              "attachment_error": 4.76837158203125e-07
+            }
+          ]
+        },
+        {
+          "joint": "R4.7   /   Tarsus",
+          "tests": [
+            {
+              "degrees": -5,
+              "tip_displacement": 0.08701724777534076,
+              "other_toes": 0.0,
+              "attachment_error": 1.4901161193847656e-07
+            },
+            {
+              "degrees": 5,
+              "tip_displacement": 0.08701695408579992,
+              "other_toes": 0.0,
+              "attachment_error": 3.5762786865234375e-07
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constraints": 0,
+  "drivers": 0,
+  "timeline_max_pivot_gap": 2.7314279645418166e-07,
+  "timeline_max_length_error": 3.366163530138522e-07,
+  "test": {
+    "probe_frame": 266,
+    "turn_degrees": [
+      -5,
+      5
+    ],
+    "attempts": 112,
+    "max_cross_motion": 0.0,
+    "max_attachment_error": 6.183981895446777e-07,
+    "max_gap": 6.743495761743046e-07,
+    "max_length_error": 9.795266433521022e-07,
+    "min_tip_response": 0.06434115213206337,
+    "max_final_drift": 0.0
+  },
+  "fixed_support_webs": {
+    "R1": [
+      "Foot contact R1.0",
+      "Foot contact R1.1"
+    ],
+    "L2": [
+      "Foot contact L2.0",
+      "Foot contact L2.1"
+    ],
+    "R2": [
+      "Foot contact R2.0",
+      "Foot contact R2.1"
+    ],
+    "L3": [
+      "Foot contact L3.0",
+      "Foot contact L3.1"
+    ],
+    "R3": [
+      "Foot contact R3.0",
+      "Foot contact R3.1"
+    ],
+    "L4": [
+      "Foot contact L4.0",
+      "Foot contact L4.1"
+    ],
+    "R4": [
+      "Foot contact R4.0",
+      "Foot contact R4.1"
+    ]
+  },
+  "passed": true
+}

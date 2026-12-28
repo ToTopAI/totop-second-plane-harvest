@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>第二架Ⅱ · 丰收　/　第十一稿 · 窗顶的巨蛛</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0a0e12;color:#f2f1eb}body{margin:0;font:15px/1.75 "Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+main{width:min(93%,1450px);margin:auto}a,button,summary{color:inherit;text-decoration:none;cursor:pointer}a:hover,button:hover,summary:hover{color:#e6c39b}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f0bb80;outline-offset:3px}img{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#101a22}a[data-n]{display:block;cursor:zoom-in}
+header,.below,.meta,footer,nav,.intro,.actions{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding:18px 0 13px;font-size:13px;color:#bdc8d0;border-bottom:1px solid #32404c;letter-spacing:.08em}header strong{font-size:15px;color:#f3f1e9;letter-spacing:.16em}header strong:before{content:"";width:7px;height:7px;display:inline-block;margin:0 12px 2px 0;border-radius:50%;background:#ec5d54;box-shadow:0 0 9px #e65c4590}
+nav a{white-space:nowrap}h1,h2,h3,p{margin:0;font-weight:normal}h1,h2{font-family:"Songti SC","STSong","SimSun",serif;font-weight:bold}h1{font-size:clamp(28px,3.1vw,47px);letter-spacing:.17em;line-height:1.1}h2{font-size:26px;letter-spacing:.12em}h3{font-size:19px;margin:4px 0 8px;letter-spacing:.06em}
+.intro{margin:24px 0 21px;align-items:flex-end}.intro p{font-size:14px;color:#bcc7ce}.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.8vw,26px);width:min(100%,max(880px,123vh));margin:auto}.below{margin:10px 0 0;letter-spacing:.05em;font-size:16px}.below small,.meta,time,.hint{font:13px/1.6 Consolas,monospace;color:#a4b4c2}.below small{color:#deb788}
+.cut{display:flex;justify-content:space-between;align-items:baseline;gap:15px;border-top:1px solid #32404c;margin:40px 0 20px;padding-top:24px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:38px 22px}.grid article{min-width:0}.meta{margin-top:13px;gap:4px}.meta b{font-size:15px;color:#edc598}.grid p{color:#c2ced7;font-size:14px}.grid details{margin-top:12px;color:#c4a98c;font-size:13px}.grid details p{margin-top:9px;line-height:1.8}.grid .advice{color:#a1b1bc}.hint{font-family:inherit}
+footer{margin:42px 0 0;padding:17px 0 28px;border-top:1px solid #32404c;font-size:13px;color:#acb9c2}
+dialog{color:#f4f3ef;background:#080c10;border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;overflow:auto}dialog::backdrop{background:#080c10}body:has(dialog[open]){overflow:hidden}
+.reader{display:grid;min-height:100dvh;grid-template-columns:auto minmax(270px,350px);align-items:center;justify-content:center;gap:clamp(20px,5vw,85px);padding:16px 4vw}
+#hero{width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 32px);object-fit:contain;margin:auto}button{background:none;border:1px solid #455362;border-radius:3px;padding:8px 15px;font:inherit}button[disabled]{opacity:.28;cursor:default}.actions{justify-content:flex-start;flex-wrap:wrap;gap:10px;margin-top:26px;font-size:14px}.actions a{margin-left:auto;color:#b7c5d0}
+#exit{position:fixed;right:18px;top:18px;background:#0c1119df;border-color:#607182;padding:4px 12px;font-size:13px}
+aside h2{margin:13px 0 15px}aside p{color:#c5d0d7;margin:10px 0}#dir{border-top:1px solid #435462;margin-top:18px;padding-top:14px;color:#a4b3c1;font-size:14px}.k{color:#d6b690;letter-spacing:.06em}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(2,1fr)}.intro p{font-size:13px}.heroes{gap:10px}.below{font-size:14px}}
+@media(max-width:720px){main{width:92%}header{font-size:12px;letter-spacing:0;padding:12px 0}header strong{font-size:13px}nav{gap:12px}nav .pr{display:none}.intro{display:block;margin:20px 0 15px}.intro p{margin-top:10px;max-width:100%}.heroes{grid-template-columns:1fr;gap:21px;max-width:440px}.below{margin-top:6px}.grid{gap:28px 13px}.grid p{font-size:13px}.cut{display:block;margin-top:25px;padding-top:15px}.cut h2{font-size:23px}.hint{font-size:12px}.meta,time{font-size:11px}.meta{margin-top:9px}h3{font-size:16px;margin-top:1px}footer{font-size:11px;align-items:flex-start}.reader{display:block;padding:0 0 20px}aside{padding:13px 5vw 24px}#hero{max-height:76dvh}#exit{top:8px;right:8px}aside h2{margin:8px 0;font-size:22px}aside p{font-size:14px}.actions{margin-top:15px}button{padding:7px 12px}}
+@media(max-width:345px){.grid{grid-template-columns:1fr}.meta time{font-size:12px}header strong{letter-spacing:0}nav{gap:7px}}
+@media print{html,body{background:white;color:black}main{width:100%}header,.intro,.heroes,.cut,footer,details{display:none}.grid{display:block}.grid article{break-after:page;display:block}.grid img{width:auto;height:77vh;margin:auto}.grid p,.meta b,time{color:#111}.grid article:last-child{break-after:auto}}
+
+.below{gap:6px}.intro p{color:#cfdae4}.meta b, .below small{color:#b8cce0}.grid details{color:#b1cbdf}
+footer a{white-space:nowrap}.cut a{text-decoration:underline;text-underline-offset:4px}.cut a:hover{color:#eacb9b}
+@media(max-width:500px){header strong{font-size:12px;letter-spacing:.05em}header strong:before{margin-right:5px}.intro p{max-width:27em}.cut a{font-size:12px}}
+@media(min-width:1051px) and (max-width:1350px){.grid{grid-template-columns:repeat(3,1fr)}}.spot small{flex-shrink:0}nav{letter-spacing:0}.intro p{max-width:42em} .intro h1{flex-shrink:0} .lab{margin:20px auto;max-width:960px}.lab a{text-decoration:underline;text-underline-offset:4px} .lab p{color:#bacbd5}.lab .render{display:grid;gap:16px;grid-template-columns:repeat(2,1fr)}.lab img{height:auto;aspect-ratio:auto}.lab video{display:block;width:100%;max-height:76vh;object-fit:contain;margin:18px auto;background:#0c1118} @media(max-width:560px){.lab .render{grid-template-columns:1fr}nav .lablink{display:none}}
+.studio{max-width:1160px;margin:28px auto 0;display:grid;grid-template-columns:minmax(225px,min(42%,48vh)) minmax(355px,510px);align-items:center;justify-content:center;gap:clamp(24px,5vw,84px)}
+.studio #proof{display:block;text-decoration:none;cursor:zoom-in}
+.studio .enlarge img,.studio .bar img{aspect-ratio:9/16;object-fit:cover}
+.studio .tag,.studio .bar span,.studio .bar small{font:13px/1.55 "Consolas","Microsoft YaHei UI",sans-serif;color:#c7d4df}
+.studio .tag{letter-spacing:.09em;color:#dfbe99}
+.studio h2{margin:7px 0 20px;letter-spacing:.11em;font-size:clamp(21px,2.35vw,32px)}
+.studio .swap{display:inline-flex;gap:4px;background:#171f27;padding:4px;border-radius:5px;margin:0 0 15px}
+.studio .swap button{font:inherit;padding:5px 15px;color:#bdcbd5;border:none;border-radius:4px;background:none;line-height:1.65}
+.studio .swap button[aria-pressed=true]{background:#e7d7c0;color:#161c20}
+.studio #desc{min-height:3.5em;margin-bottom:16px;color:#d5dee4}
+.studio .bar{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 19px}
+.studio .bar button{display:block;padding:0;border:0;border-radius:0;background:none;text-align:left}
+.studio .bar button img{margin:4px 0 5px;background:#141b21;opacity:.72}
+.studio .bar button:hover img,.studio .bar button[aria-pressed=true] img{opacity:1}
+.studio .bar button[aria-pressed=true] img{outline:2px solid #e7c496;outline-offset:1px}
+.studio .bar button[aria-pressed=true] small,.studio .bar button[aria-pressed=true] span{color:#f9d7b2}
+.studio .small{font-size:13px;line-height:1.75;color:#98aaba}
+.studio .files{display:flex;gap:20px;flex-wrap:wrap;margin-top:25px;font-size:14px}
+@media(max-width:810px){.studio{display:flex;flex-direction:column;max-width:480px;gap:17px}.studio .enlarge{width:min(100%,40vh)}.studio h2{margin:5px 0 12px}.studio .swap button{font-size:14px}.studio .tag{font-size:12px}.studio .bar{gap:9px}.studio .files{margin:18px 0;gap:14px;font-size:13px}.studio .bar button small{font-size:12px}.studio .notes{width:100%}.studio #desc{min-height:4em;font-size:14px}}
+@media(max-width:560px){.intro p{max-width:27em}.cut .hint{display:block;padding:5px 0}.studio .bar button img{max-height:none}.jump{display:inline-block;text-decoration:underline;text-underline-offset:4px;color:#e5c59e}}
+
+</style>
+</head>
+<body><main>
+<header><strong>第二架Ⅱ · 丰收</strong><nav><a href="#all">整片分镜</a><a href="第二架_丰收_第十一稿_窗顶的巨蛛.md">剧本</a><a class="lablink" href="#model">三维试镜</a><a class="pr" href="ImageGen_提示词.md">提示词</a></nav></header><div class="intro" id="zoom"><h1>窗顶的巨蛛</h1><p>放大了才看清，两架飞机上的丝绕在同一条前足上。　<a class="jump" href="#model" style="color:#e5c59e;text-decoration:underline;text-underline-offset:4px">对照三维实渲 ↓</a></p></div><section class="heroes key" aria-label="从舷窗看清一只蜘蛛"><a data-n="5" class="spot" href="画面/05A_翼尖的线.png"><img src="画面/05A_翼尖的线.png" alt="翼尖的线" width="936" height="1664"><div class="below"><span>沿着翼尖的丝抬头</span><small>05A</small></div></a><a data-n="7" class="spot" href="画面/05C_螯牙下的客机.png"><img src="画面/05C_螯牙下的客机.png" alt="螯牙下的客机" width="936" height="1664"><div class="below"><span>手机放大，眼窝里有一道光</span><small>05C</small></div></a><a data-n="8" class="spot" href="画面/06_洞壁上的蛛群.png"><img src="画面/06_洞壁上的蛛群.png" alt="洞壁上的蛛群" width="936" height="1664"><div class="below"><span>退回广角，下面还有</span><small>06</small></div></a></section><div class="cut" id="all"><h2>十二张分镜</h2><span class="hint">第十一稿　/　26 秒　/　9∶16　/　点图放大，可用方向键或左右滑动</span></div><section class="grid"><article id="s01"><a href="画面/01_窗边的旅行照.png" data-n="0"><img width="936" height="1664" src="画面/01_窗边的旅行照.png" alt="窗边的旅行照"></a><div class="meta"><b>01</b><time>00.00–01.75 s</time></div><h3>窗边的旅行照</h3><p>乘客在拍机翼下那片闪光的海。右边恰好飞来一架红尾客机。</p><details><summary>舷窗 · 取景</summary><p>手机先向下一点，把翼尖放回画面。停一下等红尾机飞进两团云之间。它的机头忽然一沉。</p><p class="advice">左上角留两点淡淡的客舱灯反光。前一秒安稳，红尾机先偏离航向，手机才追过去。</p></details></article>
+<article id="s02"><a href="画面/02_放大红尾机.png" data-n="1"><img width="936" height="1664" src="画面/02_放大红尾机.png" alt="放大红尾机"></a><div class="meta"><b>02</b><time>01.75–03.50 s</time></div><h3>放大红尾机</h3><p>手机放大，红尾机背上有几根亮丝。左上角的雾里，还有一架机头朝下。</p><details><summary>舷窗 · 手动放大</summary><p>第一次推近没跟准，机头偏出了画面中心。稍稍回调，才看见几根线正沿着翼根收紧。飞机停在半空，又向上回摆了一点。</p><p class="advice">保留一次很短的变焦停顿和焦点修正。不出现手、手机界面或数码标记。</p></details></article>
+<article id="s03"><a href="画面/03_云里有个洞.png" data-n="2"><img width="936" height="1664" src="画面/03_云里有个洞.png" alt="云里有个洞"></a><div class="meta"><b>03</b><time>03.50–05.50 s</time></div><h3>云里有个洞</h3><p>镜头退回来。右边还是蓝天，左边整片白云长出了纤维。底下吊着几十架飞机。</p><details><summary>舷窗 · 退回广角</summary><p>飞机前进，近处的白丝很快向后掠，远处一架架客机几乎没动。红尾机缩回翼尖上方。网棚的阴影开始扫过金属翼面。</p><p class="advice">先让人看见半边天还亮着，再看清上方往下垂的网。洞口歪向画面一侧，别让镜头对着正圆的隧道飞。</p></details></article>
+<article id="s04A"><a href="画面/04A_引擎擦窗.png" data-n="3"><img width="936" height="1664" src="画面/04A_引擎擦窗.png" alt="引擎擦窗"></a><div class="meta"><b>04A</b><time>05.50–06.25 s</time></div><h3>引擎擦窗</h3><p>一道黑影横穿窗顶。一只裹着丝的发动机几乎把天光全挡住了。</p><details><summary>舷窗 · 近物遮挡</summary><p>进气口贴着画面上沿扫过。手机下意识往回一缩，近处的机腹遮住窗外。</p><p class="advice">沿用第八稿开场图。靠本机前进造成遮挡，远近两机在空间里错开。发动机最暗处只占几帧。</p></details></article>
+<article id="s04B"><a href="画面/04B_回望入口.png" data-n="4"><img width="936" height="1664" src="画面/04B_回望入口.png" alt="回望入口"></a><div class="meta"><b>04B</b><time>06.25–08.00 s</time></div><h3>回望入口</h3><p>再抬起来时，蓝天只剩右上角一小块。开头玻璃上那两点客舱灯光又出现了。</p><details><summary>舷窗 · 回望</summary><p>红尾机悬在亮处，顺着飞行方向慢慢滑向舷窗中间。机翼一颤，一缕细丝伏在金属翼面上。洞口的光忽然被一片黑影截去大半。</p><p class="advice">手持的手机微微偏向后侧，窗外曝光慢半拍回升。保持翼尖的位置和左上角那两点灯光。</p></details></article>
+<article id="s05A"><a href="画面/05A_翼尖的线.png" data-n="5"><img width="936" height="1664" src="画面/05A_翼尖的线.png" alt="翼尖的线"></a><div class="meta"><b>05A</b><time>08.00–08.75 s</time></div><h3>翼尖的线</h3><p>手机追着那架红尾机。它向上一弹，翼尖上的一束白丝也抖了一下。</p><details><summary>舷窗 · 原焦段</summary><p>沿着翼尖的亮丝抬高镜头。它绕在一条黑色前足上。再抬一点，满是倒刺的一节长腿横在窗顶，另一边一直伸出画面。灯光擦过一对朝下的黑螯牙。</p><p class="advice">窗沿、机翼和远机都留在画面内。右上角的光给出步足轮廓。让观众先看到三者连在一起，再找到丝上方的眼睛。</p></details></article>
+<article id="s05B"><a href="画面/05B_压在头顶.png" data-n="6"><img width="936" height="1664" src="画面/05B_压在头顶.png" alt="压在头顶"></a><div class="meta"><b>05B</b><time>08.75–10.00 s</time></div><h3>压在头顶</h3><p>乘客把手机对准那只蜘蛛，手动推近。红尾机还没有它的一颗螯牙长。</p><details><summary>舷窗 · 变焦中段</summary><p>第一下推得有点偏，画面从红尾机追到螯牙底下。稍稍往右补，暗处现出一片压得很低的头胸甲。足节卡在丝结里，一动不动。</p><p class="advice">镜头从起始视角放大到约 1.5 倍，停一拍。窗框先出画，右下还剩一小块银翼。飞机和蜘蛛的大小同步变化。</p></details></article>
+<article id="s05C"><a href="画面/05C_螯牙下的客机.png" data-n="7"><img width="936" height="1664" src="画面/05C_螯牙下的客机.png" alt="螯牙下的客机"></a><div class="meta"><b>05C</b><time>10.00–12.50 s</time></div><h3>螯牙下的客机</h3><p>再推一下，甲壳下的一道黑缝里，几颗湿亮的眼睛同时接到天光。</p><details><summary>舷窗 · 约 2.5 倍</summary><p>焦点从一根近丝跳到它的眼窝。前面那颗螯牙内侧有一排细齿。触肢分开，右边那条前足往回一收。红尾机先侧倾。半拍后，我们的窗框也猛地震了一下。</p><p class="advice">锁住座位到蜘蛛的距离，只变焦、转手机。用两秒看清眼群、螯牙、足钩和红尾机。它不扑窗，不朝镜头转眼。丝压在足节上，受力前先有少许松弛。</p></details></article>
+<article id="s06"><a href="画面/06_洞壁上的蛛群.png" data-n="8"><img width="936" height="1664" src="画面/06_洞壁上的蛛群.png" alt="洞壁上的蛛群"></a><div class="meta"><b>06</b><time>12.50–16.25 s</time></div><h3>洞壁上的蛛群</h3><p>手机被震低。刚才那只还在左上方，翼尖底下却横过另一条腿。</p><details><summary>舷窗 · 猛退回广角</summary><p>机翼两侧各有一只巨蛛从丝幕后探出来。顺着它们的足尖往下看，远处的网也在动。一层又一层巨蛛挤满整面洞壁。</p><p class="advice">拉回时先让观众找到同一架红尾机，再向下转。最近的前足挡光，稍远的从侧面跨过，深处只露出轮廓。蜘蛛的动作错开。</p></details></article>
+<article id="s07"><a href="画面/07_垂直的舷窗.png" data-n="9"><img width="936" height="1664" src="画面/07_垂直的舷窗.png" alt="垂直的舷窗"></a><div class="meta"><b>07</b><time>16.25–18.75 s</time></div><h3>垂直的舷窗</h3><p>旁边一颗白茧转了过来。裂缝里露出竖着的一排舷窗。</p><details><summary>舷窗 · 向下看</summary><p>手机顺着窗户追到机鼻。底下还有几百颗同样的茧。对面一盏红灯隔着丝亮了一下。焦点突然落回玻璃，湿丝已经粘上我们自己的窗。</p><p class="advice">丝在玻璃上的接触点固定，外侧的自由端被风拉动。白丝擦过镜头时，按相同的窗形和丝线方向切到机外。</p></details></article>
+<article id="s08"><a href="画面/08_窗外是我们.png" data-n="10"><img width="936" height="1664" src="画面/08_窗外是我们.png" alt="窗外是我们"></a><div class="meta"><b>08</b><time>18.75–21.50 s</time></div><h3>窗外是我们</h3><p>白丝下面露出我们这一排舷窗。两扇窗还亮着。镜头后退，蓝色尾翼第一次完整入画。</p><details><summary>机外 · 侧向后退</summary><p>机翼外侧先被拖偏，随后机腹沉进网兜。机头低着，整架飞机却被往上提。顺着那股承重丝看过去，另一端正绕在一条巨腿上。</p><p class="advice">全片只在这里换一次视角。镜头离开客舱后仍在蛛巢内部。前景丝束比远壁移动快，机头始终朝左下。</p></details></article>
+<article id="s09"><a href="画面/09_巢底.png" data-n="11"><img width="936" height="1664" src="画面/09_巢底.png" alt="巢底"></a><div class="meta"><b>09</b><time>21.50–26.00 s</time></div><h3>巢底</h3><p>再向后退，成群的巨蛛压在蓝尾机上方。左边那根黑色的柱子，露出了一排朝内的细齿。</p><details><summary>机外 · 巢底大远景</summary><p>视线沿着细齿上去，弯曲的螯牙一直连到洞顶。顶上有一道和刚才一模一样的眼窝。光沿着一颗眼睛滑过去。蓝尾机被提起，下面密密麻麻的白茧迟一步摇晃。红灯一闪，切黑。</p><p class="advice">最后约 2.5 秒停住镜头。蓝尾机只占画宽一成左右。最大的那只只露出一排眼睛、一颗螯牙和一截前足。</p></details></article></section><div class="cut" id="end"><h2>最后的白茧</h2><span class="hint">切到机外，继续向巢底退</span></div><section class="heroes finish" aria-label="全景"><a data-n="9" class="spot" href="画面/07_垂直的舷窗.png"><img src="画面/07_垂直的舷窗.png" alt="垂直的舷窗" width="936" height="1664"><div class="below"><span>白茧里那排舷窗</span><small>07</small></div></a><a data-n="10" class="spot" href="画面/08_窗外是我们.png"><img src="画面/08_窗外是我们.png" alt="窗外是我们" width="936" height="1664"><div class="below"><span>被提起的是我们这架</span><small>08</small></div></a><a data-n="11" class="spot" href="画面/09_巢底.png"><img src="画面/09_巢底.png" alt="巢底" width="936" height="1664"><div class="below"><span>洞顶也有一排眼睛</span><small>09</small></div></a></section><div class="cut" id="model"><h2>单蛛三维试镜</h2><span class="hint">Blender 5.2　/　Cycles　/　720 × 1280</span></div>
+<section class="lab studio" aria-label="概念与模型对照">
+<div class="enlarge">
+<a id="proof" href="三维/巨蛛试镜_266.png" target="_blank" rel="noopener"><img id="still" src="三维/巨蛛试镜_266.png" alt="三维实渲，眼窝对焦" width="720" height="1280"></a>
+</div><div class="notes">
+<div class="tag" id="legend" aria-live="polite">三维实渲　/　第 266 帧　/　11.08 秒</div>
+<h2 id="what">眼窝合焦</h2>
+<div class="swap" role="group" aria-label="切换图像来源"><button id="rendered" type="button" aria-pressed="true">三维实渲</button><button id="painted" type="button" aria-pressed="false">分镜概念</button></div>
+<p id="desc">低头时眼睛藏在甲壳下面。看近侧螯牙的倒齿，再找下方那架红尾机。</p>
+<div class="bar" role="group" aria-label="四个三维关键帧">
+<button type="button" aria-pressed="false" data-frame="202" data-art="画面/05A_翼尖的线.png" data-pose="翼尖的丝" data-note="从银翼的尖端顺着丝往上看。红尾机的吊线和本机翼尖的丝汇在同一条前足上。"><span>202</span><img src="三维/巨蛛试镜_202.png" alt="翼尖的丝" width="720" height="1280"><small>约 1 倍</small></button>
+<button type="button" aria-pressed="false" data-frame="231" data-art="画面/05B_压在头顶.png" data-pose="第一次停住" data-note="手上第一次放大。窗框消失，翼尖只剩一点。靠得最近的腿把上方的光截成两段。"><span>231</span><img src="三维/巨蛛试镜_231.png" alt="第一次停住" width="720" height="1280"><small>约 1.5 倍</small></button>
+<button type="button" aria-pressed="true" data-frame="266" data-art="画面/05C_螯牙下的客机.png" data-pose="眼窝合焦" data-note="低头时眼睛藏在甲壳下面。看近侧螯牙的倒齿，再找下方那架红尾机。"><span>266</span><img src="三维/巨蛛试镜_266.png" alt="眼窝合焦" width="720" height="1280"><small>约 2.5 倍</small></button>
+<button type="button" aria-pressed="false" data-frame="283" data-art="画面/05C_螯牙下的客机.png" data-pose="前足收紧" data-note="和第 266 帧对照。右边的爪节回勾，红尾机被斜着提起。两张近景共用 05C 构图参考。"><span>283</span><img src="三维/巨蛛试镜_283.png" alt="前足收紧" width="720" height="1280"><small>约 2.5 倍</small></button></div>
+<p class="small">四张实渲来自同一台相机。点击主图打开原始尺寸，切换上面的按钮可对照这一幕的概念图。</p>
+<div class="files"><a href="三维/05_窗顶的巨蛛.blend">Blender 工程 ↗</a><a href="三维/读我.md">模型说明</a><a href="三维/检查记录.json">检查记录</a></div>
+</div></section><footer><div>概念图用 ImageGen 制作　·　三维试镜用 Blender 制作</div><a href="#zoom">回到放大镜头</a></footer></main>
+<dialog id="modal" aria-labelledby="ct"><div class="reader">
+<div><img id="hero" alt="" width="936" height="1664"></div>
+<aside><div class="k" id="code"></div><h2 id="ct"></h2><p id="act"></p><p id="dir"></p><div class="actions"><button id="prev">上一张</button><button id="next">下一张</button><a id="orig" target="_blank" rel="noopener">查看大图 ↗</a></div></aside></div>
+<button id="exit" aria-label="关闭大图">关闭 ×</button></dialog>
+<script>
+const el=id=>document.getElementById(id), modal=el('modal'),hero=el('hero'),list=Array.from(document.querySelectorAll('.grid article'));
+let n=0, touch;
+function display(k){
+ if(k<0||k>=list.length)return;
+ n=k;const art=list[n],a=art.querySelector('a'),txt=q=>art.querySelector(q).textContent;
+ hero.src=a.href;hero.alt=txt('h3');el('ct').textContent=txt('h3');el('orig').href=a.href;
+ el('code').textContent=txt('b')+'　/　'+txt('time');el('act').textContent=txt(':scope > p')+' '+txt('details p');el('dir').textContent=txt('.advice');
+ el('prev').disabled=!n;el('next').disabled=n===list.length-1;
+ if(!modal.open)modal.showModal();modal.scrollTop=0;
+}
+document.querySelectorAll('a[data-n]').forEach(link=>link.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();display(+link.dataset.n)}));
+el('exit').onclick=()=>modal.close();el('prev').onclick=()=>display(n-1);el('next').onclick=()=>display(n+1);
+document.addEventListener('keydown',e=>{if(!modal.open)return;if(e.key==='ArrowRight')display(n+1);if(e.key==='ArrowLeft')display(n-1)});
+hero.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+hero.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0],x=p.clientX-touch.clientX,y=p.clientY-touch.clientY;if(Math.abs(x)>50&&Math.abs(x)>1.4*Math.abs(y))display(n-Math.sign(x));touch=null},{passive:true});
+</script>
+<script>
+(function(){
+  const get=s=>document.getElementById(s), ff=[...document.querySelectorAll('button[data-frame]')];
+  let chosen=ff[2],art=false;
+  function change(){
+    const d=chosen.dataset;
+    const url=art?d.art:'三维/巨蛛试镜_'+d.frame+'.png';
+    get('legend').textContent=art?'分镜概念　/　'+url.split('/').pop().split('_')[0]:'三维实渲　/　第 '+d.frame+' 帧　/　'+(+d.frame/24).toFixed(2)+' 秒';
+    get('what').textContent=d.pose;get('desc').textContent=d.note;
+    get('proof').href=url;get('still').src=url;get('still').alt=(art?'分镜概念，':'三维实渲，')+d.pose;
+    for(const b of ff)b.setAttribute('aria-pressed',String(b===chosen));
+    get('rendered').setAttribute('aria-pressed',String(!art));
+    get('painted').setAttribute('aria-pressed',String(art));
+  }
+  get('rendered').onclick=()=>{art=false;change()};
+  get('painted').onclick=()=>{art=true;change()};
+  for (const b of ff)b.onclick=()=>{chosen=b;art=false;change()};
+})();
+</script>
+</body></html>

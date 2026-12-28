@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>第二架Ⅱ · 丰收　/　无处可逃</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;background:#0a0e12;color:#f2f1eb}body{margin:0;font:15px/1.75 "Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+main{width:min(93%,1450px);margin:auto}a,button,summary{color:inherit;text-decoration:none;cursor:pointer}a:hover,button:hover,summary:hover{color:#e6c39b}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #f0bb80;outline-offset:3px}img{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#101a22}a[data-n]{display:block;cursor:zoom-in}
+header,.below,.meta,footer,nav,.intro,.actions{display:flex;align-items:center;justify-content:space-between;gap:16px}header{padding:18px 0 13px;font-size:13px;color:#bdc8d0;border-bottom:1px solid #32404c;letter-spacing:.08em}header strong{font-size:15px;color:#f3f1e9;letter-spacing:.16em}header strong:before{content:"";width:7px;height:7px;display:inline-block;margin:0 12px 2px 0;border-radius:50%;background:#ec5d54;box-shadow:0 0 9px #e65c4590}
+nav a{white-space:nowrap}h1,h2,h3,p{margin:0;font-weight:normal}h1,h2{font-family:"Songti SC","STSong","SimSun",serif;font-weight:bold}h1{font-size:clamp(28px,3.1vw,47px);letter-spacing:.17em;line-height:1.1}h2{font-size:26px;letter-spacing:.12em}h3{font-size:19px;margin:4px 0 8px;letter-spacing:.06em}
+.intro{margin:24px 0 21px;align-items:flex-end}.intro p{font-size:14px;color:#bcc7ce}.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.8vw,26px);width:min(100%,max(880px,123vh));margin:auto}.below{margin:10px 0 0;letter-spacing:.05em;font-size:16px}.below small,.meta,time,.hint{font:13px/1.6 Consolas,monospace;color:#a4b4c2}.below small{color:#deb788}
+.cut{display:flex;justify-content:space-between;align-items:baseline;gap:15px;border-top:1px solid #32404c;margin:40px 0 20px;padding-top:24px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:38px 22px}.grid article{min-width:0}.meta{margin-top:13px;gap:4px}.meta b{font-size:15px;color:#edc598}.grid p{color:#c2ced7;font-size:14px}.grid details{margin-top:12px;color:#c4a98c;font-size:13px}.grid details p{margin-top:9px;line-height:1.8}.grid .advice{color:#a1b1bc}.hint{font-family:inherit}
+footer{margin:42px 0 0;padding:17px 0 28px;border-top:1px solid #32404c;font-size:13px;color:#acb9c2}
+dialog{color:#f4f3ef;background:#080c10;border:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;overflow:auto}dialog::backdrop{background:#080c10}body:has(dialog[open]){overflow:hidden}
+.reader{display:grid;min-height:100dvh;grid-template-columns:auto minmax(270px,350px);align-items:center;justify-content:center;gap:clamp(20px,5vw,85px);padding:16px 4vw}
+#hero{width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 32px);object-fit:contain;margin:auto}button{background:none;border:1px solid #455362;border-radius:3px;padding:8px 15px;font:inherit}button[disabled]{opacity:.28;cursor:default}.actions{justify-content:flex-start;flex-wrap:wrap;gap:10px;margin-top:26px;font-size:14px}.actions a{margin-left:auto;color:#b7c5d0}
+#exit{position:fixed;right:18px;top:18px;background:#0c1119df;border-color:#607182;padding:4px 12px;font-size:13px}
+aside h2{margin:13px 0 15px}aside p{color:#c5d0d7;margin:10px 0}#dir{border-top:1px solid #435462;margin-top:18px;padding-top:14px;color:#a4b3c1;font-size:14px}.k{color:#d6b690;letter-spacing:.06em}
+@media(max-width:990px){.grid{grid-template-columns:repeat(2,1fr)}.intro p{font-size:13px}.heroes{gap:10px}.below{font-size:14px}}
+@media(max-width:720px){main{width:92%}header{font-size:12px;letter-spacing:0;padding:12px 0}header strong{font-size:13px}nav{gap:12px}nav .pr{display:none}.intro{display:block;margin:20px 0 15px}.intro p{margin-top:10px;max-width:100%}.heroes{grid-template-columns:1fr;gap:21px;max-width:440px}.below{margin-top:6px}.grid{gap:28px 13px}.grid p{font-size:13px}.cut{display:block;margin-top:25px;padding-top:15px}.cut h2{font-size:23px}.hint{font-size:12px}.meta,time{font-size:11px}.meta{margin-top:9px}h3{font-size:16px;margin-top:1px}footer{font-size:11px;align-items:flex-start}.reader{display:block;padding:0 0 20px}aside{padding:13px 5vw 24px}#hero{max-height:76dvh}#exit{top:8px;right:8px}aside h2{margin:8px 0;font-size:22px}aside p{font-size:14px}.actions{margin-top:15px}button{padding:7px 12px}}
+@media(max-width:345px){.grid{grid-template-columns:1fr}.meta time{font-size:12px}header strong{letter-spacing:0}nav{gap:7px}}
+@media print{html,body{background:white;color:black}main{width:100%}header,.intro,.heroes,.cut,footer,details{display:none}.grid{display:block}.grid article{break-after:page;display:block}.grid img{width:auto;height:77vh;margin:auto}.grid p,.meta b,time{color:#111}.grid article:last-child{break-after:auto}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>第二架Ⅱ · 丰收</strong><nav><a href="#all">全部分镜</a><a href="第二架_丰收_第七稿_无处可逃.md">剧本</a><a class="pr" href="ImageGen_提示词.md">提示词</a></nav></header>
+<div class="intro"><h1>无处可逃</h1><p>第一架飞机在我们眼前被提了起来。最后一架，是我们。</p></div>
+<section class="heroes" aria-label="三张关键画面"><a data-n="2" class="spot" href="画面/03_毒牙下的红尾机.png"><img src="画面/03_毒牙下的红尾机.png" alt="毒牙下的红尾机" width="936" height="1664"><div class="below"><span>毒牙下的客机</span><small>03</small></div></a>
+<a data-n="3" class="spot" href="画面/04_漫天巨蛛.png"><img src="画面/04_漫天巨蛛.png" alt="漫天巨蛛" width="936" height="1664"><div class="below"><span>满天都是它们</span><small>04</small></div></a>
+<a data-n="7" class="spot" href="画面/07B_轮到我们.png"><img src="画面/07B_轮到我们.png" alt="轮到我们" width="936" height="1664"><div class="below"><span>轮到我们</span><small>07B</small></div></a></section>
+<div class="cut" id="all"><h2>七幕分镜</h2><span class="hint">第七稿　/　24 秒　/　9∶16　/　点图可逐张查看</span></div>
+<section class="grid"><article id="s01"><a href="画面/01_倒着坠落.png" data-n="0"><img width="936" height="1664" loading="lazy" src="画面/01_倒着坠落.png" alt="倒着坠落"></a><div class="meta"><b>01</b><time>00.00–01.75 s</time></div><h3>倒着坠落</h3><p>一架红尾客机坠到我们机翼下面。手机追丢了它。它的尾巴却从机翼上面又冒了回来。</p><details><summary>镜头调度</summary><p>开场第一帧已经在往下掉。手机慢了半拍，视线被机翼挡住约五帧。下一瞬间，垂尾、机背、机鼻依次被提起来。机头仍然朝下。翼根下面有两缕细丝在逆光里绷直，红灯一闪。</p><p class="advice">让机翼占画面下方约五分之一。手机还在往下追，红尾机已经在往上走。两者错开的这一下要干净。</p></details></article>
+<article id="s02"><a href="画面/02_满天客机.png" data-n="1"><img width="936" height="1664" loading="lazy" src="画面/02_满天客机.png" alt="满天客机"></a><div class="meta"><b>02</b><time>01.75–04.50 s</time></div><h3>满天客机</h3><p>第二架掉下来，接着是第三架。镜头一退，云底全是悬着的客机。一架倒扣着，机腹正朝我们摆过来。</p><details><summary>镜头调度</summary><p>本机越过一道云脊。最近的一架压进右上角，进气口里一片黑。再往远处，有的机身还在沉，有的已经弹回去，最远的只剩下一道道亮白色的侧影。只有刚才那条红尾，正顺着一股斜丝被往上拖。</p><p class="advice">约第 2.7 秒看全机群。前景机腹来得很快，中景三五架先后沉下去。远处的飞机早就被挂住，只有尾翼轻摆。</p></details></article>
+<article id="s03"><a href="画面/03_毒牙下的红尾机.png" data-n="2"><img width="936" height="1664" loading="lazy" src="画面/03_毒牙下的红尾机.png" alt="毒牙下的红尾机"></a><div class="meta"><b>03</b><time>04.50–08.00 s</time></div><h3>毒牙下的红尾机</h3><p>镜头跟着红尾往上，从云里看到一根弯钩。再高一点，是成簇的黑眼睛。那根钩，是它的一颗毒牙。</p><details><summary>镜头调度</summary><p>拍摄者把红尾机放大。吊着它的丝正被一只短而粗的触肢拢住。触肢只往里收了一点，客机就侧翻了一截，机腹反了一下光。从头到尾，巨蛛的头都没抬过。眼睛里那道亮线，被一缕穿过它脸侧的云遮住。</p><p class="advice">保留牙尖与机尾之间一小道亮雾，给眼睛和飞机至少两秒同框。相机在远处变焦，蜘蛛一直待在原地。眼睛只反映云隙，亮线随头部角度微移。</p></details></article>
+<article id="s04"><a href="画面/04_漫天巨蛛.png" data-n="3"><img width="936" height="1664" loading="lazy" src="画面/04_漫天巨蛛.png" alt="漫天巨蛛"></a><div class="meta"><b>04</b><time>08.00–13.50 s</time></div><h3>漫天巨蛛</h3><p>巨蛛抬起前腿，黑影扫过镜头。广角回来，它腿下的空隙里还有一只。再往后看，每一道云脊都在动。</p><details><summary>镜头调度</summary><p>乘客本能地把手机往回收。窗框和机翼重新入画。近处的巨蛛从右上方探下来，左侧一只正侧着身子越过云沟。中间的蛛群分布在高低不同的几层斜网上。远处，原本像一排山尖的黑影，有一根弯了，接着又有两根抬了起来。</p><p class="advice">遮挡只占四到六帧。约第 9 秒起稳住四秒。先让观众看清远方，再让一条从机翼下伸出的腿带着碎云勾起网边，白茧从机翼下升上来。</p></details></article>
+<article id="s05"><a href="画面/05_茧里的舷窗.png" data-n="4"><img width="936" height="1664" loading="lazy" src="画面/05_茧里的舷窗.png" alt="茧里的舷窗"></a><div class="meta"><b>05</b><time>13.50–16.25 s</time></div><h3>茧里的舷窗</h3><p>一颗白茧掠过。丝层下面有一排椭圆的窗。和我们面前的一模一样。</p><details><summary>镜头调度</summary><p>网下吊着成片的白茧。一颗离得很近，粗丝之间露出一截机身。一盏红灯隔着厚厚的丝亮了一下。手机追着它回摆，一扇黑窗短暂落在画面正中。</p><p class="advice">用本机前飞产生的视差掠过茧群。近处那一颗和我们短暂同向摆动，才看得清窗。退回客舱的瞬间，借自己这边的暗窗沿遮满画面。</p></details></article>
+<article id="s06"><a href="画面/06_最后一束光.png" data-n="5"><img width="936" height="1664" loading="lazy" src="画面/06_最后一束光.png" alt="最后一束光"></a><div class="meta"><b>06</b><time>16.25–20.25 s</time></div><h3>最后一束光</h3><p>同样一扇黑窗，镜头退开，露出干净的机身和蓝色尾翼。我们还在飞。左前方还有一条亮缝。</p><details><summary>镜头调度</summary><p>暗沿退开，窗边是没有裹丝的白色金属。镜头从本机外侧的一排窗退到整架蓝尾机，跟它并行片刻。一束光照到驾驶舱，机头似乎就要飞出阴影。摄影机加快后退。上面有一条巨腿横过航道，下面的白茧一直垂进看不见底的云沟。</p><p class="advice">全片只在这里切到机外。用两架飞机上形状相同的窗做匹配剪辑。蓝尾机始终向画面左侧飞。近处的茧先扫过，大网和远处的蛛群慢许多。</p></details></article>
+<article id="s07A"><a href="画面/07A_天空的尽头.png" data-n="6"><img width="936" height="1664" loading="lazy" src="画面/07A_天空的尽头.png" alt="天空的尽头"></a><div class="meta"><b>07A</b><time>20.25–21.75 s</time></div><h3>天空的尽头</h3><p>我们还以为那条亮缝能飞出去。等整张网进了画，才看见它从天顶一直垂到云底。</p><details><summary>镜头调度</summary><p>镜头停在远处。蓝尾机是画面中间唯一还沿着航向移动的白点。它上面，层层巨蛛守着最后一道天光。它下面，数不清的白茧只露出尾翼。一条几乎透明的网沿，刚好横在航线上。</p><p class="advice">稳住机位，给飞机前方留一块干净的暗云。亮缝位于更远的天际，比飞机高，保持一条清晰的去路。</p></details></article>
+<article id="s07B"><a href="画面/07B_轮到我们.png" data-n="7"><img width="936" height="1664" loading="lazy" src="画面/07B_轮到我们.png" alt="轮到我们"></a><div class="meta"><b>07B</b><time>21.75–24.00 s</time></div><h3>轮到我们</h3><p>机头栽下去，尾巴弹回来。和开头一模一样。这次，镜头没有追。</p><details><summary>镜头调度</summary><p>机翼先带走几根松丝，网兜顺着航向凹下去。机头下沉，尾翼回弹，几条主丝从翼根向两边亮开。上方那只巨蛛落下一条腿，最后一点阳光被截断。蓝尾机的红灯又亮了一下。底下，隔着厚厚的丝，另外几盏也先后亮了。</p><p class="advice">从上一幅连续拍下去。飞机在网底回摆一次，邻近白茧慢半拍才转向。最后半秒让观众看那几盏灯，直接切黑。</p></details></article></section>
+<footer><div>内置 ImageGen 静态概念图　·　07A 和 07B 为同一镜头的起幅与落幅</div><a href="#">回到顶部</a></footer>
+</main>
+<dialog id="modal" aria-labelledby="ct"><div class="reader">
+<div><img id="hero" alt="" width="936" height="1664"></div>
+<aside><div class="k" id="code"></div><h2 id="ct"></h2><p id="act"></p><p id="dir"></p><div class="actions"><button id="prev">上一张</button><button id="next">下一张</button><a id="orig" target="_blank" rel="noopener">查看大图 ↗</a></div></aside></div>
+<button id="exit" aria-label="关闭大图">关闭 ×</button></dialog>
+<script>
+const el=id=>document.getElementById(id), modal=el('modal'),hero=el('hero'),list=Array.from(document.querySelectorAll('.grid article'));
+let n=0, touch;
+function display(k){
+ if(k<0||k>=list.length)return;
+ n=k;const art=list[n],a=art.querySelector('a'),txt=q=>art.querySelector(q).textContent;
+ hero.src=a.href;hero.alt=txt('h3');el('ct').textContent=txt('h3');el('orig').href=a.href;
+ el('code').textContent=txt('b')+'　/　'+txt('time');el('act').textContent=txt('details p');el('dir').textContent=txt('.advice');
+ el('prev').disabled=!n;el('next').disabled=n===list.length-1;
+ if(!modal.open)modal.showModal();modal.scrollTop=0;
+}
+document.querySelectorAll('a[data-n]').forEach(link=>link.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();display(+link.dataset.n)}));
+el('exit').onclick=()=>modal.close();el('prev').onclick=()=>display(n-1);el('next').onclick=()=>display(n+1);
+document.addEventListener('keydown',e=>{if(!modal.open)return;if(e.key==='ArrowRight')display(n+1);if(e.key==='ArrowLeft')display(n-1)});
+hero.addEventListener('touchstart',e=>{touch=e.touches.length===1?e.touches[0]:null},{passive:true});
+hero.addEventListener('touchend',e=>{if(!touch)return;const p=e.changedTouches[0],x=p.clientX-touch.clientX,y=p.clientY-touch.clientY;if(Math.abs(x)>50&&Math.abs(x)>1.4*Math.abs(y))display(n-Math.sign(x));touch=null},{passive:true});
+</script>
+</body></html>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none';">
+<title>捕网蛛　｜　第二架 Ⅱ · 丰收</title>
+<style>
+:root{--ink:#edf1f2;--paper:#0b0f13;--soft:#9baab3;--faint:#627481;--line:#27323b;--amber:#f3bf85;--ice:#b7d1e2;--bar:#18212a;--gap:clamp(24px,3vw,56px);--pad:clamp(20px,4vw,78px);--mono:Consolas,"SFMono-Regular","Cascadia Mono",monospace}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--paper);color:var(--ink)}
+body{font:14px/1.5 "Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button,a,input {font:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+a,button{color:inherit;text-decoration:none;cursor:pointer;border:0;background:none;padding:0;white-space:nowrap}
+a:hover,button:hover{color:#fff} :focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+button[disabled]{opacity:.45;cursor:default} [hidden]{display:none!important} svg{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+button,a,.row{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.mono,output,time,.eyebrow,.label span{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.055em}
+.page{width:min(1560px,calc(100vw - var(--pad)*2),calc(max(420px,100svh - 244px) * 1.87829 + var(--gap)));margin:0 auto;padding:0 0 14px}
+.mast{height:75px;display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line)}
+.wordmark{display:flex;align-items:center;gap:15px;min-width:0}
+.mark{color:var(--amber);width:39px;height:34px}
+h1,h2,p{margin:0}
+h1{font-size:24px;letter-spacing:.09em;line-height:1.22;font-weight:600;white-space:nowrap}
+.eyebrow{font-size:11px;color:var(--soft);line-height:1.45;letter-spacing:.12em;white-space:nowrap}
+.lockup{display:grid;gap:3px}
+.version{font-weight:400;letter-spacing:.055em;margin-left:10px;vertical-align:middle;display:inline-block;font-size:11px;border:1px solid #50402f;color:var(--amber);padding:2px 6px;border-radius:3px;align-self:flex-end;margin-bottom:2px}
+.nav{display:flex;align-items:center;gap:22px;font-size:12px;color:var(--soft)}
+.nav a:last-child{color:#d0dce2;border:1px solid #344451;padding:7px 13px;border-radius:4px}
+.nav a:last-child:hover{background:#19222b}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.33918fr);gap:var(--gap);align-items:start}
+.bar{height:51px;display:flex;align-items:center;justify-content:space-between;gap:11px}
+h2{font-size:15px;font-weight:550;letter-spacing:.063em;display:flex;align-items:center;gap:10px}
+h2 .mono{font-size:11px;line-height:15px;color:var(--faint);font-weight:400}
+.compare{font-size:12px;color:var(--soft);padding:5px 0 5px 6px;user-select:none;touch-action:none;-webkit-touch-callout:none}
+.compare[aria-pressed=true]{color:var(--amber)}
+.options,.shots{display:flex;align-items:center}
+.options{gap:6px}
+.options button{height:30px;padding:0 14px;border-radius:4px;color:var(--soft);font-size:13px}
+.options button[aria-pressed=true]{background:#24313b;color:var(--ink)}
+.options button:hover,.shots button:hover{color:var(--ink);background:#19222b}
+.canvas{position:relative;isolation:isolate;overflow:hidden;background:#111921;box-shadow:0 0 0 1px #31404b50;border-radius:4px}
+.scene{aspect-ratio:9/16}
+.stage{aspect-ratio:25/19;touch-action:pan-y}
+.canvas>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+#anglePic{cursor:grab;touch-action:pan-y}
+#anglePic:active{cursor:grabbing}
+#picture,#detail{cursor:zoom-in}
+.full,.corner{position:absolute;bottom:13px;right:13px;border-radius:3px;background:rgba(9,15,20,.76);color:#dce6ea;border:1px solid #94b1c433;display:inline-flex;align-items:center}
+.full{width:33px;height:33px;backdrop-filter:blur(8px)}
+.full:hover{background:#23303d}
+.corner{left:13px;right:auto;min-height:28px;padding:0 9px;font-size:11px;gap:9px;pointer-events:none}
+.corner b{font-weight:500;color:var(--amber)}
+.corner span{color:#d3dfe4}
+#oldflag{position:absolute;left:13px;top:13px;color:#f2c593;font-size:12px;background:#221b14e6;padding:4px 9px;border-radius:3px}
+.shots{margin-top:13px;gap:4px}
+.shots button{flex:1;color:var(--soft);height:36px;border-radius:3px;background:#151c23;font-size:12px;gap:6px;padding:0 4px}
+.shots button[aria-pressed=true]{color:var(--amber);background:#2c251e}
+.shots .mono{font-size:11px}
+.turnbar,.stillbar{margin-top:13px;min-height:36px;display:flex;align-items:center;gap:15px}
+.turnbar>button{width:35px;height:35px;background:var(--bar);border-radius:3px;flex:none}
+.turnbar>button:hover{background:#24313b}
+.turnbar output{font-size:12px;min-width:51px;text-align:right;color:var(--ice)}
+.scrub{display:flex;align-items:center;min-width:90px;flex:1;position:relative}
+.scrub:before{content:"";position:absolute;left:6px;right:6px;pointer-events:none;top:10px;height:5px;background:repeating-linear-gradient(to right,#8da4b364 0px 1px,transparent 1px 2.12766%)}
+#angle{margin:0;width:100%;appearance:none;background:transparent;cursor:ew-resize;height:30px;position:relative}
+#angle::-webkit-slider-runnable-track{height:2px;background:#40505d}
+#angle::-webkit-slider-thumb{appearance:none;background:var(--amber);border:1px solid #ffdbb6;height:16px;width:6px;box-shadow:0 0 0 3px #10182066;margin-top:-7px;border-radius:2px}
+#angle::-moz-range-track{height:2px;background:#45545e}
+#angle::-moz-range-thumb{width:6px;height:16px;background:var(--amber);border:0;border-radius:2px}
+.stillbar{justify-content:space-between;color:var(--soft);font-size:13px}
+.stillbar a,.stillbar button{color:var(--ice)}
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:17px;border-top:1px solid var(--line);padding-top:12px;color:var(--soft);font-size:12px}
+footer .mono{font-size:11px;color:var(--faint)}
+footer p{display:inline-flex;align-items:center;gap:9px}
+.diamond{display:inline-block;background:var(--amber);width:5px;height:5px;transform:rotate(45deg)}
+dialog{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;border:0;background:#080c10f7;padding:0;color:var(--ink)}
+dialog::backdrop{background:#050709eb}
+dialog[open]{display:grid;grid-template-rows:58px 1fr}
+dialog header{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:0 23px}
+dialog .tools{display:flex;gap:23px;align-items:center;font-size:13px}
+dialog .tools button,dialog .tools a{min-height:38px}
+#close{border-radius:4px;background:#23303b;width:38px}
+#light{display:flex;overflow:auto;align-items:flex-start;justify-content:flex-start;padding:0 12px 12px;overscroll-behavior:contain}
+#light img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;cursor:zoom-in}
+#light.actual img{max-height:none;max-width:none;flex-shrink:0;cursor:zoom-out}
+body:has(dialog[open]){overflow:hidden}
+.sr{position:absolute;clip:rect(0,0,0,0);height:1px;width:1px;overflow:hidden}
+@media(max-width:1130px){
+:root{--pad:25px;--gap:26px}
+.shots .mono{display:none}
+.turnbar{gap:11px}
+}
+@media(max-width:855px){
+:root{--pad:16px;--gap:23px}
+.page{width:min(100% - 2 * var(--pad),640px)}
+main{display:flex;flex-direction:column;gap:15px}
+main>section{width:100%}
+main>section:first-child{width:min(100%,max(326px,calc((100svh - 206px)*.5625)));align-self:center}
+.mast{height:70px}
+.wordmark{gap:10px}
+.mark{width:33px}
+h1{font-size:21px}
+.eyebrow{font-size:10px;letter-spacing:.06em}
+.nav{gap:9px}.nav>a:first-child,.nav .pc{display:none}
+.nav a:last-child{padding:6px 9px;font-size:11px}
+.version{font-size:10px}
+.shots .mono{display:inline}
+.shots{gap:5px}
+.shots button{height:41px}
+.bar{height:49px}
+footer{line-height:1.7}
+footer .mono{display:none}
+.stage .corner{font-size:10px;padding:0 7px;left:9px;bottom:9px;min-height:25px}
+.full{bottom:9px;right:9px}
+.options{gap:1px}.options button{font-size:12px;padding:0 7px}
+.turnbar{gap:8px}
+.turnbar button{width:34px;height:38px}
+.turnbar output{font-size:11px}
+.stillbar{font-size:12px}
+dialog header{padding:0 12px}dialog header span{font-size:12px}dialog .tools{gap:11px}
+}
+@media(max-width:360px){.options button{padding:0 4px;font-size:11px}h2 .mono{display:none}.turnbar{gap:5px}.turnbar output{min-width:37px}#resetAngle{width:30px}}
+@media(max-width:405px){.shots .mono,.mark{display:none}.stillbar{flex-wrap:wrap;gap:5px}.stillbar span{max-width:70%}.version{margin-left:9px}.bar h2{font-size:14px}#scale{display:none}.eyebrow{font-size:10px}}
+@media(max-width:390px){.bar{gap:2px}.options button{padding:0 5px}.bar h2{gap:5px}.bar h2 .mono{display:none}}
+@media(max-width:855px){footer p{display:block}footer .diamond{margin-right:8px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+<defs>
+ <symbol id="enlarge" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></symbol>
+ <symbol id="external" viewBox="0 0 24 24"><path d="M9 5H5v14h14v-4M11 13 20 4m0 0v7m0-7h-7"/></symbol>
+ <symbol id="view" viewBox="0 0 24 24"><path d="M7 7H3.5v10H7m10-10h3.5v10H17M12 4v16m-3-8h6"/></symbol>
+ <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3.3 7l8.7 5 8.7-5M12 12v10M7.5 4.5l9 5"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+ <symbol id="reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6"/></symbol>
+ <symbol id="closeX" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</defs>
+</svg>
+<div class="page">
+<header class="mast">
+ <div class="wordmark">
+  <svg class="mark" viewBox="0 0 44 36" aria-hidden="true" style="stroke-width:1.35">
+    <circle cx="16" cy="22" r="4.2"/><circle cx="28" cy="22" r="4.2"/>
+    <circle cx="12" cy="10" r="2.3"/><circle cx="32" cy="10" r="2.3"/>
+    <circle cx="5" cy="17" r="2.8"/><circle cx="39" cy="17" r="2.8"/>
+    <circle cx="7.3" cy="26.5" r="1.5"/><circle cx="36.7" cy="26.5" r="1.5"/>
+    <path d="M17 10q5-3 10 0M16 30l3 3m9-3-3 3"/>
+  </svg>
+  <div class="lockup"><span class="eyebrow">第二架 Ⅱ · 丰收　/　镜头 05</span><h1>捕网蛛<span class="version mono">V12</span></h1></div>
+ </div>
+ <nav class="nav" aria-label="工程资料">
+  <a href="读我.md" target="_blank" rel="noopener">使用说明<svg width="15" height="15"><use href="#external"/></svg></a>
+  <a href="05_捕网蛛_v12.blend" title="用 Blender 5.2 打开同目录中的工程"><svg width="16" height="16"><use href="#cube"/></svg><span>Blender<span class="pc"> 工程</span></span></a>
+ </nav>
+</header>
+<main>
+ <section aria-labelledby="aTitle">
+  <div class="bar">
+   <h2 id="aTitle"><span class="mono">01</span>舷窗视角</h2>
+   <button class="compare" id="compare" aria-pressed="false" title="按住对照同机位的第十一稿模型，松开回到新版"><svg width="16" height="16"><use href="#view"/></svg><span>按住看旧版</span></button>
+  </div>
+  <div class="canvas scene">
+   <img id="picture" alt="乘客放大拍到毛蛛的眼群、螯牙和趾钩下的红尾客机" src="实渲/捕网蛛_266.png" width="1080" height="1920" draggable="false">
+   <span id="oldflag" hidden>旧模型 · V11</span>
+   <div class="corner"><b class="mono" id="ratio">2.51×</b><span id="stamp" class="mono">11.08 s</span></div>
+   <button class="full" id="showShot" title="查看原图" aria-label="放大舷窗画面"><svg width="19" height="19"><use href="#enlarge"/></svg></button>
+  </div>
+  <div class="shots" role="group" aria-label="选择舷窗实渲画面">
+   <button data-frame="202" aria-pressed="false">广角</button>
+   <button data-frame="231" aria-pressed="false">拉近</button>
+   <button data-frame="266" aria-pressed="true">特写</button>
+   <button data-frame="283" aria-pressed="false">收丝</button>
+  </div>
+ </section>
+ <section aria-labelledby="bTitle">
+  <div class="bar">
+   <h2 id="bTitle"><span class="mono">02</span>造型棚</h2>
+   <div class="options" role="group" aria-label="模型观察角度">
+    <button data-mode="body" aria-pressed="true">全身环视</button>
+    <button data-mode="face" aria-pressed="false">面部</button>
+    <button data-mode="top" aria-pressed="false">俯视</button>
+    <button data-mode="scale" aria-pressed="false">比尺寸</button>
+   </div>
+  </div>
+  <div class="canvas stage" id="stage">
+   <img id="anglePic" alt="捕网蛛全身，左右拖动切换拍摄角度" src="实渲/捕网蛛_-11.png" width="1600" height="1216" draggable="false">
+   <img id="detail" hidden alt="" width="1600" height="1216" draggable="false">
+   <div class="corner" id="hint"><svg width="17" height="17" viewBox="0 0 24 24"><path d="M8 12h8M7 8l-4 4 4 4m10-8 4 4-4 4"/></svg><span>左右拖动环视</span></div>
+   <button class="full" id="showModel" title="查看原图" aria-label="放大当前模型视角"><svg width="19" height="19"><use href="#enlarge"/></svg></button>
+  </div>
+  <div class="turnbar" id="turnbar">
+   <button id="prev" aria-label="上一个角度" title="上一个角度"><svg width="19" height="19"><use href="#back"/></svg></button>
+   <label class="scrub" for="angle"><span class="sr">相对初始视角的角度</span><input id="angle" type="range" min="0" max="47" step="1" value="0" aria-valuetext="0 度"></label>
+   <button id="nextAngle" aria-label="下一个角度" title="下一个角度"><svg width="19" height="19"><use href="#next"/></svg></button>
+   <output id="degrees" for="angle">0°</output>
+   <button id="resetAngle" title="回到初始角度" aria-label="回到初始角度"><svg width="17" height="17"><use href="#reset"/></svg></button>
+  </div>
+  <div class="stillbar" id="stillbar" hidden><span id="note"></span><button id="backModel">返回环视<svg width="15" height="15"><use href="#reset"/></svg></button></div>
+ </section>
+</main>
+<footer>
+ <p><i class="diamond"></i>造型棚第 266 帧　·　最远爪尖间距 1.18 公里　·　主眼直径 25.4 米　·　客机长 47.5 米</p>
+ <span class="mono">CYCLES　 /　 48 VIEWS　 /　 1080 × 1920</span>
+</footer>
+</div>
+<dialog id="modal" aria-labelledby="viewtitle">
+ <header>
+  <span id="viewtitle">查看原图</span>
+  <div class="tools"><button id="scale">原始尺寸</button><a id="openFile" href="实渲/捕网蛛_266.png" target="_blank" rel="noopener">原图<svg width="14" height="14"><use href="#external"/></svg></a>
+  <button id="close" aria-label="关闭大图" autofocus><svg width="20" height="20"><use href="#closeX"/></svg></button></div>
+ </header>
+ <div id="light"><img id="large" alt=""></div>
+</dialog>
+<script>
+'use strict';
+const id = s=>document.getElementById(s);
+const all = css=>Array.from(document.querySelectorAll(css));
+const sceneInfo={
+ 202:['1×','广角','近处翼尖的丝束和红尾客机一起连向右前方的趾钩'],
+ 231:['1.53×','拉近','手机第一次变焦，腹部和整条前足仍留在画面里'],
+ 266:['2.51×','特写','放大后能看到八只眼睛、成对的螯肢和钩住丝束的前足'],
+ 283:['2.51×','收丝','趾钩收紧，红尾客机在丝束下偏转']
+};
+const shotButtons=all('[data-frame]'),modes=all('[data-mode]');
+const pic=id('picture'),comp=id('compare'),orbit=id('anglePic'),detail=id('detail'),
+      slider=id('angle'),dlg=id('modal'),big=id('large'),light=id('light');
+let frame=266,prior=false,mode='body',index=0;
+const fileFor=(n,old=false)=>old?'../第十一稿_窗顶的巨蛛/三维/巨蛛试镜_'+n+'.png':'实渲/捕网蛛_'+n+'.png';
+const total=48;
+const wrap=n=>((n%total)+total)%total;
+const viewAt=n=>n===0?fileFor('-11'):'环视/'+String(wrap(n)).padStart(2,'0')+'.jpg';
+const degrees=n=>(7.5*n)+'°';
+function selectFrame(n){
+  frame=n;prior=false;
+  shotButtons.forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.frame)===n));
+  id('ratio').textContent=sceneInfo[n][0];
+  id('stamp').textContent=(frame/24).toFixed(2)+' s';
+  showPrior(false);
+}
+function showPrior(value){
+  prior=Boolean(value);
+  const src=fileFor(frame,prior);
+  if(pic.getAttribute('src')!==src)pic.src=src;
+  pic.alt=(prior?'第十一稿同机位实渲，':'')+sceneInfo[frame][2];
+  comp.setAttribute('aria-pressed',String(prior));
+  comp.querySelector('span').textContent=prior?'松开看新版':'按住看旧版';
+  id('oldflag').hidden=!prior;
+}
+pic.addEventListener('error',()=>{
+  if(prior){showPrior(false);comp.hidden=true;}
+});
+shotButtons.forEach(b=>b.addEventListener('click',()=>selectFrame(Number(b.dataset.frame))));
+comp.addEventListener('pointerdown',e=>{
+  if(e.button!==0||!e.isPrimary)return;
+  e.preventDefault();comp.setPointerCapture(e.pointerId);showPrior(true);
+});
+for(const evt of ['pointerup','pointercancel','lostpointercapture','blur'])comp.addEventListener(evt,()=>{if(prior)showPrior(false)});
+comp.addEventListener('contextmenu',e=>e.preventDefault());
+comp.addEventListener('keydown',e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();showPrior(true)}});
+comp.addEventListener('keyup',e=>{if([' ','Enter'].includes(e.key)){e.preventDefault();showPrior(false)}});
+window.addEventListener('blur',()=>{if(prior)showPrior(false);drag=null});
+const warm=new Map();
+function warmView(n){
+  if(warm.has(n))return;
+  const im=new Image();im.decoding='async';im.src=viewAt(n);warm.set(n,im);
+}
+function around(){
+  const requested=[index,wrap(index+1),wrap(index-1),wrap(index+2),wrap(index-2),wrap(index+3),wrap(index-3)];
+  for(const key of warm.keys())if(!requested.includes(key))warm.delete(key);
+  requested.forEach(warmView);
+}
+let paint;
+function point(n){
+  index=wrap(Math.round(n));
+  slider.value=index;slider.setAttribute('aria-valuetext',degrees(index));
+  id('degrees').textContent=degrees(index);
+  orbit.alt='捕网蛛全身，相对初始机位旋转 '+degrees(index);
+  if(orbit.getAttribute('src')!==viewAt(index))orbit.src=viewAt(index);
+  cancelAnimationFrame(paint);paint=requestAnimationFrame(around);
+}
+function changeMode(name){
+  mode=name;const full=mode==='body';
+  modes.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===name)));
+  id('turnbar').hidden=id('hint').hidden=orbit.hidden=!full;
+  id('stillbar').hidden=detail.hidden=full;
+  if(!full){
+    detail.src=fileFor(mode);
+    detail.alt=id('note').textContent=mode==='face'?'头胸部、八眼与成对的螯肢':mode==='scale'?'等比例对照，客机移到眼前，尺寸不变':'腹部纹理与四对步足的连接';
+  }else{point(index)}
+}
+modes.forEach(b=>b.addEventListener('click',()=>changeMode(b.dataset.mode)));
+id('backModel').onclick=()=>changeMode('body');
+slider.addEventListener('input',e=>point(Number(e.target.value)));
+id('prev').onclick=()=>point(index-1);
+id('nextAngle').onclick=()=>point(index+1);
+id('resetAngle').onclick=()=>point(0);
+let drag=null;
+orbit.addEventListener('pointerdown',e=>{
+  if(e.button!==0||!e.isPrimary)return;
+  orbit.setPointerCapture(e.pointerId);drag={x:e.clientX,i:index,p:e.pointerId};
+});
+orbit.addEventListener('pointermove',e=>{
+  if(drag===null||drag.p!==e.pointerId)return;
+  const dx=(drag.x-e.clientX)/Math.max(9,orbit.clientWidth/36);
+  const n=wrap(drag.i+Math.round(dx));if(n!==index)point(n);
+});
+for (const type of ['pointerup','pointercancel','lostpointercapture'])orbit.addEventListener(type,()=>drag=null);
+orbit.addEventListener('dblclick',()=>point(0));
+function zoom(actual,x=.5,y=.5){
+  light.classList.toggle('actual',actual);
+  id('scale').textContent=actual?'适合窗口':'原始尺寸';
+  if(actual){light.scrollLeft=big.clientWidth*x-light.clientWidth/2;light.scrollTop=big.clientHeight*y-light.clientHeight/2}
+}
+function inspect(type){
+  if(prior)showPrior(false);
+  const target=type==='shot'?pic:(mode==='body'?orbit:detail);
+  id('viewtitle').textContent=type==='shot'?'舷窗 · '+sceneInfo[frame][1]+'　'+sceneInfo[frame][0]:
+    (mode==='body'?'全身 · '+degrees(index):mode==='face'?'造型棚 · 面部':mode==='scale'?'等比例对照':'造型棚 · 俯视');
+  big.src=target.src;big.alt=target.alt;id('openFile').href=target.src;
+  zoom(false);
+  if(!dlg.open)dlg.showModal();
+  dlg.dataset.type=type;
+}
+pic.onclick=id('showShot').onclick=()=>inspect('shot');
+detail.onclick=id('showModel').onclick=()=>inspect('model');
+id('close').onclick=()=>dlg.close();
+light.onclick=e=>{if(e.target===light)dlg.close()};
+big.onclick=e=>{
+  const b=big.getBoundingClientRect();
+  zoom(!light.classList.contains('actual'),(e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height);
+};
+id('scale').onclick=()=>zoom(!light.classList.contains('actual'));
+window.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight'].includes(e.key)||e.altKey||e.ctrlKey||e.metaKey)return;
+  const dir=e.key==='ArrowLeft'?-1:1;
+  if(dlg.open){
+    e.preventDefault();
+    if(dlg.dataset.type==='shot'){
+      const frames=Object.keys(sceneInfo).map(Number);
+      selectFrame(frames[(frames.indexOf(frame)+dir+frames.length)%frames.length]);
+      inspect('shot');
+    }else if(mode==='body'){point(index+dir);inspect('model')}
+    return;
+  }
+  if(shotButtons.includes(e.target)){
+    const b=shotButtons[(shotButtons.indexOf(e.target)+dir+shotButtons.length)%shotButtons.length];b.focus();b.click();e.preventDefault();
+  }else if(mode==='body'){e.preventDefault();point(index+dir)}
+});
+around();
+</script>
+</body></html>

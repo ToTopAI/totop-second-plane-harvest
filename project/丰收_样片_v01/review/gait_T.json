@@ -1,0 +1,18 @@
+[
+  {
+    "label": "S01",
+    "instances": 1,
+    "actual_rig_error": 3.549052729738494e-07,
+    "begin": 300,
+    "end": 390,
+    "seed": 613,
+    "min_support": 4,
+    "max_depress": 0.3283496829294598,
+    "recover": -0.025148595547182535,
+    "lock_err": 0.0,
+    "bone_err": 1.3322676295501878e-15,
+    "step_error": 0.19306049228074798,
+    "margin": 0.7150542971044143,
+    "landings": 13
+  }
+]

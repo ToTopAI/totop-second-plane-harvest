@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "brief": {
+    "audience": "海外社交媒体短片观众",
+    "purpose": "第二架Ⅱ · 丰收  /  窗顶的巨蛛  /  动作修订样片 v02",
+    "destination": "9:16",
+    "tone": "白昼目击逐步坠入幽暗蛛巢",
+    "mustKeep": [
+      "V12.1 原生三维模型",
+      "前 18.75 秒从右侧舷窗观看，随后只转一次机外视角",
+      "八足交替支撑，着丝点下沉再回弹",
+      "从抓住翼尖的丝找到巨蛛。支撑前爪贴网换点，另一只前爪拢丝。红尾机和本机延时受力。"
+    ],
+    "mustAvoid": [
+      "任何视频生成模型",
+      "人物、手机界面、对白、解说、音乐",
+      "以分镜图片代替动画",
+      "抬腿定格，移开厚网来揭示主蛛，垂直排列的舷窗和规则的窗玻璃白点"
+    ]
+  },
+  "delivery": {
+    "width": 720,
+    "height": 1280,
+    "fps": "24",
+    "targetDurationSeconds": 26
+  },
+  "sources": [
+    {
+      "type": "Blender",
+      "source": "../巨蛛造型_v12/足节校正_v12.1/05_捕网蛛_v12.1.blend",
+      "uses": "主蛛、八足控制点、05 原镜头与红尾机"
+    },
+    {
+      "type": "reference",
+      "source": "../第十一稿_窗顶的巨蛛/第二架_丰收_第十一稿_窗顶的巨蛛.md",
+      "uses": "12 个分段的叙事和时长"
+    },
+    {
+      "type": "v01",
+      "source": "../丰收_样片_v01/output/第二架Ⅱ_丰收_样片_v01.mp4",
+      "uses": "镜头节奏与问题标记的比对基准。沿用工程中首尾片段的逐帧母版和模型缓存。"
+    },
+    {
+      "type": "procedural",
+      "source": "脚本/build.ps1",
+      "uses": "本地渲染与重拍。入口参数保存在 units.json。"
+    },
+    {
+      "type": "procedural audio",
+      "source": "脚本/soundstage.py",
+      "uses": "按对应帧合成客舱、结构声、抓丝回弹与机外气流"
+    },
+    {
+      "type": "audio",
+      "source": "work/audio/soundtrack_source.wav",
+      "uses": "双声道 48 kHz 24 bit，每帧 2000 个采样"
+    },
+    {
+      "type": "3D",
+      "source": "脚本/locomotion.py",
+      "uses": "按原足节长度和关节位置解算八足、躯干、触肢、螯牙、红尾机、支撑和受力传递。"
+    },
+    {
+      "type": "3D",
+      "source": "脚本/hung.py",
+      "uses": "原生机身、引擎、分层包裹、压在垂尾上的乱丝、可弯的斜向吊索和独立的天空散射光。"
+    },
+    {
+      "type": "3D",
+      "source": "脚本/mist.py",
+      "uses": "内外舷窗共用的贴附蛛丝。"
+    },
+    {
+      "type": "3D",
+      "source": "脚本/release.py",
+      "uses": "支撑爪解脱时把旧网结留在网面，分束回弹，抓住下一处并逐步压弯。"
+    },
+    {
+      "type": "3D",
+      "source": "脚本/spar.py",
+      "uses": "读取主蛛收丝速度，延迟传给机翼的弯曲模态。翼尖挂丝随同一曲面变形。"
+    },
+    {
+      "type": "timeline",
+      "source": "脚本/takes.py",
+      "uses": "第 300 至 449 帧整段重拍，包含第 372 至 399 帧的机翼弯曲和回弹。逐帧检查、调色和看片标记共用同一批帧。"
+    }
+  ],
+  "synchronization": [
+    "动作以 24 fps 为基准，音频为每帧 2000 采样。翼尖和红尾由同一个抓点驱动。",
+    "窗框受力在第 294 至 296 帧。第 450 帧离开客舱，移除机内低鸣。",
+    "支撑前足在 188 和 370 帧两次扣网。中足先后在 330 帧及 350 帧承重，低频传入舱内的声音延迟约 2 至 3 帧。",
+    "第 372 帧起翼尖朝抓点弯起，第 378 帧变形最大。舱内翼梁的撞击在第 377.37 帧，随后逐步衰减。"
+  ],
+  "outputBeats": [
+    {
+      "id": "01",
+      "start_frame": 0,
+      "end_exclusive": 42,
+      "purpose": "翼尖下的反光。红尾机从右向左，先偏航，手机随后抬起。"
+    },
+    {
+      "id": "02",
+      "start_frame": 42,
+      "end_exclusive": 84,
+      "purpose": "乘客推近，失焦一瞬，红尾机被收紧的丝悬住，回摆。"
+    },
+    {
+      "id": "03",
+      "start_frame": 84,
+      "end_exclusive": 132,
+      "purpose": "退回广角，曝出贴着纤维的云洞及一群吊住的飞机。"
+    },
+    {
+      "id": "04A",
+      "start_frame": 132,
+      "end_exclusive": 150,
+      "purpose": "发动机与机腹掠过上沿，暗部遮住座位的视线。"
+    },
+    {
+      "id": "04B",
+      "start_frame": 150,
+      "end_exclusive": 192,
+      "purpose": "镜头从机腹回到翼尖，丝粘上前缘。焦点从翼尖移向拉丝的爪子，另一只爪在第 188 帧扣住网结。"
+    },
+    {
+      "id": "05A",
+      "start_frame": 192,
+      "end_exclusive": 210,
+      "purpose": "镜头抬高，巨蛛整张脸露出来。画面左边的支撑足压低网结，腹部随后跟进。"
+    },
+    {
+      "id": "05B",
+      "start_frame": 210,
+      "end_exclusive": 240,
+      "purpose": "手机拉近，巨蛛向红尾机侧倾。触肢分先后向内试探，前足继续拢丝。"
+    },
+    {
+      "id": "05C",
+      "start_frame": 240,
+      "end_exclusive": 300,
+      "purpose": "第二次手动放大。螯牙向两侧张开，爪部抽丝牵动红尾客机和我们所在的机翼。"
+    },
+    {
+      "id": "06",
+      "start_frame": 300,
+      "end_exclusive": 390,
+      "purpose": "乘客退回广角，蛛群进入视野。巨蛛中后足错开落网，前爪离开旧网结，细丝逐股绷断。新网结受压，另一侧前爪迅速收紧牵机的丝。"
+    },
+    {
+      "id": "07",
+      "start_frame": 390,
+      "end_exclusive": 450,
+      "purpose": "机翼下方露出一架悬在茧里的黄尾飞机。气流把另一层薄丝压到本机舷窗，焦点落在玻璃。"
+    },
+    {
+      "id": "08",
+      "start_frame": 450,
+      "end_exclusive": 516,
+      "purpose": "沿相似的窗形从机外拉开，一架蓝尾客机被勒住机翼、往上提。"
+    },
+    {
+      "id": "09",
+      "start_frame": 516,
+      "end_exclusive": 624,
+      "purpose": "揭示洞壁的层层蛛群、密集白茧、洞顶的眼窝和螯牙。保留余振，红灯一闪切黑。"
+    }
+  ],
+  "selects": [
+    {
+      "id": "01",
+      "sourceFrames": "procedural",
+      "begin": 0,
+      "end_exclusive": 42
+    },
+    {
+      "id": "02",
+      "sourceFrames": "procedural",
+      "begin": 42,
+      "end_exclusive": 84
+    },
+    {
+      "id": "03",
+      "sourceFrames": "procedural",
+      "begin": 84,
+      "end_exclusive": 132
+    },
+    {
+      "id": "04A",
+      "sourceFrames": "procedural",
+      "begin": 132,
+      "end_exclusive": 150
+    },
+    {
+      "id": "04B",
+      "sourceFrames": "procedural",
+      "begin": 150,
+      "end_exclusive": 192
+    },
+    {
+      "id": "05A",
+      "sourceFrames": [
+        192,
+        210
+      ],
+      "begin": 192,
+      "end_exclusive": 210
+    },
+    {
+      "id": "05B",
+      "sourceFrames": [
+        210,
+        240
+      ],
+      "begin": 210,
+      "end_exclusive": 240
+    },
+    {
+      "id": "05C",
+      "sourceFrames": [
+        240,
+        300
+      ],
+      "begin": 240,
+      "end_exclusive": 300
+    },
+    {
+      "id": "06",
+      "sourceFrames": "procedural",
+      "begin": 300,
+      "end_exclusive": 390
+    },
+    {
+      "id": "07",
+      "sourceFrames": "procedural",
+      "begin": 390,
+      "end_exclusive": 450
+    },
+    {
+      "id": "08",
+      "sourceFrames": "procedural",
+      "begin": 450,
+      "end_exclusive": 516
+    },
+    {
+      "id": "09",
+      "sourceFrames": "procedural",
+      "begin": 516,
+      "end_exclusive": 624
+    }
+  ],
+  "tracks": [
+    "Cycles 三维逐帧渲染",
+    "OpenCV 处理镜头快门、颗粒和调色。FFmpeg 无损装配后输出 BT.709 的 H.264 与 AAC。",
+    "本地合成的舱内气流、碰擦、低频结构音及机外气流，将响度控制在约 -16 LUFS，真峰值不高于 -1.5 dBTP"
+  ],
+  "reviewMarkers": [
+    0,
+    42,
+    84,
+    132,
+    149,
+    150,
+    155,
+    162,
+    168,
+    175,
+    182,
+    188,
+    192,
+    202,
+    210,
+    221,
+    246,
+    264,
+    278,
+    294,
+    300,
+    316,
+    330,
+    350,
+    358,
+    370,
+    377,
+    391,
+    401,
+    412,
+    424,
+    434,
+    442,
+    449,
+    450,
+    460,
+    484,
+    487,
+    516,
+    541,
+    565,
+    584,
+    620,
+    623
+  ],
+  "reviewRanges": [
+    [
+      132,
+      156
+    ],
+    [
+      156,
+      194
+    ],
+    [
+      194,
+      241
+    ],
+    [
+      244,
+      306
+    ],
+    [
+      306,
+      341
+    ],
+    [
+      341,
+      389
+    ],
+    [
+      389,
+      432
+    ],
+    [
+      432,
+      461
+    ],
+    [
+      480,
+      488
+    ],
+    [
+      563,
+      623
+    ]
+  ],
+  "optics": "每一帧均由本机三维镜头采样。相邻帧只供测量速度和压制静区的采样噪点。第 623 帧剪黑。",
+  "deliveryOutputs": {
+    "master": "output/第二架Ⅱ_丰收_样片_v02.mp4",
+    "player": "逐帧看片.html",
+    "workbench": "render-plan.json",
+    "masterQA": "review/final/validation.json",
+    "frameQA": "review/final/inspection.json",
+    "timelineQA": "review/final/contact.jpg",
+    "sourceIndex": "review/sources/asset-index.json",
+    "excerpt": "review/翼尖到蛛巢_修订片段.mp4",
+    "comparison": "review/巨蛛换足_双屏对照.mp4",
+    "comparisonSheet": "review/final/同帧对照.jpg",
+    "footContact": "review/final/巨蛛换足.jpg",
+    "motionAudit": "review/final/side_brace.json"
+  },
+  "comparison": {
+    "startFrame": 308,
+    "endExclusive": 394,
+    "video": "原速一次，再用半速逐帧重放一次。左右各取一版画面上方的 720 × 880 像素区域。无声，文件独立于样片。"
+  }
+}

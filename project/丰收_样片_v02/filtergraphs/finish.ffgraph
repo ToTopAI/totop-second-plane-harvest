@@ -1,0 +1,2 @@
+[0:v:0]setpts=PTS-STARTPTS,scale=in_range=pc:out_range=tv:out_color_matrix=bt709:flags=lanczos+accurate_rnd+full_chroma_int,setsar=1,format=yuv420p,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709[vout];
+[1:a:0]volume=-1.24dB,aresample=48000,atrim=start_sample=0:end_sample=1248000,asetpts=PTS-STARTPTS[aout]

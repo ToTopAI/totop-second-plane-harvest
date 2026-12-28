@@ -1,0 +1,352 @@
+{
+  "sources": [
+    {
+      "type": "Blender",
+      "source": "../巨蛛造型_v12/足节校正_v12.1/05_捕网蛛_v12.1.blend",
+      "uses": "主蛛、八足控制点、05 原镜头与红尾机",
+      "sha256": "ccc56076c7e580f8ec1705a93596835fb66d95915f930883391a797abe9356ea",
+      "bytes": 61783973
+    },
+    {
+      "type": "reference",
+      "source": "../第十一稿_窗顶的巨蛛/第二架_丰收_第十一稿_窗顶的巨蛛.md",
+      "uses": "12 个分段的叙事和时长",
+      "sha256": "d3c21584631df0821715fb24f2cdf44b460f2ba9b25c92879132de0f9a5e648e",
+      "bytes": 8340
+    },
+    {
+      "type": "v01",
+      "source": "../丰收_样片_v01/output/第二架Ⅱ_丰收_样片_v01.mp4",
+      "uses": "镜头节奏与问题标记的比对基准。沿用工程中首尾片段的逐帧母版和模型缓存。",
+      "sha256": "b4951b9bd8465548e967152d9c2f1b48a84f9248c595d8cb424a2844054b1edf",
+      "bytes": 45247071
+    },
+    {
+      "type": "procedural",
+      "source": "脚本/build.ps1",
+      "uses": "本地渲染与重拍。入口参数保存在 units.json。",
+      "sha256": "42dd790b5de4e537183139c021f710735f172ebacddd101113d4c1c184b48367",
+      "bytes": 1382
+    },
+    {
+      "type": "procedural audio",
+      "source": "脚本/soundstage.py",
+      "uses": "按对应帧合成客舱、结构声、抓丝回弹与机外气流",
+      "sha256": "aec8d9e2f7a17bf85d080a9a6655bf5bffd9885b63dd9701a6180801d8363eb0",
+      "bytes": 19759
+    },
+    {
+      "type": "audio",
+      "source": "work/audio/soundtrack_source.wav",
+      "uses": "双声道 48 kHz 24 bit，每帧 2000 个采样",
+      "sha256": "207cdda1adf2d7b9401bd98a0ce83f0ebe469f87875dbdafa52355badae5beb5",
+      "bytes": 7488044
+    },
+    {
+      "type": "3D",
+      "source": "脚本/locomotion.py",
+      "uses": "按原足节长度和关节位置解算八足、躯干、触肢、螯牙、红尾机、支撑和受力传递。",
+      "sha256": "60d0a4db7c12afb512676284f73291a2e85f224f74ab2449d056fced930d1a26",
+      "bytes": 13952
+    },
+    {
+      "type": "3D",
+      "source": "脚本/hung.py",
+      "uses": "原生机身、引擎、分层包裹、压在垂尾上的乱丝、可弯的斜向吊索和独立的天空散射光。",
+      "sha256": "c6bf165dd23556cea99eaedcae4d6d1272322d80e0063ba1a6ed9e39f77f95c9",
+      "bytes": 22313
+    },
+    {
+      "type": "3D",
+      "source": "脚本/mist.py",
+      "uses": "内外舷窗共用的贴附蛛丝。",
+      "sha256": "074b3a1e03db1edf62820d9cf5783848fcb74f4947516d7fbb4e2a0acd4a9ef1",
+      "bytes": 10699
+    },
+    {
+      "type": "3D",
+      "source": "脚本/release.py",
+      "uses": "支撑爪解脱时把旧网结留在网面，分束回弹，抓住下一处并逐步压弯。",
+      "sha256": "66fdae6b2b0fdab288ec34b332374331c5a03ebda879ef308bf7f2732040b5b9",
+      "bytes": 5834
+    },
+    {
+      "type": "3D",
+      "source": "脚本/spar.py",
+      "uses": "读取主蛛收丝速度，延迟传给机翼的弯曲模态。翼尖挂丝随同一曲面变形。",
+      "sha256": "78b5dac74ce096776669797fef9af49c8394af3727482278b3100f3481fe6ee0",
+      "bytes": 4009
+    },
+    {
+      "type": "timeline",
+      "source": "脚本/takes.py",
+      "uses": "第 300 至 449 帧整段重拍，包含第 372 至 399 帧的机翼弯曲和回弹。逐帧检查、调色和看片标记共用同一批帧。",
+      "sha256": "4e961c09cfa8a1d5faf6a29da81e29595fde020ad7137c01ecf68f6bc0988713",
+      "bytes": 402
+    }
+  ],
+  "modelLOD": [
+    {
+      "detail": 0,
+      "verts": 150621,
+      "polygons": 143907,
+      "strands": 145575,
+      "source": "ccc56076c7e580f8ec1705a93596835fb66d95915f930883391a797abe9356ea"
+    },
+    {
+      "detail": 1,
+      "verts": 42413,
+      "polygons": 39026,
+      "strands": 27809,
+      "source": "ccc56076c7e580f8ec1705a93596835fb66d95915f930883391a797abe9356ea"
+    },
+    {
+      "detail": 2,
+      "verts": 10752,
+      "polygons": 9388,
+      "strands": 4534,
+      "source": "ccc56076c7e580f8ec1705a93596835fb66d95915f930883391a797abe9356ea"
+    },
+    {
+      "detail": 3,
+      "verts": 2380,
+      "polygons": 1936,
+      "strands": 0,
+      "source": "ccc56076c7e580f8ec1705a93596835fb66d95915f930883391a797abe9356ea"
+    }
+  ],
+  "shotC": {
+    "distinct": 17,
+    "instances": 41,
+    "minimum_support": 4,
+    "rig_error": 4.464253017120245e-07,
+    "toe_slip": 0.0,
+    "landings_per_unique_cycles": 263
+  },
+  "shotD": {
+    "distinct": 19,
+    "instances": 43,
+    "minimum_support": 4,
+    "rig_error": 4.371633050899307e-07,
+    "toe_slip": 0.0,
+    "landings_per_unique_cycles": 319
+  },
+  "closeup": {
+    "intersections": [],
+    "thread_slip": 2.8968765306184704e-06,
+    "joint_gap": 1.0254770835688861e-06,
+    "support_min": 5,
+    "min_clearance": 0.027817853287689487,
+    "new_grips": {
+      "R1": [
+        188,
+        370
+      ],
+      "L1": [],
+      "R2": [
+        350
+      ],
+      "L2": [
+        330
+      ],
+      "R3": [],
+      "L3": [],
+      "R4": [
+        358
+      ],
+      "L4": [
+        341
+      ]
+    },
+    "wing_up": 378,
+    "wing_bend_px": [
+      10.936800000000007,
+      -36.057600000000036
+    ],
+    "wing_down": 385,
+    "overshoot_px": [
+      -3.9959999999999996,
+      13.77279999999999
+    ],
+    "wing_adhesive_slip": 4.730701331998301e-06,
+    "old_wrap_slip": 4.915124923727108e-07,
+    "airborne_separation_184_px": 108.36214745454245,
+    "airborne_separation_358_px": 43.3561614906117,
+    "glass_first_fixed": 433,
+    "glass_fully_set": 442,
+    "glass_points": 335,
+    "glass_max_slip": 4.4695105266870394e-07,
+    "hull_pin_error": 0.0,
+    "approach_px": 142.974,
+    "max_slip_after_370_px": 0.0
+  },
+  "projection_checks": {
+    "support_samples": 1719,
+    "max_gap": 4.942728756769583e-07
+  },
+  "far_load": {
+    "count": 174,
+    "worst_pin": 6.610291171704e-08,
+    "worst_joint": 1.7763568394002505e-15,
+    "worst_claw": 9.075902530274235e-07,
+    "min_clearance": 0.01269459414101914,
+    "stop_error": 0.0,
+    "width": 0.07314999999999999
+  },
+  "tools": {
+    "blender": "5.2.0 LTS · fbe6228777e7 · Cycles OptiX / CPU",
+    "python": "3.12.10",
+    "ffmpeg": "ffmpeg version 7.1-essentials_build-www.gyan.dev Copyright (c) 2000-2024 the FFmpeg developers",
+    "ffprobe": "ffprobe version 2023-02-13-git-2296078397-essentials_build-www.gyan.dev Copyright (c) 2007-2023 the FFmpeg developers",
+    "workbench": "E:\\CodexData\\CodexHome\\skills\\video-editing\\scripts\\video_workbench.py",
+    "packages": {
+      "numpy": "2.5.3",
+      "numba": "0.68.1",
+      "opencv-python": "provided separately",
+      "opencv-python-headless": "5.0.0.93",
+      "scipy": "1.18.1",
+      "Pillow": "12.3.0",
+      "soundfile": "0.14.0"
+    }
+  },
+  "scripts": {
+    "脚本/action_compare.py": "e6ed6a82920006c51efdba9807b0bb957990d99b72faba7f588cbf734ef0be61",
+    "脚本/aero.py": "4575c58388516f23979027036717dcdec6915ebf2255a5c19f2e7486287a3026",
+    "脚本/airframe.py": "043a2c4b31c81e2232d16d2dea9a5c30f78565d041b93dc776b97f4a9927174b",
+    "脚本/bake_asset.py": "1385fe569e3f8299738b41ed2b159d4a1b7dc30684eadcd3e59f1f7a3ae6aead",
+    "脚本/bridge.py": "5fa0b5396f95c258163a2f2b517a020826df181d6673e1fffe55d0c8af47ba0f",
+    "脚本/build.ps1": "42dd790b5de4e537183139c021f710735f172ebacddd101113d4c1c184b48367",
+    "脚本/cabin.py": "c6818632cd09e7fc328580faab7887df50947e4de1a18d5bae52a56ad91607f5",
+    "脚本/check_contact.py": "7983efb0970f93b3281129aab9fb87f03199a0c0fc5478e2f8713e1ac5e93789",
+    "脚本/check_relight.py": "2d1d360138eb8bd3c8ba67cf253c08e95c68724105b8b6303959a5fc3057b928",
+    "脚本/check_stepsheet.py": "67516d24758fce925979be12aea474ca3707681f3b2540ee59aa96882d0b505a",
+    "脚本/check_support.py": "2f073abe2b816b1bb393961f25053be04f94fdb78710ac8b1dd5e5299ce8f10e",
+    "脚本/check_tether.py": "0e2bd21db703616f6ef1ebaed561fdda9d5023362da590d5638186e532ff7388",
+    "脚本/check_walk.py": "c7794d35ae4d93bf3de0b3f06b02da83f179787e081cfbdfcbb9007ad23e2a21",
+    "脚本/clutch.py": "7db4ac1f5b70258b6e7d264f5caa90dee33f1142dc4c19e11f8d6fc236abc368",
+    "脚本/cocoon.py": "0de1a2b26a6f939f641fa9d4b4db2a1583522fe19d95c4652eec0af9035dda27",
+    "脚本/comparison.py": "65b3988c58d1dea87dae81ab972599730ee8e6b358f30014918e87f7fb9ff73b",
+    "脚本/daywing.py": "73711d559af40f7f2d52b964e761d5319a37cdbe8411142162e268f1e969929e",
+    "脚本/delivery_verify.py": "d85564b12100df80a36114c1d187126bffc0b0a059c5c3469baeb733acfab164",
+    "脚本/diag_links.py": "3d1691ff3a018edac900dfb9c016a4efc711f07c8d341ccaa7c08520a650c973",
+    "脚本/diverter.py": "957da9afefe4fb4d6fc577f8820ae666611a67abe105b83fc6dfbbe6a469dbc5",
+    "脚本/document.py": "423485b72a237ca2714c12c427fd0013b5c0dbc7f01b9960eaab63fd2a7d03fe",
+    "脚本/finish.py": "a74a268f5d19b2b06d3174c10420588ac78652dc86d3b861a6218fffae9f7671",
+    "脚本/gallery.py": "33e9d7f5061ed1ff6da71d55c4b767d6ee73f403e51230564c37cedecddcfb9f",
+    "脚本/glint.py": "a752eed9d609f2cfddf5b5e46aae3cf79213111d918ff16051055458f47e2a34",
+    "脚本/hung.py": "c6bf165dd23556cea99eaedcae4d6d1272322d80e0063ba1a6ed9e39f77f95c9",
+    "脚本/info.py": "0c65f9438aceaef877ff3c56f9a23c6fda846b9939c630f12a8ba8ed8a6620c9",
+    "脚本/kinetic.py": "f2925f5b03f54c89742e1097569152dc6c380c6fe8ce23d837f2dcc4244761a2",
+    "脚本/lib.py": "eb64f4d1e48f6cc76cb6116962a1116ab88cd7c34dadb38288f6ea8bef084f74",
+    "脚本/lip.py": "6ed1a3ad36f0fabafff798e1c50cbdc3a0317150602da4be35d558b3fb28f6bb",
+    "脚本/locomotion.py": "60d0a4db7c12afb512676284f73291a2e85f224f74ab2449d056fced930d1a26",
+    "脚本/measure.py": "b8462db4647cedf964767945e376ad1120ed8fdb6fea3f217ca5e7bf9c7e8a7c",
+    "脚本/meshcheck.py": "1c9e804ed0f4765d2f03c6c67d97f9efb7b2288de2fd272094e9f43c34eeedbc",
+    "脚本/mist.py": "074b3a1e03db1edf62820d9cf5783848fcb74f4947516d7fbb4e2a0acd4a9ef1",
+    "脚本/motion_report.py": "3aa831ae20c005e1fd45d3661e63933a2de5858e94c5a17620e1518387b6800c",
+    "脚本/on_glass.py": "2524f1d80e584ab6f8616272bff72d480ee9228833752c2dc7be4abe7bd14e0e",
+    "脚本/online.py": "4c66de5ed1cb4997f0dd0431c2dc6972ec028e675cbe460d4cd0bf191858954d",
+    "脚本/perform.py": "4a243e1ecdece8bbd127e9ef6b09a1478bea8b3caad20d37d59256e553b9224b",
+    "脚本/probe.py": "12a5e04bafe1682b11c28f9283d645f3ac0cf6b6248482eb295e73ae48e6bf1b",
+    "脚本/probeC.py": "76a816c1df42d5878ecb1d15f74b2af3c3ea182558aafc731272513ba10a3eb9",
+    "脚本/qc.py": "c7f2f75628a9573781c9385afbd6dc45d56b29bb0c796ac8a034f5479c324a93",
+    "脚本/queen.py": "c72c68291c13b2e60c87cc37d629f0f6a4046aca097729fec4a5f7ff3f28dc5e",
+    "脚本/release.py": "66fdae6b2b0fdab288ec34b332374331c5a03ebda879ef308bf7f2732040b5b9",
+    "脚本/render.py": "ecba73caaecd4ceaf18f8d3296d8f4d2d24b5e6d05506f9f2cf1d5940a1edd9b",
+    "脚本/review.py": "7859fa98ebf91c3c65ec9f24785478aff6f212542337ed56810fe229fa8c666d",
+    "脚本/screening.html": "27ba37c72b22e6e5940d7bd0e4869faeab3c8ebe3275aee1451be60ce5c9708f",
+    "脚本/screening.py": "2c291449cb9ca58298035815a59916507a9c52824610631b2aa70fdeb42bc891",
+    "脚本/shotA.py": "288ddc2f1b2d9e580596a694e84d866990e74096f4275d68db83e7a4d320704b",
+    "脚本/shotB.py": "6fc653d66fdabac7cec9b000e9e759e7a86fbeb90ce046319a21b5947e00dac1",
+    "脚本/shotC.py": "9e21b22be590fe6284f22738d135e7154465f9a11bcb5e00bc991be7c7a06d22",
+    "脚本/shotD.py": "a9a09d9db4db97f2c03f453b421b1c1cb393b7fbb3586f10c73e7d69d9314a04",
+    "脚本/shotF.py": "4be6f0a34383e7961ab403fe1966d673a3012354587b96b78f7041515e5b69cb",
+    "脚本/shotG.py": "2ad2c72e647a3cb31ffe7719eda44256896cc6cc4b2625fe7359bcbd31e30a68",
+    "脚本/shotH.py": "37dfedd065f5d6591a26d1d3e6c8b355c47f6c736b8d2bba080f3fa5f8179f9f",
+    "脚本/shotP.py": "923ab81cf934e8980cc3d3a80135af08da8dab14e3161e2c5a65ac102ab7832d",
+    "脚本/shotT.py": "e1c1a5d71f71fc77ec00c38e66538f46324e873aa8d2abd1f4153dfe223d8a4c",
+    "脚本/shotX.py": "63c1f2e9d607e1667f838e107815cd5b42b870b976512e51ac98e1f17a335239",
+    "脚本/shotY.py": "b4f8f80df611c63975c69b89a5c96e8b50c652e26284fca924ec025d7170673c",
+    "脚本/silk.py": "fb271a713cc956b3f4396c57e05bfe3bc115e6014f169674177e3c73139329de",
+    "脚本/sky_open.py": "6a6c70866301115bb277f61da7f239476c280a872541eb75df4571928163e874",
+    "脚本/skyfield.py": "770101d6fddbc63db239f079b16766614404d17c0fe545c80528ae401aa40e65",
+    "脚本/snag.py": "4b0226f5815173c90dbbb13446b62fe87b95ca6ac8d131964e3782dd5f2aafa5",
+    "脚本/soundstage.py": "aec8d9e2f7a17bf85d080a9a6655bf5bffd9885b63dd9701a6180801d8363eb0",
+    "脚本/spar.py": "78b5dac74ce096776669797fef9af49c8394af3727482278b3100f3481fe6ee0",
+    "脚本/support.py": "c63427472d84040d0c764e9074eea205d7d2d590a825c81ea2cdcfeb8ac60f2b",
+    "脚本/survey.py": "c2b9adb86b0bced1d5dc7ef579530eb45da5bb917f7ebb3d5f1a928642a918ae",
+    "脚本/suspension.py": "239536bffacc4b4e94302832d8e3313b74bf823796fc9ad5f125e8201a4ea78f",
+    "脚本/takes.py": "4e961c09cfa8a1d5faf6a29da81e29595fde020ad7137c01ecf68f6bc0988713",
+    "脚本/tension.py": "77d42f53c176d549c0d1385c413d18353617f8ff43c533c7cd52c1e7c6976787",
+    "脚本/test_screening.cjs": "d6448e756cf5403f4650c355aecfa04cacf4a481aa186deccf709d1adbf9a6a0",
+    "脚本/vault.py": "97ecf224c4c97d53253614ce12434122bfdf7cc160c9e3e7166d269d8bb8a6b4",
+    "脚本/walker.py": "5f8eff893319eb6a6a74ae56719721a7f114bb4fc8e9ec95196b0af846eb1732",
+    "脚本/webcheck.py": "52b4ba369c0d2d045a976f9c041ffa0015f9ba9be9e9f77187d31d8f402e44cd",
+    "脚本/wing_measure.py": "aeab7adc6e54bfdb4e47ac567b8bde9acc817ff68462c6a80c0098a0dec68e69"
+  },
+  "frame_sources": [
+    {
+      "begin": 0,
+      "end_exclusive": 150,
+      "working_path": "../丰收_样片_v01/work/grade/f%04d.png"
+    },
+    {
+      "begin": 150,
+      "end_exclusive": 300,
+      "working_path": "work/grade/f%04d.png",
+      "native": "work/test/awake_%04d.png"
+    },
+    {
+      "begin": 300,
+      "end_exclusive": 450,
+      "working_path": "work/grade/f%04d.png",
+      "native": "work/test/depth_%04d.png"
+    },
+    {
+      "begin": 450,
+      "end_exclusive": 484,
+      "working_path": "work/grade/f%04d.png",
+      "native": "work/test/awake_%04d.png"
+    },
+    {
+      "begin": 484,
+      "end_exclusive": 624,
+      "working_path": "../丰收_样片_v01/work/grade/f%04d.png"
+    }
+  ],
+  "dependencies": {
+    "units.json": "0dc1513b215d107b993c77b7c14646a41d7564480b28723ceeb5fce0d14dec24",
+    "editorial-plan.json": "343cb085e59aeaea74eaa290dc3140f425af42c3542093eb193ab37f91256447",
+    "render-plan.json": "8592fbb6ae5d496fb3684698152f62799e9ce0b889101825a4aec8f301bbe1dd",
+    "filtergraphs/finish.ffgraph": "aedf2c1e679366d00da3d7b33f419427e59a9418394a208bac4305594df1b080",
+    "work/cache/native150.npz": "c1724ecd6ffae165b11b7d3c54fa3d5ac7abe15c2a764df468c3b74dfb37e9f2",
+    "work/cache/performance.npz": "a12280ce1b9bb50a3c4d658572f45e5e74aee59f952c8b0aa830e138cc7c512b",
+    "work/cache/frustum.npz": "ed4570677c90830c58c393359dad3be7d0894ef02e878b628bc67143e04106d5"
+  },
+  "selected_units": [
+    "shootP",
+    "finishP",
+    "shootB",
+    "bankFinal",
+    "shootD0",
+    "shootD1"
+  ],
+  "assembly": [
+    "finish.py 150:484",
+    "online.py online",
+    "online.py draft",
+    "qc.py draft",
+    "check_tether.py draft",
+    "online.py master",
+    "qc.py final",
+    "check_tether.py final",
+    "check_relight.py",
+    "online.py brace",
+    "delivery_verify.py",
+    "action_compare.py",
+    "comparison.py",
+    "screening.py",
+    "node test_screening.cjs",
+    "document.py"
+  ]
+}

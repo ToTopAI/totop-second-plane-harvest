@@ -1,0 +1,1 @@
+ffmpeg -nostdin -v error -y -framerate 24 -start_number 0 -threads 3 -i work/grade/f%04d.png -frames:v 624 -c:v ffv1 -level 3 -threads 5 -pix_fmt bgr0 -g 1 -slicecrc 1 -an E:\动画片\巨物目击\第二架_收网\丰收_样片_v01\work\stage_online.mkv

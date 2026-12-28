@@ -1,0 +1,390 @@
+{
+  "rate": 48000,
+  "frames": 624,
+  "samples": 1248000,
+  "peak": 0.792,
+  "RMS": 0.15061164343264297,
+  "stereo_correlation": 0.7387729249992986,
+  "events": [
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 1,
+      "land": 313,
+      "airframe_frame": 314.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 6,
+      "land": 322,
+      "airframe_frame": 323.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 2,
+      "land": 325,
+      "airframe_frame": 326.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 5,
+      "land": 328,
+      "airframe_frame": 329.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 0,
+      "land": 347,
+      "airframe_frame": 348.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 7,
+      "land": 349,
+      "airframe_frame": 350.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 3,
+      "land": 352,
+      "airframe_frame": 353.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 4,
+      "land": 353,
+      "airframe_frame": 354.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 1,
+      "land": 369,
+      "airframe_frame": 370.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 6,
+      "land": 376,
+      "airframe_frame": 377.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 2,
+      "land": 378,
+      "airframe_frame": 379.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 5,
+      "land": 381,
+      "airframe_frame": 382.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 0,
+      "land": 403,
+      "airframe_frame": 404.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 7,
+      "land": 406,
+      "airframe_frame": 407.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 3,
+      "land": 408,
+      "airframe_frame": 409.36
+    },
+    {
+      "source": "in",
+      "seed": 130,
+      "leg": 4,
+      "land": 410,
+      "airframe_frame": 411.36
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 5,
+      "land": 310,
+      "airframe_frame": 312.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 0,
+      "land": 323,
+      "airframe_frame": 325.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 7,
+      "land": 326,
+      "airframe_frame": 328.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 3,
+      "land": 327,
+      "airframe_frame": 329.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 4,
+      "land": 331,
+      "airframe_frame": 333.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 1,
+      "land": 358,
+      "airframe_frame": 360.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 6,
+      "land": 361,
+      "airframe_frame": 363.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 2,
+      "land": 365,
+      "airframe_frame": 367.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 5,
+      "land": 370,
+      "airframe_frame": 372.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 0,
+      "land": 386,
+      "airframe_frame": 388.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 7,
+      "land": 390,
+      "airframe_frame": 392.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 3,
+      "land": 391,
+      "airframe_frame": 393.16
+    },
+    {
+      "source": "in",
+      "seed": 872,
+      "leg": 4,
+      "land": 396,
+      "airframe_frame": 398.16
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 1,
+      "land": 501,
+      "airframe_frame": 503.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 6,
+      "land": 511,
+      "airframe_frame": 513.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 2,
+      "land": 514,
+      "airframe_frame": 516.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 5,
+      "land": 520,
+      "airframe_frame": 522.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 0,
+      "land": 546,
+      "airframe_frame": 548.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 7,
+      "land": 548,
+      "airframe_frame": 550.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 3,
+      "land": 558,
+      "airframe_frame": 560.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 4,
+      "land": 569,
+      "airframe_frame": 571.5
+    },
+    {
+      "source": "out",
+      "seed": 152,
+      "leg": 1,
+      "land": 601,
+      "airframe_frame": 603.5
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 0,
+      "land": 495,
+      "airframe_frame": 498.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 7,
+      "land": 497,
+      "airframe_frame": 500.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 3,
+      "land": 501,
+      "airframe_frame": 504.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 4,
+      "land": 503,
+      "airframe_frame": 506.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 1,
+      "land": 539,
+      "airframe_frame": 542.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 6,
+      "land": 546,
+      "airframe_frame": 549.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 2,
+      "land": 549,
+      "airframe_frame": 552.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 5,
+      "land": 555,
+      "airframe_frame": 558.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 0,
+      "land": 583,
+      "airframe_frame": 586.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 7,
+      "land": 587,
+      "airframe_frame": 590.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 3,
+      "land": 592,
+      "airframe_frame": 595.1
+    },
+    {
+      "source": "out",
+      "seed": 372,
+      "leg": 4,
+      "land": 596,
+      "airframe_frame": 599.1
+    },
+    {
+      "source": "hero",
+      "leg": "R1",
+      "land": 188,
+      "airframe_frame": 191.43
+    },
+    {
+      "source": "hero",
+      "leg": "L2",
+      "land": 330,
+      "airframe_frame": 332.83
+    },
+    {
+      "source": "hero",
+      "leg": "R2",
+      "land": 350,
+      "airframe_frame": 352.51
+    },
+    {
+      "source": "hero",
+      "leg": "R1",
+      "land": 370,
+      "airframe_frame": 372.36
+    },
+    {
+      "source": "hero",
+      "leg": "L1",
+      "land": 374,
+      "airframe_frame": 377.37
+    }
+  ]
+}

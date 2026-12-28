@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>第二架Ⅱ　丰收 · 七幕分镜</title>
+<style>
+*{box-sizing:border-box}html{background:#0b1119;color:#edf2f7;color-scheme:dark}
+body{margin:0;background:radial-gradient(ellipse at 25% 14%,#1c3044 0,transparent 62%);min-height:100vh;font:16px/1.75 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif}button,a{font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button:hover,a:hover{color:#f0c994}button:focus-visible,a:focus-visible{outline:2px solid #edc991;outline-offset:3px}
+main{width:min(94vw,1450px);margin:auto}
+header,footer,.rail,.action,.chapter,.indexhead{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{padding:19px 0;border-bottom:1px solid #bacde52b;letter-spacing:.07em;color:#c0ceda;font-size:13px}
+header b{font-size:15px;color:#f3f7fc;letter-spacing:.15em}header .rail{gap:22px}
+em{font-family:Georgia,serif;font-size:22px;color:#f0c994;font-weight:normal;margin:0 4px 0 9px}
+section{display:grid;grid-template-columns:minmax(0,0.96fr) minmax(0,1.04fr);align-items:center;gap:clamp(20px,4vw,72px);padding:24px 1.8vw 24px 0}
+figure{margin:0;min-width:0;position:relative;text-align:center}#enlarge{position:relative;box-shadow:0 12px 40px #0007;border-radius:4px;display:block;overflow:hidden;cursor:zoom-in;margin:auto;aspect-ratio:9/16;height:min(80vh,76vw);max-width:100%}
+img{display:block;width:100%;height:100%;object-fit:contain}#hero{background:#192230}
+#read{min-width:0}.chapter{font:14px/1.4 Consolas,"Microsoft YaHei UI",monospace;color:#edc990;gap:8px;flex-wrap:wrap;letter-spacing:.025em}.chapter span:last-child{color:#b6c7d6}
+h1,h2,p{margin:0}h1{font:600 clamp(37px,4.2vw,70px)/1.27 "Songti SC",STSong,SimSun,serif;letter-spacing:.04em;margin:16px 0 14px}.lead{font-size:clamp(17px,1.5vw,24px);color:#eff6fb}.note{font-size:clamp(14px,1.08vw,18px);color:#abbfd2;min-height:3.6em;margin-top:7px;max-width:33em}
+.action{justify-content:flex-start;gap:12px;margin:24px 0 30px}.action button,.action a{font-size:14px;line-height:1.3;border:1px solid #526477;border-radius:5px;padding:10px 15px;white-space:nowrap}.action button:hover{border-color:#e8c898}.action a{border-color:transparent;color:#f4d3a8;padding-inline:6px;margin-left:auto}
+.indexhead{font-size:12px;color:#95a9bc;border-top:1px solid #bacde52b;padding:20px 0 9px 0}.indexhead span:first-child{font-size:14px;color:#d9e5ed}
+#thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(4px,.55vw,12px)}#thumbs button{font:13px/1.3 Consolas,monospace;color:#afc4d2;position:relative;min-width:0}#thumbs img{aspect-ratio:9/16;height:auto;border-radius:3px;border:1px solid transparent;opacity:.65}#thumbs button:hover img,#thumbs .selected img{opacity:1}#thumbs .selected img{border-color:#f6c78b;outline:1px solid #f6c78b}#thumbs span{display:block;padding:8px 0}#thumbs .selected{color:#fac781}
+footer{font-size:12px;color:#9aafc1;border-top:1px solid #bacde52b;padding:16px 0 24px}
+dialog{width:100%;height:100%;max-width:100%;max-height:100%;background:#06090df7;border:0;padding:0;color:white;overflow:hidden}dialog::backdrop{background:#070a0e}dialog img{max-width:100%;height:100%;object-fit:contain;cursor:zoom-out}
+#close,#left,#right{position:fixed;background:#0a1019a8;border:1px solid #9eb7cc70;border-radius:50%;color:white;width:42px;height:42px;line-height:1;font-size:22px}
+#close{right:16px;top:14px}#left,#right{top:calc(50% - 21px)}#left{left:14px}#right{right:14px}#left:hover,#right:hover,#close:hover{background:#142333cc}
+#all[hidden],section[hidden]{display:none}#all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 18px;padding:32px 0;align-items:start}#all img{width:100%;height:auto;aspect-ratio:9/16;border-radius:4px}#all button{display:block;min-width:0;text-align:left}#all button span{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:15px;padding:9px 0}#all small{font:13px Consolas;color:#f0c58f}#all button:hover img{outline:2px solid #f0c58f}
+@media(max-width:900px){.wide{display:none}section{gap:18px;grid-template-columns:.9fr 1.1fr}#enlarge{height:auto;width:100%;max-width:43vh}#all{grid-template-columns:repeat(3,minmax(0,1fr))}.action button{padding:9px}.action{gap:7px}}
+@media(max-width:690px){main{width:92vw}header{font-size:12px;padding:10px 0}header b{font-size:13px}header .rail{gap:10px}section{display:flex;flex-direction:column;align-items:stretch;padding:14px 0 12px;gap:18px}#enlarge{width:auto;max-width:100%;height:min(55dvh,145vw)}#read{display:flex;flex-direction:column}.chapter{font-size:12px}h1{margin:8px 0 6px;font-size:32px}.lead{font-size:16px}.note{margin-top:6px;min-height:0;font-size:14px}.action{margin:14px 0 15px}.action button,.action a{font-size:13px;padding:9px 11px}.indexhead{padding-top:10px}#thumbs{gap:5px}#all{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:15px 0}#all button span{font-size:12px;flex-wrap:wrap;gap:3px}#all small{font-size:11px}#left,#right{width:32px;height:32px;top:unset;bottom:10px}footer{font-size:11px;flex-wrap:wrap}#openOrig{padding-inline:0}}
+</style></head>
+<body><main>
+<header><div><b>第二架 Ⅱ <em>⁄</em> 丰收</b></div><div class="rail"><span class="wide">第五稿　·　24 秒　·　9∶16</span><button id="toggle">七幕总览 ⊞</button></div></header>
+<section id="single">
+<figure><button id="enlarge" aria-label="放大分镜"><img id="hero" alt="分镜"></button></figure>
+<div id="read"><div class="chapter"><span id="count"></span><span id="when"></span></div>
+<div aria-live="polite"><h1 id="title"></h1><p id="lead" class="lead"></p><p id="note" class="note"></p></div>
+<div class="action"><button id="back">← 上一幕</button><button id="next">下一幕 →</button><a id="openOrig" target="_blank" rel="noopener">查看 PNG ↗</a></div>
+<div class="indexhead"><span>镜头选择</span><span class="wide">点击放大画面　·　方向键切换</span><span id="time"></span></div><div id="thumbs"></div>
+</div></section><div id="all" hidden></div>
+<footer><span>《空隙》　七幕概念分镜　·　936 × 1664</span><a href="分镜生成记录.md">参考帧与生成提示词 ↗</a></footer>
+</main>
+<dialog id="overlay" aria-label="放大查看当前画面"><img id="large" alt=""><button id="close" aria-label="关闭">×</button><button id="left" aria-label="上一幕">‹</button><button id="right" aria-label="下一幕">›</button></dialog>
+<script>
+const shots=[["01.70","00.00–02.00","红尾客机撞进了透明的网。","拍摄者还在向左追，客机已经往下偏。","机内 · 远机","突然停住","画面/01_突然停住.png"],["04.30","02.00–04.50","退回广角，发现满天都是客机。","红尾在左。不同方向的机腹反光，勾出网的纵深。","机内 · 广角","满天的客机","画面/02_满天的客机.png"],["06.60","04.50–07.00","一节蛛腿，牵动整片机群。","先看清足钩和绷紧的丝，再顺着腿抬头。","机内 · 仰拍","牵动天空的腿","画面/03_牵动天空的腿.png"],["09.80","07.00–11.50","云脊上，还有一整群巨蛛。","最近的腿伸出画框，远处的蜘蛛被云雾隔开。","机内 · 群蛛全景","群蛛收网","画面/04_群蛛收网.png"],["14.30","11.50–15.50","白茧里露出一排舷窗。","先看见发动机，再认出舷窗。远处每一团白色都有了分量。","机内 · 近景","白茧","画面/05_白茧.png"],["18.30","15.50–21.50","镜头退到舷窗外，终于看见我们这架飞机。","深蓝色垂尾，机头朝左。它还在飞。","机外 · 侧向跟拍","舷窗之外","画面/06_舷窗之外.png"],["23.60","21.50–24.00","机头前方，第二道丝又绷了起来。","看画面中下方。蓝尾客机和那两道银丝之间只剩一小段空隙。","机外 · 大远景","天网尽头","画面/07_天网尽头.png"]],$=id=>document.getElementById(id),o=$('overlay'),fmt=n=>String(n).padStart(2,'0');
+let current=0;
+function show(n){
+ current=(n+shots.length)%shots.length;const [t,span,lead,note,pos,title,url]=shots[current];
+ $('hero').src=url;$('hero').alt=title;$('openOrig').href=url;$('count').textContent=fmt(current+1)+' / 07　 '+pos;
+ $('when').textContent=span+' 秒';$('time').textContent='选帧 '+t+' s';$('title').textContent=title;$('lead').textContent=lead;$('note').textContent=note;
+ for(let [i,b] of [...$('thumbs').children].entries()){b.classList.toggle('selected',i===current);b.setAttribute('aria-pressed',i===current)}
+ if(o.open){$('large').src=url;$('large').alt=title}
+ history.replaceState(null,'','#'+fmt(current+1))
+}
+function overview(on){$('single').hidden=on;$('all').hidden=!on;$('toggle').textContent=on?'返回单幕 ←':'七幕总览 ⊞';window.scrollTo(0,0)}
+shots.forEach((a,i)=>{for(const id of ['thumbs','all']){
+ const btn=document.createElement('button'),im=new Image(),label=document.createElement('span');im.src=a[6];im.alt=a[5];btn.title=a[5];btn.append(im,label);label.textContent=fmt(i+1)+(id==='all'?'　'+a[5]:'');
+ if(id==='all'){let sm=document.createElement('small');sm.textContent=a[0]+' s';label.append(sm)}
+ btn.onclick=()=>{if(id==='all'||innerWidth<=690)overview(false);show(i)};$(id).append(btn)
+}});
+function jump(q){if(!$('all').hidden)overview(false);show(current+q)}
+$('back').onclick=$('left').onclick=()=>jump(-1);$('next').onclick=$('right').onclick=()=>jump(1);$('toggle').onclick=()=>overview($('all').hidden);
+$('enlarge').onclick=()=>{o.showModal();show(current)};$('close').onclick=$('large').onclick=()=>o.close();
+addEventListener('keydown',e=>{if(e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowRight')jump(1);if(e.key==='ArrowLeft')jump(-1);if(/^[1-7]$/.test(e.key))show(+e.key-1)});
+let x,y;for(let el of [$('large'),$('enlarge')]){
+ el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+ el.addEventListener('touchend',e=>{const d=x-e.changedTouches[0].clientX;if(Math.abs(d)>50&&Math.abs(d)>Math.abs(y-e.changedTouches[0].clientY)*1.5)jump(d>0?1:-1)},{passive:true})
+}
+function readHash(){let k=Number(location.hash.substring(1));show(Number.isInteger(k)&&k>0&&k<8?k-1:0)}
+addEventListener('hashchange',readHash);readHash()
+</script></body></html>

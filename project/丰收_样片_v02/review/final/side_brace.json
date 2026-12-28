@@ -1,0 +1,2137 @@
+{
+  "sha256": "97524a94c249cc183d72cee8072c87805a3999fc85ef3c5e6457351cd3ebf5ad",
+  "test": "F300..449 replay / 11 samples along jaw-to-sling chord to all side brace polyline segments / F390 highlights x470:550 y638:712",
+  "focus": {
+    "min_px": 48.264,
+    "frame": 352,
+    "samples": 5
+  },
+  "bank": {
+    "min_px": 31.186,
+    "frame": 362,
+    "samples": 70
+  },
+  "hoist_highlights": {
+    "first_pass": {
+      "p95": 202.0,
+      "max": 232,
+      "over200": 330
+    },
+    "relit": {
+      "p95": 150.0,
+      "max": 161,
+      "over200": 0
+    },
+    "final": {
+      "p95": 165.0,
+      "max": 175,
+      "over200": 0
+    }
+  },
+  "count": 150,
+  "max_pin_error": 2.8476658438236635e-06,
+  "max_reference_drift": 0.0,
+  "min_support": 5,
+  "frames": {
+    "300": {
+      "crossing": {
+        "red": [
+          289.33,
+          957.98
+        ],
+        "gap_px": 783.5712486308221,
+        "side_px": 783.5712486308221
+      },
+      "mesh_anchor_error": 1.0951941827211295e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "7cadfc72d7c1778348f47bccfe02037797d2c6bdea28f6b8cd739b7c5e1df33a"
+    },
+    "301": {
+      "crossing": {
+        "red": [
+          266.85,
+          961.39
+        ],
+        "gap_px": 771.5293914374015,
+        "side_px": 771.5293914374015
+      },
+      "mesh_anchor_error": 9.527979224215164e-07,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "eb1c81fb2fa57c2f3c7cd8c5c5df49b7d9b4009c6cd3d36d341169eed20e7854"
+    },
+    "302": {
+      "crossing": {
+        "red": [
+          248.63,
+          924.23
+        ],
+        "gap_px": 748.9079799397321,
+        "side_px": 748.9079799397321
+      },
+      "mesh_anchor_error": 1.8117461495228262e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "64043191bac48c540e36bc77760f35ea9b4d607a5f18b55c8853733be4406190"
+    },
+    "303": {
+      "crossing": {
+        "red": [
+          247.61,
+          873.83
+        ],
+        "gap_px": 716.2249169954297,
+        "side_px": 716.2249169954297
+      },
+      "mesh_anchor_error": 1.3124503727667386e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "a8326b2d97570f8f4c65212fbbb47e5cf2708ba2a58602af65d7ab0f372bd462"
+    },
+    "304": {
+      "crossing": {
+        "red": [
+          247.56,
+          834.41
+        ],
+        "gap_px": 675.2910914367358,
+        "side_px": 675.2910914367358
+      },
+      "mesh_anchor_error": 1.202463375149369e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "da77195bd0054857330b7b964af0d3cacf62916895c8fe0fa17bf82e0dce4eda"
+    },
+    "305": {
+      "crossing": {
+        "red": [
+          258.27,
+          813.89
+        ],
+        "gap_px": 628.3366850750932,
+        "side_px": 628.3366850750932
+      },
+      "mesh_anchor_error": 1.1607549963639465e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "59f7f8de22047772faea52d33a88dba5028a2112885d51d04822863e95b489c8"
+    },
+    "306": {
+      "crossing": {
+        "red": [
+          273.28,
+          810.84
+        ],
+        "gap_px": 577.4371306399419,
+        "side_px": 577.4371306399419
+      },
+      "mesh_anchor_error": 1.2288836364090008e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "015e41efefbbd54f7df5bd8df55f469287027934b55974104c47be8b6b330052"
+    },
+    "307": {
+      "crossing": {
+        "red": [
+          289.0,
+          813.02
+        ],
+        "gap_px": 524.6166917180797,
+        "side_px": 524.6166917180797
+      },
+      "mesh_anchor_error": 9.526837156660764e-07,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "6f8405e58d3256c52d59b7ec5fde695149478741ea57c5d255ade6700c5f3e0c"
+    },
+    "308": {
+      "crossing": {
+        "red": [
+          305.66,
+          808.33
+        ],
+        "gap_px": 471.7704954747295,
+        "side_px": 471.7704954747295
+      },
+      "mesh_anchor_error": 1.463945148093852e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "13c319d23e95705f26633976feabe91b381a0a36451653c04f0acc2adcbc062f"
+    },
+    "309": {
+      "crossing": {
+        "red": [
+          322.13,
+          792.93
+        ],
+        "gap_px": 420.89188156711657,
+        "side_px": 420.89188156711657
+      },
+      "mesh_anchor_error": 1.0745702967440707e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "58bdab4534c59405a7f2ddb6a4d6360e477c3bdf04872158933a1c5d63576428"
+    },
+    "310": {
+      "crossing": {
+        "red": [
+          335.62,
+          770.92
+        ],
+        "gap_px": 374.07423869022125,
+        "side_px": 374.07423869022125
+      },
+      "mesh_anchor_error": 1.4052555097188256e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "a040d84fe33cacc8fd9568c1b789f4fde929bacac17882abc786e03307278ffb"
+    },
+    "311": {
+      "crossing": {
+        "red": [
+          344.26,
+          748.14
+        ],
+        "gap_px": 333.31274642509464,
+        "side_px": 333.31274642509464
+      },
+      "mesh_anchor_error": 1.211250285848564e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "665a257634bbd8a53f0065a7825f4983686a70ac64e1b081d2cdcdd8b6fc5d27"
+    },
+    "312": {
+      "crossing": {
+        "red": [
+          346.61,
+          728.19
+        ],
+        "gap_px": 300.407868135659,
+        "side_px": 300.407868135659
+      },
+      "mesh_anchor_error": 1.2987778562289124e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "1f1ca40f0fca1c74a5a3d892a3ffd705feb8e347ac3ec724cc0c8d5956e2f40e"
+    },
+    "313": {
+      "crossing": {
+        "red": [
+          343.17,
+          711.92
+        ],
+        "gap_px": 276.2839300120868,
+        "side_px": 276.2839300120868
+      },
+      "mesh_anchor_error": 1.3449267557419375e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "2476403028b1a9d6752294883d62e9a36b7da6e0bab633f715ea50a32e050261"
+    },
+    "314": {
+      "crossing": {
+        "red": [
+          335.82,
+          698.32
+        ],
+        "gap_px": 259.61049617500555,
+        "side_px": 259.61049617500555
+      },
+      "mesh_anchor_error": 1.6213394460680506e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "f77d06ea5c8ee610291008c06a8b8994f662069a77df99995b4ff8e58a1dfc62"
+    },
+    "315": {
+      "crossing": {
+        "red": [
+          326.53,
+          686.39
+        ],
+        "gap_px": 248.5925276095053,
+        "side_px": 248.5925276095053
+      },
+      "mesh_anchor_error": 1.6382845408247955e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "cc4e591dac10d1207ab7324718e4e923dd4788881facdc78506359110d2519e1"
+    },
+    "316": {
+      "crossing": {
+        "red": [
+          317.25,
+          675.7
+        ],
+        "gap_px": 241.6059242705114,
+        "side_px": 241.6059242705114
+      },
+      "mesh_anchor_error": 1.869323605540503e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "95c926d3a618750c567be2db52f6dc380d768b9202f419826751c1d5a482ebe3"
+    },
+    "317": {
+      "crossing": {
+        "red": [
+          309.18,
+          666.3
+        ],
+        "gap_px": 237.08622547917815,
+        "side_px": 237.08622547917815
+      },
+      "mesh_anchor_error": 1.9983822872049473e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "c6c73a66578162e6ee31d963c2dffc4a7b81702b3cec0b16a2816ca15510f5cb"
+    },
+    "318": {
+      "crossing": {
+        "red": [
+          302.41,
+          658.28
+        ],
+        "gap_px": 233.46121632070466,
+        "side_px": 233.46121632070466
+      },
+      "mesh_anchor_error": 9.385763490854515e-07,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "6ee7e0b66106dd34c28ba34033e3209c7fa327ca6e24e3438d8c6768910e3564"
+    },
+    "319": {
+      "crossing": {
+        "red": [
+          296.41,
+          651.54
+        ],
+        "gap_px": 229.24826212152576,
+        "side_px": 229.24826212152576
+      },
+      "mesh_anchor_error": 1.1567426120192004e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "fe4246fc110a0b5970eace6731e0ebc0d07e8806138dd0a2eaa45e6cec844bfa"
+    },
+    "320": {
+      "crossing": {
+        "red": [
+          290.76,
+          645.68
+        ],
+        "gap_px": 223.0082350814796,
+        "side_px": 223.0082350814796
+      },
+      "mesh_anchor_error": 9.253129182016864e-07,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "00d3669a61d4a7fbfbba35b294d2b289e9ee3024aaab49d2d4ea2318211e2437"
+    },
+    "321": {
+      "crossing": {
+        "red": [
+          285.6,
+          640.08
+        ],
+        "gap_px": 215.29295511342886,
+        "side_px": 215.29295511342886
+      },
+      "mesh_anchor_error": 2.0182479250572896e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "137ad11241fc83b5668ae10235024ccc33084fe460aaf8e4686959ec5d84e518"
+    },
+    "322": {
+      "crossing": {
+        "red": [
+          281.16,
+          633.85
+        ],
+        "gap_px": 207.62036963507768,
+        "side_px": 207.62036963507768
+      },
+      "mesh_anchor_error": 1.273708081741083e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "e8504ebaa381e37556b99c807f109f7aca07fb4b1731ddbafd26f8baeee9bc75"
+    },
+    "323": {
+      "crossing": {
+        "red": [
+          278.41,
+          626.66
+        ],
+        "gap_px": 200.02059621402887,
+        "side_px": 200.02059621402887
+      },
+      "mesh_anchor_error": 1.1375937370992534e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "f71da979d909c536cfceeefde489aee8cca1ea72d8b8c1775cc8e8b32125ca64"
+    },
+    "324": {
+      "crossing": {
+        "red": [
+          278.68,
+          619.39
+        ],
+        "gap_px": 192.4693170098532,
+        "side_px": 192.4693170098532
+      },
+      "mesh_anchor_error": 1.275402077482884e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "7b5a15a6afccd43f3ede48d89a3e3f6e74f9a5233872b329dccea4a3ec111009"
+    },
+    "325": {
+      "crossing": {
+        "red": [
+          281.94,
+          612.91
+        ],
+        "gap_px": 185.0338499430776,
+        "side_px": 185.0338499430776
+      },
+      "mesh_anchor_error": 1.936079857337139e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "a6f805664c4dc5648aff5bd983b484d98880c1784da61ee4cde29791d0cff3ff"
+    },
+    "326": {
+      "crossing": {
+        "red": [
+          286.96,
+          607.75
+        ],
+        "gap_px": 177.821917777136,
+        "side_px": 177.821917777136
+      },
+      "mesh_anchor_error": 1.1831647318151737e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "2115522b4c9fadca4b696ca4be1637270b31001a8743f16fa7bfe0d030ab54df"
+    },
+    "327": {
+      "crossing": {
+        "red": [
+          292.12,
+          604.02
+        ],
+        "gap_px": 170.92877752329312,
+        "side_px": 170.92877752329312
+      },
+      "mesh_anchor_error": 1.2381086502699645e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "caf4a6c6689cad971e5fce51ee55ac4d00f550e5945cc8bc6943a69beb75afeb"
+    },
+    "328": {
+      "crossing": {
+        "red": [
+          296.27,
+          601.45
+        ],
+        "gap_px": 164.3653926754215,
+        "side_px": 164.3653926754215
+      },
+      "mesh_anchor_error": 1.2897950430757777e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "403b469854e3ab2a612f21b7943d52efa11e3ec31deb5f36c0d18f7561771e81"
+    },
+    "329": {
+      "crossing": {
+        "red": [
+          299.11,
+          599.6
+        ],
+        "gap_px": 158.13299923454207,
+        "side_px": 158.13299923454207
+      },
+      "mesh_anchor_error": 1.2829210633085454e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "ecfa1f1dca08790f2379bc4743c820b27a603574b005e803cfd416cbe9b3bf0e"
+    },
+    "330": {
+      "crossing": {
+        "red": [
+          301.13,
+          598.01
+        ],
+        "gap_px": 152.26318416164898,
+        "side_px": 152.26318416164898
+      },
+      "mesh_anchor_error": 1.080595070037321e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "6879f914b2bc4df0b2d454d097fe4f73c89ce23745922917f75b8c72c0607925"
+    },
+    "331": {
+      "crossing": {
+        "red": [
+          303.22,
+          596.27
+        ],
+        "gap_px": 146.78089147347856,
+        "side_px": 146.78089147347856
+      },
+      "mesh_anchor_error": 2.063101185615841e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "01c2aa32e6d603ebd95c5dfd6abddcb9d193d34398c6e7238ff73ac9afc795e3"
+    },
+    "332": {
+      "crossing": {
+        "red": [
+          306.17,
+          594.07
+        ],
+        "gap_px": 141.7135580070221,
+        "side_px": 141.7135580070221
+      },
+      "mesh_anchor_error": 1.719718796093419e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "ff0ce79290b96212fc80a179eccd17a142f1e762c5b5d7900047c5c8358d703e"
+    },
+    "333": {
+      "crossing": {
+        "red": [
+          310.13,
+          591.41
+        ],
+        "gap_px": 136.93727151820158,
+        "side_px": 136.93727151820158
+      },
+      "mesh_anchor_error": 1.8161775926946633e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "2d5554e7df93ae654161feb52f4b3a834318b721ecf79203f9844f2e45f1c8ab"
+    },
+    "334": {
+      "crossing": {
+        "red": [
+          314.66,
+          588.57
+        ],
+        "gap_px": 132.27909806476436,
+        "side_px": 132.27909806476436
+      },
+      "mesh_anchor_error": 1.2243113598156996e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "5bb65b6514e40234a7a95f5a637f9a1c3b7a38ebc8eb11bc7ded657ec798fa6e"
+    },
+    "335": {
+      "crossing": {
+        "red": [
+          318.82,
+          586.0
+        ],
+        "gap_px": 127.70266758798604,
+        "side_px": 127.70266758798604
+      },
+      "mesh_anchor_error": 1.6968641063969292e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "426b9a9616e9a64144f04e9bcb0255a173c331af9bf25734ef3097296e4d1e52"
+    },
+    "336": {
+      "crossing": {
+        "red": [
+          321.71,
+          584.31
+        ],
+        "gap_px": 123.00359663252262,
+        "side_px": 123.00359663252262
+      },
+      "mesh_anchor_error": 1.4950081955283642e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "6a76f45298ab85b5c80bf328ff0b8aacd34d6b30d55e021e965858486e5518dc"
+    },
+    "337": {
+      "crossing": {
+        "red": [
+          323.13,
+          583.86
+        ],
+        "gap_px": 118.11563640000468,
+        "side_px": 118.11563640000468
+      },
+      "mesh_anchor_error": 1.3848109806684366e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "dcde82c592fb55a2c5b7896d72f8b1f7e20562646cfa6aa30e61d55fc3a53bcc"
+    },
+    "338": {
+      "crossing": {
+        "red": [
+          323.62,
+          584.7
+        ],
+        "gap_px": 113.06919834001098,
+        "side_px": 113.06919834001098
+      },
+      "mesh_anchor_error": 1.3578730048422615e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "c85fb91be587561d476d336890d35f2087d9cb2c743a820764bdd485d05fda9a"
+    },
+    "339": {
+      "crossing": {
+        "red": [
+          324.11,
+          586.65
+        ],
+        "gap_px": 107.89568041305654,
+        "side_px": 107.89568041305654
+      },
+      "mesh_anchor_error": 1.6715017938651044e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "f0f463f439ad550db83e1ec61f276dc7ec9edab3c66a7b7c5afb34bdf2761756"
+    },
+    "340": {
+      "crossing": {
+        "red": [
+          325.44,
+          589.34
+        ],
+        "gap_px": 102.63024731736544,
+        "side_px": 102.63024731736544
+      },
+      "mesh_anchor_error": 1.7744571824056634e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "f441522f953198f14fdbc7499fc30fc287c09269919e89d16da9460a0f192437"
+    },
+    "341": {
+      "crossing": {
+        "red": [
+          327.88,
+          592.33
+        ],
+        "gap_px": 97.31382166531931,
+        "side_px": 97.31382166531931
+      },
+      "mesh_anchor_error": 2.8476658438236635e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "1eaa274f1f8bae00d5b1024cc5370d45ba365eaff7214a9da4e2a8a42ac5af4d"
+    },
+    "342": {
+      "crossing": {
+        "red": [
+          330.98,
+          595.23
+        ],
+        "gap_px": 91.99287477283337,
+        "side_px": 91.99287477283337
+      },
+      "mesh_anchor_error": 1.6787824580619448e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "7b3815a2321213f88cbf5d5a502fdd8c95b1241a24879ebe7bb13ff92c1c5385"
+    },
+    "343": {
+      "crossing": {
+        "red": [
+          333.83,
+          597.77
+        ],
+        "gap_px": 86.7151399441189,
+        "side_px": 86.7151399441189
+      },
+      "mesh_anchor_error": 2.12389711011768e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "e4555052a386d45ff396a5bd22d009097860eca17577226e059c3250d044dd0a"
+    },
+    "344": {
+      "crossing": {
+        "red": [
+          335.58,
+          599.89
+        ],
+        "gap_px": 81.52750810736417,
+        "side_px": 81.52750810736417
+      },
+      "mesh_anchor_error": 1.5525293595487931e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "7d798b39e96ca159d56e20ee12c4611e72d7ead5669ba00570870e31b3e73f1f"
+    },
+    "345": {
+      "crossing": {
+        "red": [
+          335.98,
+          601.67
+        ],
+        "gap_px": 76.51181458169059,
+        "side_px": 76.51181458169059
+      },
+      "mesh_anchor_error": 1.3250023486887914e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "773cd33595f59bae8d4c201ee1b25a889ba6950ec35ca4d3f3d8f1c64b03404e"
+    },
+    "346": {
+      "crossing": {
+        "red": [
+          335.47,
+          603.36
+        ],
+        "gap_px": 71.73770608164352,
+        "side_px": 71.73770608164352
+      },
+      "mesh_anchor_error": 1.4068203628703202e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "e63f987001f27cb3be1e5f0240fab486e6b8f9c45f674b5de13d99117a271a59"
+    },
+    "347": {
+      "crossing": {
+        "red": [
+          335.0,
+          605.21
+        ],
+        "gap_px": 67.23509014122004,
+        "side_px": 67.23509014122004
+      },
+      "mesh_anchor_error": 1.7019333468014427e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "b861a578b2c7b990a22c96aa9e83104321e7b526d1f41f08fcc30debd42d7585"
+    },
+    "348": {
+      "crossing": {
+        "red": [
+          335.45,
+          607.39
+        ],
+        "gap_px": 63.0349413647815,
+        "side_px": 63.0349413647815
+      },
+      "mesh_anchor_error": 1.5392505027443554e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "6ba97a46ce5dc36a87d0b4c644aa7a8e13820a2232d1f043e5edc2e43437b4a6"
+    },
+    "349": {
+      "crossing": {
+        "red": [
+          337.16,
+          609.89
+        ],
+        "gap_px": 59.162960462392476,
+        "side_px": 59.162960462392476
+      },
+      "mesh_anchor_error": 2.314504790490446e-06,
+      "reference_delta": 0.0,
+      "support_count": 5,
+      "source": "15d6732d833d5bb3e723b66da551fc1470b96502e4ed7cf51b1670943b658430"
+    },
+    "350": {
+      "crossing": {
+        "red": [
+          339.73,
+          612.5
+        ],
+        "gap_px": 55.63829244637957,
+        "side_px": 55.63829244637957
+      },
+      "mesh_anchor_error": 1.7740312202052067e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "cbce62a0ffcc71c526128a64bc21b4bf678fb1fcd7b060f3fea8765f0bd6817c"
+    },
+    "351": {
+      "crossing": {
+        "red": [
+          342.26,
+          614.82
+        ],
+        "gap_px": 52.305275057850444,
+        "side_px": 52.305275057850444
+      },
+      "mesh_anchor_error": 1.876478999667658e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "a77bcc18150d173fd61c0855b055617c35bcc5f2b7ebadda0c799b71ca57dd05"
+    },
+    "352": {
+      "crossing": {
+        "red": [
+          343.96,
+          616.65
+        ],
+        "gap_px": 48.26390901700539,
+        "side_px": 48.26390901700539
+      },
+      "mesh_anchor_error": 2.47460875435479e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "674ee75b700b0c2b075b9cc53b1e77967788ea004ceeb4a02e20a98b6375cffb"
+    },
+    "353": {
+      "crossing": {
+        "red": [
+          344.6,
+          617.89
+        ],
+        "gap_px": 45.27430347756362,
+        "side_px": 45.27430347756362
+      },
+      "mesh_anchor_error": 1.6491761138634606e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "1dc4e742a156ac6ef8f3904dc72c9bca3bf55f6909c9a20b2378c751e5abd4e3"
+    },
+    "354": {
+      "crossing": {
+        "red": [
+          344.47,
+          618.63
+        ],
+        "gap_px": 43.207817152957716,
+        "side_px": 43.207817152957716
+      },
+      "mesh_anchor_error": 2.134392041104128e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "c77882cef0e6ceca31ddeff88351cee081e5c75c603606568d2efa20ed19a088"
+    },
+    "355": {
+      "crossing": {
+        "red": [
+          344.4,
+          619.0
+        ],
+        "gap_px": 41.72674005791422,
+        "side_px": 41.72674005791422
+      },
+      "mesh_anchor_error": 2.337568350262638e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "976246fb913674f549de1d1abf144174c9c1f809bec7b4113cafa2be2a75299e"
+    },
+    "356": {
+      "crossing": {
+        "red": [
+          345.2,
+          619.15
+        ],
+        "gap_px": 40.44556508682905,
+        "side_px": 40.44556508682905
+      },
+      "mesh_anchor_error": 2.3646328895356513e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "0fe0cd89e686573976ec5f70631a5d9af506381aceffd3b4ec2f74d6aa18d9eb"
+    },
+    "357": {
+      "crossing": {
+        "red": [
+          347.18,
+          619.34
+        ],
+        "gap_px": 39.000664428357595,
+        "side_px": 39.000664428357595
+      },
+      "mesh_anchor_error": 2.1646274529061923e-06,
+      "reference_delta": 0.0,
+      "support_count": 6,
+      "source": "e952b52cd859655dc56fc5d2a05f5463398c1c938ed0e183a6072fac7f163065"
+    },
+    "358": {
+      "crossing": {
+        "red": [
+          349.95,
+          619.77
+        ],
+        "gap_px": 37.23372755403464,
+        "side_px": 37.23372755403464
+      },
+      "mesh_anchor_error": 1.4566103804335705e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "6314cbf5243b95b73a5f26d7826a47b0ec1803416384a563c7de5b0fa514acf3"
+    },
+    "359": {
+      "crossing": {
+        "red": [
+          352.63,
+          620.54
+        ],
+        "gap_px": 35.261270948855234,
+        "side_px": 35.261270948855234
+      },
+      "mesh_anchor_error": 1.9312917605467244e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "7e2abd1660ebc3d500d0aa87664a8b6cb2dd0e96d646a1a61b5c8380025ab6ff"
+    },
+    "360": {
+      "crossing": {
+        "red": [
+          354.35,
+          621.57
+        ],
+        "gap_px": 33.375649239387236,
+        "side_px": 33.375649239387236
+      },
+      "mesh_anchor_error": 1.9028771010780588e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "bd81fc05010908b942a7f787706cfe415a32bef1db4b06fd14d5efa983c2aee0"
+    },
+    "361": {
+      "crossing": {
+        "red": [
+          354.75,
+          622.59
+        ],
+        "gap_px": 31.921413234658193,
+        "side_px": 31.921413234658193
+      },
+      "mesh_anchor_error": 1.1743387831053553e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "60dcd627d6643ee370c67f2e932d3b1743f7cbf4fbee3a994e464e2d48dfe4b1"
+    },
+    "362": {
+      "crossing": {
+        "red": [
+          354.19,
+          623.19
+        ],
+        "gap_px": 31.185876634259046,
+        "side_px": 31.185876634259046
+      },
+      "mesh_anchor_error": 1.6248523539913735e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "32058428901076ef393e7fa778efc2c6ff301c88cfe537d1a2ea4080f686b950"
+    },
+    "363": {
+      "crossing": {
+        "red": [
+          353.64,
+          622.72
+        ],
+        "gap_px": 31.566637130928594,
+        "side_px": 31.566637130928594
+      },
+      "mesh_anchor_error": 1.4156602137224444e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "43713c2ab6c9f0b4b363911e6a80a63d80ac8d91783be489940da718a6b857ae"
+    },
+    "364": {
+      "crossing": {
+        "red": [
+          354.13,
+          620.75
+        ],
+        "gap_px": 33.16435354310574,
+        "side_px": 33.16435354310574
+      },
+      "mesh_anchor_error": 2.672563522157265e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "d01f31d33537631d066249de26bb29f68d6b9ecb1dfd29f45bcaefe54123183d"
+    },
+    "365": {
+      "crossing": {
+        "red": [
+          356.05,
+          617.4
+        ],
+        "gap_px": 35.55723517246991,
+        "side_px": 35.55723517246991
+      },
+      "mesh_anchor_error": 2.066451275980359e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "ca1a4022ff65c8436d2a3c31bc28bb3b0b134adacc5c71ce909090ed73da3a13"
+    },
+    "366": {
+      "crossing": {
+        "red": [
+          359.36,
+          612.46
+        ],
+        "gap_px": 38.9247652177122,
+        "side_px": 38.9247652177122
+      },
+      "mesh_anchor_error": 2.7480385475174337e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "d73746489251590c17d0aa556eeb8811a1cf8ad248495df05fd7a930f63bc9b4"
+    },
+    "367": {
+      "crossing": {
+        "red": [
+          363.51,
+          605.78
+        ],
+        "gap_px": 43.592561898699685,
+        "side_px": 43.592561898699685
+      },
+      "mesh_anchor_error": 1.582413526435289e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "d2e5c1d299e6e88b2a2b7a9c9ac294b41b847283d00da3cb6c28b0cba30411e3"
+    },
+    "368": {
+      "crossing": {
+        "red": [
+          367.62,
+          597.06
+        ],
+        "gap_px": 50.05485701110578,
+        "side_px": 50.05485701110578
+      },
+      "mesh_anchor_error": 2.4001771742001597e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "6458714ed09c672655ce4acdb72b0053bc02f0bd208e0dbf1f13ff5b74d6c976"
+    },
+    "369": {
+      "crossing": {
+        "red": [
+          371.03,
+          586.79
+        ],
+        "gap_px": 58.06383869158241,
+        "side_px": 58.06383869158241
+      },
+      "mesh_anchor_error": 2.0201862264856793e-06,
+      "reference_delta": 0.0,
+      "support_count": 7,
+      "source": "461c5aaade3cf3e05903bda6fbc1fde076cc406138754120a0d896baff18d619"
+    },
+    "370": {
+      "crossing": {
+        "red": [
+          373.74,
+          575.81
+        ],
+        "gap_px": 66.9166825137882,
+        "side_px": 66.9166825137882
+      },
+      "mesh_anchor_error": 2.300067273874418e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "a5739503b3cea041ca2c2281aed90462d3e2f06a6988a544f06cc0cadc21d001"
+    },
+    "371": {
+      "crossing": {
+        "red": [
+          376.28,
+          564.79
+        ],
+        "gap_px": 81.60558333243885,
+        "side_px": 81.60558333243885
+      },
+      "mesh_anchor_error": 1.3219765821411201e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "0a5835e16659305e9ac385119e924dceeae67582eb5b21b6ed0367a5019754de"
+    },
+    "372": {
+      "crossing": {
+        "red": [
+          379.22,
+          554.19
+        ],
+        "gap_px": 93.80721673339825,
+        "side_px": 93.80721673339825
+      },
+      "mesh_anchor_error": 1.8700096577027948e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "c620ee8b081aa2fd1ec8776b4bc070fa084d5356dcddfd50b714292e2b553ec1"
+    },
+    "373": {
+      "crossing": {
+        "red": [
+          382.64,
+          544.33
+        ],
+        "gap_px": 102.30907399137814,
+        "side_px": 102.30907399137814
+      },
+      "mesh_anchor_error": 1.8085887572510052e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "3b96d29a72a0c8efe217f332418d1f9eb24041f7f3d649f3d66f8e701bb07118"
+    },
+    "374": {
+      "crossing": {
+        "red": [
+          386.04,
+          535.33
+        ],
+        "gap_px": 104.93823006244078,
+        "side_px": 104.93823006244078
+      },
+      "mesh_anchor_error": 1.427705070611296e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "c748ca60cd4e13bfec1ef4eed0165538c0b5a6b13f326bd142bd7eebe5f1f059"
+    },
+    "375": {
+      "crossing": {
+        "red": [
+          389.74,
+          524.14
+        ],
+        "gap_px": 110.46377508934022,
+        "side_px": 110.46377508934022
+      },
+      "mesh_anchor_error": 1.889663568732658e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "8286fbeb5523559a511f696faf364b5f5c7824aacf54dd1faf3accfe709b4b42"
+    },
+    "376": {
+      "crossing": {
+        "red": [
+          390.8,
+          513.72
+        ],
+        "gap_px": 116.11711607837461,
+        "side_px": 116.11711607837461
+      },
+      "mesh_anchor_error": 1.834842669314976e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "98a42748607f345601dee264d52d6aa3b252dbd9264d26acb02876f5087595c1"
+    },
+    "377": {
+      "crossing": {
+        "red": [
+          388.68,
+          503.03
+        ],
+        "gap_px": 122.53011738012964,
+        "side_px": 122.53011738012964
+      },
+      "mesh_anchor_error": 2.022305033119546e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "98b9554ec43c245ee0fd448d2b4bbd78b3a85e0b2752a491308aca5ddb856ecf"
+    },
+    "378": {
+      "crossing": {
+        "red": [
+          383.17,
+          494.26
+        ],
+        "gap_px": 124.92607531339647,
+        "side_px": 124.92607531339647
+      },
+      "mesh_anchor_error": 1.9371449886528784e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "a679050c6c1688b4641b8e56aaf9b91a283970f696bd4d259fee1c5fbf3e318f"
+    },
+    "379": {
+      "crossing": {
+        "red": [
+          376.81,
+          486.29
+        ],
+        "gap_px": 123.11560204269026,
+        "side_px": 123.11560204269026
+      },
+      "mesh_anchor_error": 2.537271301211884e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ceb0f11027ded69616c4ace75896b68d5a72d13f5638ab70e93b24208818e6ee"
+    },
+    "380": {
+      "crossing": {
+        "red": [
+          371.17,
+          482.79
+        ],
+        "gap_px": 118.93094736289274,
+        "side_px": 118.93094736289274
+      },
+      "mesh_anchor_error": 1.3399882317127474e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "7017587989a8942f13acac4c7133e599d7e7a9342d609f34c84c82fdf9c8a7ef"
+    },
+    "381": {
+      "crossing": {
+        "red": [
+          367.26,
+          478.25
+        ],
+        "gap_px": 114.17980281396405,
+        "side_px": 114.17980281396405
+      },
+      "mesh_anchor_error": 1.848732473630282e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ff8fd17cb4275585fed7f0811ba002e3bbf2b3d095fb249830362bc55bcd7405"
+    },
+    "382": {
+      "crossing": {
+        "red": [
+          364.51,
+          472.89
+        ],
+        "gap_px": 109.2267996090878,
+        "side_px": 109.2267996090878
+      },
+      "mesh_anchor_error": 2.2559600891150856e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "fd92a414af811d08c11398a55bfb889f605e121a23f08de3d9d2d1cece736e65"
+    },
+    "383": {
+      "crossing": {
+        "red": [
+          361.89,
+          467.4
+        ],
+        "gap_px": 104.24525302334274,
+        "side_px": 104.24525302334274
+      },
+      "mesh_anchor_error": 1.8861278289228606e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "5f496ded9de47a4f8ce7a9e08e0444bf6f63216dff972f6124e25df56f81734e"
+    },
+    "384": {
+      "crossing": {
+        "red": [
+          358.11,
+          463.0
+        ],
+        "gap_px": 98.65717208302272,
+        "side_px": 98.65717208302272
+      },
+      "mesh_anchor_error": 1.6561083781063323e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "2b0d1a5c8c06d8f94c9ed52ef7eacdc79f6cd7764fedfa3133a2c5d914c9e0ca"
+    },
+    "385": {
+      "crossing": {
+        "red": [
+          352.23,
+          460.27
+        ],
+        "gap_px": 92.10767181355264,
+        "side_px": 92.10767181355264
+      },
+      "mesh_anchor_error": 1.5591387154545638e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "1aea960a7a151ea9f958637bd4fa1c423a52f76395d7cffe212e7221a84cf14c"
+    },
+    "386": {
+      "crossing": {
+        "red": [
+          344.45,
+          458.91
+        ],
+        "gap_px": 84.97875080780919,
+        "side_px": 84.97875080780919
+      },
+      "mesh_anchor_error": 1.8252446131394634e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "e3e70374b545132b28b554ac7a78d176564a00b18d71c2e73a7618d5e204cdff"
+    },
+    "387": {
+      "crossing": {
+        "red": [
+          336.06,
+          458.22
+        ],
+        "gap_px": 77.74564916825189,
+        "side_px": 77.74564916825189
+      },
+      "mesh_anchor_error": 1.5812155061312835e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9fd49d5cc8948b5629a087ac04ee320020b14e2f4693a3050949b714a42d9b78"
+    },
+    "388": {
+      "crossing": {
+        "red": [
+          328.57,
+          457.38
+        ],
+        "gap_px": 70.872401961334,
+        "side_px": 70.872401961334
+      },
+      "mesh_anchor_error": 1.0479588086198532e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "42dcd76eac169f3ec01c5cabe12ab234c6abf0547577de3cd32a04c03df40696"
+    },
+    "389": {
+      "crossing": {
+        "red": [
+          322.76,
+          455.69
+        ],
+        "gap_px": 65.02561082726623,
+        "side_px": 65.02561082726623
+      },
+      "mesh_anchor_error": 1.2264094650937807e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "01b9500a32c34b3fad49b4269b83da1d00fd0786acd095d02bbf778ca3605ed9"
+    },
+    "390": {
+      "crossing": {
+        "red": [
+          318.19,
+          453.31
+        ],
+        "gap_px": 59.98877794089085,
+        "side_px": 59.98877794089085
+      },
+      "mesh_anchor_error": 1.5286665258305278e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "2ab666e45e7fd6199bc89a6ae0ad602084dbc2889ed6e27061299823933a29f5"
+    },
+    "391": {
+      "crossing": {
+        "red": [
+          313.76,
+          450.51
+        ],
+        "gap_px": 55.4025371013378,
+        "side_px": 55.4025371013378
+      },
+      "mesh_anchor_error": 1.8617420305647977e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "76d8ab046193a2c949a2520691f271e0d0d79b52d796209fa3182034cce00c80"
+    },
+    "392": {
+      "crossing": {
+        "red": [
+          308.12,
+          446.77
+        ],
+        "gap_px": 51.155784000462994,
+        "side_px": 51.155784000462994
+      },
+      "mesh_anchor_error": 1.702471473490142e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ddecea25d8d43b4bbb93dd1a967d150898102832c881375cf9492f20a7628188"
+    },
+    "393": {
+      "crossing": {
+        "red": [
+          300.46,
+          441.72
+        ],
+        "gap_px": 47.01147596451871,
+        "side_px": 47.01147596451871
+      },
+      "mesh_anchor_error": 1.3667072229495147e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "bd52d233c9f48ee211064c80905501c2ffbd333b180fb483a317d7685a72266b"
+    },
+    "394": {
+      "crossing": {
+        "red": [
+          290.98,
+          435.66
+        ],
+        "gap_px": 42.69580137197738,
+        "side_px": 42.69580137197738
+      },
+      "mesh_anchor_error": 1.8369456728673933e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "f5717765890dbe59db0abaa535d0debcc4bdaf61a4c2130ae2bda7dc760df9d6"
+    },
+    "395": {
+      "crossing": {
+        "red": [
+          280.88,
+          428.5
+        ],
+        "gap_px": 38.26908183970156,
+        "side_px": 38.26908183970156
+      },
+      "mesh_anchor_error": 1.9324049668398102e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "7e1b655a9c41d79f6957015d4b0e4b10ac2f46c5e28e17e440ceeb2e097ab16f"
+    },
+    "396": {
+      "crossing": {
+        "red": [
+          271.71,
+          419.88
+        ],
+        "gap_px": 33.97904026545903,
+        "side_px": 33.97904026545903
+      },
+      "mesh_anchor_error": 1.3401625054640541e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "73987c4cef10e79969a605f9cdb3cf8ebe1c7d30680fbf09094bf30e91f029eb"
+    },
+    "397": {
+      "crossing": {
+        "red": [
+          264.51,
+          409.44
+        ],
+        "gap_px": 30.121630368856486,
+        "side_px": 30.121630368856486
+      },
+      "mesh_anchor_error": 1.5455587955847212e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "2e0839b1765b8bfa670e63537f4a245710cd2a2594e77547981274f97eab1a7d"
+    },
+    "398": {
+      "crossing": {
+        "red": [
+          259.31,
+          397.05
+        ],
+        "gap_px": 26.9285918393248,
+        "side_px": 26.9285918393248
+      },
+      "mesh_anchor_error": 1.6290221402243695e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "e1b00004f24b9131cb1b55a455b486b055e85708b5c2e38109b5fdb6d1b09fe7"
+    },
+    "399": {
+      "crossing": {
+        "red": [
+          255.18,
+          382.98
+        ],
+        "gap_px": 24.535042486767384,
+        "side_px": 24.535042486767384
+      },
+      "mesh_anchor_error": 1.7510165539746936e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "c78976f63ef01579fbc6cd3638ed3f5d6eaecf1ed755b94adf41292544e4b3ce"
+    },
+    "400": {
+      "crossing": {
+        "red": [
+          250.82,
+          367.84
+        ],
+        "gap_px": 23.006268945905443,
+        "side_px": 23.006268945905443
+      },
+      "mesh_anchor_error": 1.5029254196718966e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "533e992ae2cd27a1c1a17170312b17178ab7033f8a5650518840728eb1d1a811"
+    },
+    "401": {
+      "crossing": {
+        "red": [
+          245.55,
+          352.37
+        ],
+        "gap_px": 22.419388052456966,
+        "side_px": 22.419388052456966
+      },
+      "mesh_anchor_error": 2.2270432496141426e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "86f20e9effc229d7d15f6598c6cc85088de5fc59e4a0986822aed7b8b20152f5"
+    },
+    "402": {
+      "crossing": {
+        "red": [
+          239.67,
+          337.49
+        ],
+        "gap_px": 22.535102263081377,
+        "side_px": 22.535102263081377
+      },
+      "mesh_anchor_error": 1.9701778813903737e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "5b02ecb9f9b733297eb97675995d7fca8d669e41b7186b38eeef9630bf94c2cb"
+    },
+    "403": {
+      "crossing": {
+        "red": [
+          234.25,
+          323.36
+        ],
+        "gap_px": 23.095144138565583,
+        "side_px": 23.095144138565583
+      },
+      "mesh_anchor_error": 1.4342963632498442e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "1e3cacf1244f9d495d9ba5dc4969826556d9418dad5cc695b8e6f53c843ee440"
+    },
+    "404": {
+      "crossing": {
+        "red": [
+          230.63,
+          309.64
+        ],
+        "gap_px": 23.760897148941837,
+        "side_px": 23.760897148941837
+      },
+      "mesh_anchor_error": 2.336715382412886e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "4f334521e6343e1d1c473a08356ae39be8c1e3314260a79737a123a55c64293a"
+    },
+    "405": {
+      "crossing": {
+        "red": [
+          229.95,
+          296.15
+        ],
+        "gap_px": 24.33773234466574,
+        "side_px": 24.33773234466574
+      },
+      "mesh_anchor_error": 2.1671747449986714e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "99e83b110319ade787dc542de9c7536b2b5e7f052c55e7b46bea3b2e6b22d23f"
+    },
+    "406": {
+      "crossing": {
+        "red": [
+          232.11,
+          282.57
+        ],
+        "gap_px": 24.954893345267365,
+        "side_px": 24.954893345267365
+      },
+      "mesh_anchor_error": 1.5781567921369088e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "342b599c3cdb8c755651dcdb248432b1369e8a604f270ef9d61e1b0bf618aaef"
+    },
+    "407": {
+      "crossing": {
+        "red": [
+          235.7,
+          268.1
+        ],
+        "gap_px": 25.72449614687695,
+        "side_px": 25.72449614687695
+      },
+      "mesh_anchor_error": 2.3507213347166745e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9ab6125e7bc17064e86c3c457dfe2a930c8359ab5dd65a772a45097b84e4d4f4"
+    },
+    "408": {
+      "crossing": {
+        "red": [
+          238.99,
+          252.23
+        ],
+        "gap_px": 26.575279064422183,
+        "side_px": 26.575279064422183
+      },
+      "mesh_anchor_error": 1.3358541459673745e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "51f7af4e634f217a053a0eef7714344c4f78497facde05bc0d0ca3b139017ee7"
+    },
+    "409": {
+      "crossing": {
+        "red": [
+          240.97,
+          235.38
+        ],
+        "gap_px": 27.427645788859664,
+        "side_px": 27.427645788859664
+      },
+      "mesh_anchor_error": 1.1732374321545518e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "2cc7387d592fc25f73e5ab4f2e5ffbd17f312634b1921f4ef4a56d0d906dda9f"
+    },
+    "410": {
+      "crossing": {
+        "red": [
+          241.83,
+          218.14
+        ],
+        "gap_px": 28.21867834612785,
+        "side_px": 28.21867834612785
+      },
+      "mesh_anchor_error": 1.5529798709223996e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "90506a95203ea8391f7cfb8550d63587c066ec046e094a2d37062ae072a26bf9"
+    },
+    "411": {
+      "crossing": {
+        "red": [
+          242.88,
+          201.09
+        ],
+        "gap_px": 28.910699005046435,
+        "side_px": 28.910699005046435
+      },
+      "mesh_anchor_error": 2.3744310463121806e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "6408422db60873c9c95605324d1dbaaa40c7010dc651def6bf7143a5d8af232d"
+    },
+    "412": {
+      "crossing": {
+        "red": [
+          245.7,
+          184.73
+        ],
+        "gap_px": 29.48651343410749,
+        "side_px": 29.48651343410749
+      },
+      "mesh_anchor_error": 2.410342933098345e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "52f719a7f02f6550fa8f77c51bc9a0d27f28af25eaf75eafd22019c65aad58a8"
+    },
+    "413": {
+      "crossing": {
+        "red": [
+          251.18,
+          169.4
+        ],
+        "gap_px": 29.938162264397015,
+        "side_px": 29.938162264397015
+      },
+      "mesh_anchor_error": 2.0645321752310717e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "05780f6471852242d9da5948cf2c5665ca647dc5301240d9435ca1161e3252db"
+    },
+    "414": {
+      "crossing": {
+        "red": [
+          258.96,
+          155.16
+        ],
+        "gap_px": 30.256398531948452,
+        "side_px": 30.256398531948452
+      },
+      "mesh_anchor_error": 1.5595751701154423e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "b4a840a33aeed85af5f37130300c2f6a714ccd5dea71178b5da644e7d1f5def8"
+    },
+    "415": {
+      "crossing": {
+        "red": [
+          267.5,
+          141.84
+        ],
+        "gap_px": 30.447765090735743,
+        "side_px": 30.447765090735743
+      },
+      "mesh_anchor_error": 1.0987512218109866e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9ac25d1677880baea1832256418c0284532570e7782b8a567b3388beb1e48fce"
+    },
+    "416": {
+      "crossing": {
+        "red": [
+          274.96,
+          129.03
+        ],
+        "gap_px": 30.525071370299425,
+        "side_px": 30.525071370299425
+      },
+      "mesh_anchor_error": 1.5826856859302465e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "79884472293d3901f38756c60fb4574351762408ece7c815eefad26195d185b9"
+    },
+    "417": {
+      "crossing": {
+        "red": [
+          280.13,
+          116.26
+        ],
+        "gap_px": 30.541268750361276,
+        "side_px": 30.541268750361276
+      },
+      "mesh_anchor_error": 1.1338711853881023e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "7b6b4e2b92cdaea19fb5a415bfc66f6392f6f57815210e476000b9fa9527e740"
+    },
+    "418": {
+      "crossing": {
+        "red": [
+          283.12,
+          103.39
+        ],
+        "gap_px": 30.522410646063136,
+        "side_px": 30.522410646063136
+      },
+      "mesh_anchor_error": 1.6782962377119652e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "cbdf5a7b3de079e2351a3309a029c3d30d6291b63f63e31cff1a1ee92da75002"
+    },
+    "419": {
+      "crossing": {
+        "red": [
+          285.21,
+          90.67
+        ],
+        "gap_px": 30.470297776283534,
+        "side_px": 30.470297776283534
+      },
+      "mesh_anchor_error": 1.7202937233044877e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "47a6aacfde54cf98e604b2444d2a9b66b0bc49d7b30ccf626e690513b720c396"
+    },
+    "420": {
+      "crossing": {
+        "red": [
+          288.03,
+          78.41
+        ],
+        "gap_px": 30.395416867125526,
+        "side_px": 30.395416867125526
+      },
+      "mesh_anchor_error": 1.7263961201311072e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "f5d156c3ec2df285df81c83c42a5b63d8afef862eec194c7a7e420cbbb569998"
+    },
+    "421": {
+      "crossing": {
+        "red": [
+          293.18,
+          67.17
+        ],
+        "gap_px": 30.301099333886853,
+        "side_px": 30.301099333886853
+      },
+      "mesh_anchor_error": 1.589669067893826e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "85655d0f1c3e44e63caa64bfbf0b21fd7daf84a8125e74992d3faafbbbaa741c"
+    },
+    "422": {
+      "crossing": {
+        "red": [
+          300.88,
+          57.59
+        ],
+        "gap_px": 30.180950251591437,
+        "side_px": 30.180950251591437
+      },
+      "mesh_anchor_error": 1.4620310463985837e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "cbd03230f774360ace7583180ac1428eb44d296040b3f4e15e2f3f891a4e4cb4"
+    },
+    "423": {
+      "crossing": {
+        "red": [
+          309.6,
+          50.23
+        ],
+        "gap_px": 30.018963719138657,
+        "side_px": 30.018963719138657
+      },
+      "mesh_anchor_error": 1.3047925033760066e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "75275680bbffd0e429910e1f21ef1350c453d9465f6abe1860762b1c1d9eb69b"
+    },
+    "424": {
+      "crossing": {
+        "red": [
+          317.37,
+          45.36
+        ],
+        "gap_px": 29.79529777669781,
+        "side_px": 29.79529777669781
+      },
+      "mesh_anchor_error": 1.901866489992288e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9413aae1b1c516455028ccc52fdb12d3c80e035bccc05130a1134fafcf89e108"
+    },
+    "425": {
+      "crossing": {
+        "red": [
+          322.88,
+          42.92
+        ],
+        "gap_px": 29.492532796258025,
+        "side_px": 29.492532796258025
+      },
+      "mesh_anchor_error": 1.3516593540249547e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ee3f184535d47974f6de2cb016c2067c1598a5e43b67b890ec347a6afc90bade"
+    },
+    "426": {
+      "crossing": {
+        "red": [
+          326.09,
+          42.58
+        ],
+        "gap_px": 29.1011272159114,
+        "side_px": 29.1011272159114
+      },
+      "mesh_anchor_error": 1.4690341937035283e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9d3b52961a1963160ea67c6da2a658c1da46dbbcaf8eb38bdc77d456fa142153"
+    },
+    "427": {
+      "crossing": {
+        "red": [
+          328.28,
+          43.27
+        ],
+        "gap_px": 28.62644848219303,
+        "side_px": 28.62644848219303
+      },
+      "mesh_anchor_error": 2.095752194722359e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ad60db5986973949579294b97f310ed0562739fece3c74236c82a5d40da28f1f"
+    },
+    "428": {
+      "crossing": {
+        "red": [
+          331.17,
+          43.76
+        ],
+        "gap_px": 28.083367791811398,
+        "side_px": 28.083367791811398
+      },
+      "mesh_anchor_error": 1.5157883293797586e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "84c8bc0cc79f28a91945af1ec6916a3726aca7f96b6fc1cefc293a6eed3cd640"
+    },
+    "429": {
+      "crossing": {
+        "red": [
+          335.82,
+          43.65
+        ],
+        "gap_px": 27.486572060586372,
+        "side_px": 27.486572060586372
+      },
+      "mesh_anchor_error": 1.929473325198681e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "d4debbfdf5bc1bf107a55648c4984fafe54f50dae25ab4c49197e66a05c08714"
+    },
+    "430": {
+      "crossing": {
+        "red": [
+          341.93,
+          42.89
+        ],
+        "gap_px": 26.852614769154158,
+        "side_px": 26.852614769154158
+      },
+      "mesh_anchor_error": 1.4816626261356804e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "46a8d1a61c38bc1952a6cc20c015cfb4757f9274fd5a171eef93187c4d9b1d0d"
+    },
+    "431": {
+      "crossing": {
+        "red": [
+          347.96,
+          41.7
+        ],
+        "gap_px": 26.19778605917865,
+        "side_px": 26.19778605917865
+      },
+      "mesh_anchor_error": 1.9657527799974455e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "8bb20607b03daff5a75fb76879a8eef8de6ddde6ea81cb38bb2a9a67d1d87d1f"
+    },
+    "432": {
+      "crossing": {
+        "red": [
+          351.88,
+          40.46
+        ],
+        "gap_px": 25.538101296083095,
+        "side_px": 25.538101296083095
+      },
+      "mesh_anchor_error": 1.5315610358154294e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9c550a93d1673aa0f0df80b2505553b38fb57c8d1762f3526deff4254409a397"
+    },
+    "433": {
+      "crossing": {
+        "red": [
+          352.21,
+          39.53
+        ],
+        "gap_px": 24.889682350830547,
+        "side_px": 24.889682350830547
+      },
+      "mesh_anchor_error": 1.1418529855378226e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "cf4f4d974655fc29353074cb28738cf97ac6ba59300e28590779bd58daa09375"
+    },
+    "434": {
+      "crossing": {
+        "red": [
+          349.48,
+          39.07
+        ],
+        "gap_px": 24.269052308319736,
+        "side_px": 24.269052308319736
+      },
+      "mesh_anchor_error": 2.261918507257943e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "5f35dd9807cb4c672d8ff5c49d016d7d8bdb48067b5d6faf008f134007d98ba9"
+    },
+    "435": {
+      "crossing": {
+        "red": [
+          345.61,
+          38.83
+        ],
+        "gap_px": 23.6963634105988,
+        "side_px": 23.6963634105988
+      },
+      "mesh_anchor_error": 1.2954577428558878e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "86ef2d830b98964e52af8110b61b5443eebf2dc74044bc04e5e1d7d8334a4ee6"
+    },
+    "436": {
+      "crossing": {
+        "red": [
+          342.38,
+          38.26
+        ],
+        "gap_px": 23.1842432328307,
+        "side_px": 23.1842432328307
+      },
+      "mesh_anchor_error": 2.1242185591632377e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "ed2c43e06f5fc57d6f629d6ffc05376136762460dfbbb18a17ecc67868d5e560"
+    },
+    "437": {
+      "crossing": {
+        "red": [
+          341.0,
+          36.81
+        ],
+        "gap_px": 22.732387335697805,
+        "side_px": 22.732387335697805
+      },
+      "mesh_anchor_error": 1.6895706087538542e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "780cb98fb54934856b4f3d9aa12b319fb26f67d0329a2b7b84bd40126f0aa99c"
+    },
+    "438": {
+      "crossing": {
+        "red": [
+          341.36,
+          34.12
+        ],
+        "gap_px": 22.33196469967033,
+        "side_px": 22.33196469967033
+      },
+      "mesh_anchor_error": 2.606814738581827e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "6356ecffbb3a51be78c9cdda7620859d227c7465980c605df6fd2d2a9048109c"
+    },
+    "439": {
+      "crossing": {
+        "red": [
+          342.08,
+          29.98
+        ],
+        "gap_px": 21.96787480141214,
+        "side_px": 21.96787480141214
+      },
+      "mesh_anchor_error": 1.8873193452506598e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "be5fefc8bc2cbbb710718abe5ca1647ba9c532fb96682708c95a57fb6132f8dc"
+    },
+    "440": {
+      "crossing": {
+        "red": [
+          341.3,
+          24.5
+        ],
+        "gap_px": 21.62153711371536,
+        "side_px": 21.62153711371536
+      },
+      "mesh_anchor_error": 1.965029207171087e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "b3d3c3a9417f3af330c57f1441c37f83dd8128c4091a04fefedca44c2017b2cd"
+    },
+    "441": {
+      "crossing": {
+        "red": [
+          337.71,
+          18.1
+        ],
+        "gap_px": 21.27516207290883,
+        "side_px": 21.27516207290883
+      },
+      "mesh_anchor_error": 1.1449678368746367e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "865632823f77ea013e487fbb25f27a14dcf76be14cf73ff54abbb1fde2951177"
+    },
+    "442": {
+      "crossing": {
+        "red": [
+          331.39,
+          11.47
+        ],
+        "gap_px": 20.91571011961041,
+        "side_px": 20.91571011961041
+      },
+      "mesh_anchor_error": 1.6644360222147475e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "69d640ecd4c6165507e1c379612037d0a7d52213081b64e466140161d67a9511"
+    },
+    "443": {
+      "crossing": {
+        "red": [
+          323.8,
+          5.37
+        ],
+        "gap_px": 20.53810580183981,
+        "side_px": 20.53810580183981
+      },
+      "mesh_anchor_error": 1.2931115374735117e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "369dfc0e9860303051bf34d11a81517a15708f21b37c06cdac80ee9f2011a7a4"
+    },
+    "444": {
+      "crossing": {
+        "red": [
+          317.0,
+          0.42
+        ],
+        "gap_px": 20.14666047065525,
+        "side_px": 20.14666047065525
+      },
+      "mesh_anchor_error": 1.1339223897621764e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "b0154014fb008943b1aa6d830a3eee7ed740e3cfa005df6cf40f945c71d38187"
+    },
+    "445": {
+      "crossing": {
+        "red": [
+          312.53,
+          -3.01
+        ],
+        "gap_px": 19.754304895026145,
+        "side_px": 19.754304895026145
+      },
+      "mesh_anchor_error": 1.8620183923623301e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "9e987ee62ad89a8387b96cee2d768b1bef44cc7f53d24ab0283c52b20e4cd71a"
+    },
+    "446": {
+      "crossing": {
+        "red": [
+          310.6,
+          -4.89
+        ],
+        "gap_px": 19.38117209936091,
+        "side_px": 19.38117209936091
+      },
+      "mesh_anchor_error": 1.6028930376086933e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "f6130744c3c7e2b2d778a3d29632f44e02cb933b975fb347de373ab5369e9714"
+    },
+    "447": {
+      "crossing": {
+        "red": [
+          310.09,
+          -5.41
+        ],
+        "gap_px": 19.051034794113445,
+        "side_px": 19.051034794113445
+      },
+      "mesh_anchor_error": 1.8032916684382256e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "09cb1c74ff9d6daeb1e6368c06bcba4bb91151245057b82c858979627127e54f"
+    },
+    "448": {
+      "crossing": {
+        "red": [
+          309.27,
+          -4.91
+        ],
+        "gap_px": 18.78837307342351,
+        "side_px": 18.78837307342351
+      },
+      "mesh_anchor_error": 1.3901942563123872e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "8e6e19a8dd324375baeab1f6ba23c19a7704ea04f1fbd01fad0166bf4f92f4c4"
+    },
+    "449": {
+      "crossing": {
+        "red": [
+          306.97,
+          -3.69
+        ],
+        "gap_px": 18.614149440371712,
+        "side_px": 18.614149440371712
+      },
+      "mesh_anchor_error": 1.3842117385030207e-06,
+      "reference_delta": 0.0,
+      "support_count": 8,
+      "source": "1b2834c108ceb45ee75f7c5bd38719517f25a47d4bd66d0ba9ba237416d5cd5d"
+    }
+  }
+}
